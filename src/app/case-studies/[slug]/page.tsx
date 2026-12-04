@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Check, ChevronRight, Monitor, Quote, Smartphone } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, ChevronRight, Layers, Monitor, Quote, Smartphone, Target } from "lucide-react";
 import { BrandTile, brandColor, platformBrand } from "@/components/brand/brand-logo";
 import { SectionNav } from "@/components/case-studies/section-nav";
 import { TourScroller } from "@/components/case-studies/tour-scroller";
@@ -176,11 +176,24 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
 
       {/* ───────── Highlights ───────── */}
       <section className="container-x pt-16">
-        <Stagger className="grid overflow-hidden rounded-3xl border border-white/[0.07] bg-card sm:grid-cols-3">
+        <Stagger className="grid gap-4 sm:grid-cols-3">
           {cs.highlights.map((h, i) => (
-            <StaggerItem key={h.label} className={`relative p-8 sm:p-10 ${i > 0 ? "border-t border-white/[0.07] sm:border-t-0 sm:border-l" : ""}`}>
-              <p className="text-6xl font-semibold tracking-[-0.05em] text-primary sm:text-7xl">{h.value}</p>
-              <p className="mt-4 max-w-[30ch] leading-relaxed text-muted-foreground">{h.label}</p>
+            <StaggerItem
+              key={h.label}
+              className="group relative overflow-hidden rounded-3xl border border-white/[0.07] bg-gradient-to-b from-white/[0.045] to-white/[0.01] p-7 transition-colors duration-500 hover:border-primary/40 sm:p-8"
+            >
+              <div aria-hidden className="absolute -top-16 -right-16 size-40 rounded-full bg-primary/10 blur-3xl transition-opacity duration-700 group-hover:opacity-100 sm:opacity-60" />
+              <div className="relative flex items-center justify-between text-[11px] tracking-[0.16em] text-muted-foreground uppercase">
+                <span>Key figure</span>
+                <span className="font-mono text-primary/80">0{i + 1}</span>
+              </div>
+              <p
+                className={`relative mt-5 truncate sm:mt-8 font-semibold tracking-[-0.045em] text-primary ${h.value.length > 6 ? "text-4xl sm:text-[2.6rem] lg:text-5xl" : "text-6xl lg:text-7xl"}`}
+              >
+                {h.value}
+              </p>
+              <p className="relative mt-4 max-w-[32ch] text-base leading-relaxed text-foreground/70">{h.label}</p>
+              <span aria-hidden className="absolute inset-x-8 bottom-0 h-px origin-left scale-x-0 bg-primary transition-transform duration-700 group-hover:scale-x-100" />
             </StaggerItem>
           ))}
         </Stagger>
@@ -188,50 +201,96 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
 
       {/* ───────── Overview ───────── */}
       <section id="overview" className="container-x scroll-mt-24 pt-28 sm:pt-36">
-        <SectionHeading eyebrow="01 · Overview" title={["The", { em: "client." }]} className="mb-12" />
-        <Reveal>
-          <p className="max-w-5xl text-2xl leading-[1.25] sm:leading-[1.2] font-medium tracking-[-0.02em] text-balance sm:text-[2.6rem]">
-            {cs.overview[0]}
-          </p>
-        </Reveal>
-        {cs.overview.length > 1 && (
-          <div className="mt-12 grid gap-8 border-t border-white/[0.07] pt-12 lg:grid-cols-2 lg:gap-16">
+        <div className="grid gap-14 lg:grid-cols-[1.05fr_1fr] lg:gap-20">
+          <div>
+            <SectionHeading eyebrow="01 · Overview" title={["The", { em: "client." }]} />
+            <Reveal delay={0.05}>
+              <p className="mt-10 text-xl leading-[1.35] font-medium tracking-[-0.02em] text-balance sm:text-[1.9rem] sm:leading-[1.3]">{cs.overview[0]}</p>
+            </Reveal>
             {cs.overview.slice(1).map((para, i) => (
-              <Reveal key={i} delay={i * 0.08}>
-                <p className="text-lg leading-relaxed text-muted-foreground">{para}</p>
+              <Reveal key={i} delay={0.12}>
+                <p className="mt-6 text-lg leading-relaxed text-muted-foreground">{para}</p>
               </Reveal>
             ))}
+            <Reveal delay={0.2}>
+              <dl className="mt-10 grid grid-cols-3 divide-x divide-white/[0.07] rounded-2xl border border-white/[0.07] bg-card">
+                {[
+                  { label: "Deliverables", value: String(cs.built.length) },
+                  { label: "Key sections", value: String(cs.tour.length) },
+                  { label: "Services", value: String(project.services.length) },
+                ].map((f) => (
+                  <div key={f.label} className="p-5">
+                    <dd className="text-3xl font-semibold tracking-tight">{f.value}</dd>
+                    <dt className="mt-1 text-xs text-muted-foreground">{f.label}</dt>
+                  </div>
+                ))}
+              </dl>
+            </Reveal>
           </div>
-        )}
+
+          <Reveal delay={0.15} className="lg:sticky lg:top-28 lg:self-start lg:pt-24">
+            <div className="relative pb-10 lg:pb-16">
+              <div aria-hidden className="absolute inset-10 rounded-full bg-primary/15 blur-[90px]" />
+              {media.tour?.[0] ? (
+                <BrowserFrame src={media.tour[0]} alt={`${project.name} home page`} url={host} className="relative" />
+              ) : (
+                <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 shadow-[0_50px_120px_-40px_rgba(0,0,0,0.9)]">
+                  <Image src={project.image} alt={`${project.name} on desktop and mobile`} fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+                </div>
+              )}
+              {media.mobile && media.tour?.[0] && (
+                <div className="absolute -bottom-2 -left-4 hidden sm:block lg:-left-10">
+                  <PhoneFrame src={media.mobile} alt={`${project.name} on a phone`} className="w-[150px] rounded-[30px] p-[6px] [&>div]:rounded-[25px]" />
+                </div>
+              )}
+              <div className="absolute right-4 -bottom-2 flex items-center gap-3 rounded-2xl border border-white/10 bg-[#141416]/90 px-4 py-3 shadow-2xl backdrop-blur lg:-right-6">
+                {brand && <BrandTile name={brand} className="size-10 rounded-xl" logoClassName="size-5" />}
+                <div>
+                  <p className="text-[10px] tracking-[0.14em] text-muted-foreground uppercase">{live ? "Live on" : "Built on"}</p>
+                  <p className="text-sm font-semibold">{project.platformDetail}</p>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+        </div>
       </section>
 
       {/* ───────── Challenge ───────── */}
       <section id="challenge" className="container-x scroll-mt-24 py-28 sm:py-36">
-        <div className="grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
-          <div>
+        <div className="relative overflow-hidden rounded-[32px] border border-white/[0.08] bg-[#0e0e10] p-5 sm:p-12 lg:p-16">
+          <div aria-hidden className="bg-grid mask-fade-b absolute inset-0 opacity-60" />
+          <div aria-hidden className="absolute -top-40 left-1/3 h-80 w-[600px] rounded-full bg-primary/10 blur-[120px]" />
+
+          <div className="relative grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
             <SectionHeading eyebrow="02 · The challenge" title={["What they", { em: "needed." }]} />
-            <div className="mt-10 space-y-6">
-              {cs.challenge.map((para, i) => (
-                <Reveal key={i} delay={i * 0.08}>
-                  <p className="text-lg leading-relaxed text-foreground/80">{para}</p>
-                </Reveal>
-              ))}
-            </div>
+            <Reveal delay={0.1}>
+              <figure className="relative">
+                <Quote aria-hidden className="size-10 text-primary" strokeWidth={1.5} />
+                <blockquote className="mt-5 font-serif text-2xl leading-[1.3] text-foreground italic sm:text-[2rem]">{project.brief[0]}</blockquote>
+                {project.brief[1] && <p className="mt-5 max-w-2xl leading-relaxed text-foreground/70">{project.brief[1]}</p>}
+                <figcaption className="mt-6 flex items-center gap-3 text-xs tracking-[0.14em] text-muted-foreground uppercase">
+                  <span className="h-px w-8 bg-primary" /> From the original brief
+                </figcaption>
+              </figure>
+            </Reveal>
           </div>
-          <Reveal delay={0.15}>
-            <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.04] to-transparent p-8 sm:p-10">
-              <Quote aria-hidden className="absolute -top-2 right-6 size-28 text-primary/10" strokeWidth={1} />
-              <p className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">The original brief</p>
-              <ol className="relative mt-8 flex flex-col gap-5">
-                {project.brief.map((b, i) => (
-                  <li key={i} className="flex gap-4">
-                    <span className="grid size-8 shrink-0 place-items-center rounded-full border border-primary/40 font-mono text-xs text-primary">{i + 1}</span>
-                    <p className="leading-relaxed text-foreground/85">{b}</p>
-                  </li>
-                ))}
-              </ol>
-            </div>
-          </Reveal>
+
+          <Stagger className="relative mt-14 grid gap-4 md:grid-cols-2">
+            {cs.challenge.map((para, i) => {
+              const Icon = i === 0 ? Target : Layers;
+              return (
+                <StaggerItem key={i} className="rounded-3xl border border-white/[0.07] bg-[#141416]/80 p-6 backdrop-blur sm:p-8">
+                  <div className="flex items-center gap-3">
+                    <span className="grid size-10 place-items-center rounded-xl bg-primary/15 text-primary">
+                      <Icon className="size-5" />
+                    </span>
+                    <p className="text-sm font-semibold">{i === 0 ? "The core problem" : "What made it harder"}</p>
+                  </div>
+                  <p className="mt-5 text-[17px] leading-relaxed text-foreground/80">{para}</p>
+                </StaggerItem>
+              );
+            })}
+          </Stagger>
         </div>
       </section>
 
