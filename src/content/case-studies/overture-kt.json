@@ -1,0 +1,86 @@
+{
+  "slug": "overture-kt",
+  "headline": "A procurement-ready website for a cybersecurity, IT and logistics contractor in Austin",
+  "intro": "OvertureKT is an Austin contractor that delivers cybersecurity, IT systems and logistics work for government and enterprise buyers. We designed and built a WordPress site that lets procurement teams validate the company, review its capabilities and start a conversation in one visit.",
+  "sector": "Government contracting",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "3",
+      "label": "capability disciplines, each with its own page"
+    },
+    {
+      "value": "12",
+      "label": "pages indexed in the site directory"
+    },
+    {
+      "value": "4",
+      "label": "find-your-path routes for different buyer types"
+    }
+  ],
+  "overview": [
+    "OvertureKT is a privately owned contractor based in Austin, Texas. It works across three disciplines that rarely sit under one roof: cybersecurity, IT systems and integration, and logistics and freight. Its buyers include federal agencies, defense primes and commercial operators, and most of them arrive with a checklist before they arrive with a project.",
+    "We designed and built the site in WordPress with Elementor. The design is dark and technical, with tactical grid lines, numbered sections and monospace details that read like a field manual. Every page is built for a buyer who needs to confirm who the company is, what it can do and how to engage it."
+  ],
+  "challenge": [
+    "Government and enterprise buyers judge a contractor before they ever pick up the phone. They look for entity details, registration codes and clear scopes of work. A generic small business website would have made a capable firm look small, and it would have pushed procurement teams to ask basic questions by email instead of moving forward.",
+    "The three disciplines also had to stay distinct. A cybersecurity buyer and a freight buyer want different proof, so a single services page listing everything would have served neither. The site needed separate paths for each discipline and a clear way for prime contractors to raise teaming inquiries."
+  ],
+  "approach": [
+    {
+      "title": "Lead with verifiable credentials",
+      "body": "We put the legal entity, CAGE code, UEI and headquarters in a credentials bar on the first screen. A procurement officer can confirm registration without leaving the homepage."
+    },
+    {
+      "title": "One page per discipline",
+      "body": "Cybersecurity, IT systems and logistics each got their own capability page. Each page speaks to the buyer who cares about that work."
+    },
+    {
+      "title": "Explain the delivery model",
+      "body": "The Overture Model section sets out how the company engages: direct executive access, defined scope and a stated wage floor for its people."
+    },
+    {
+      "title": "Give primes their own path",
+      "body": "A prime teaming section invites subcontracting and joint pursuit inquiries, with a dedicated teaming inquiry button."
+    },
+    {
+      "title": "Repeat the conversation prompt",
+      "body": "Start a Conversation sits in the header, and partner and request capabilities links close out the hero and footer."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Mission-aligned hero with credentials",
+      "body": "The first screen states the promise of precision execution for federal and commercial contracting. Below it, a credentials bar shows the entity name, CAGE code, UEI and Austin headquarters."
+    },
+    {
+      "title": "Three connected capabilities",
+      "body": "Numbered cards introduce cybersecurity, systems integration and logistics and freight. Each card gives a one-line scope and links into its own capability page."
+    },
+    {
+      "title": "The Overture Model",
+      "body": "This section explains the engagement model in three points: direct executive access, defined scope with clear handoff, and investment in technical talent. A How We Engage link leads to the full detail."
+    },
+    {
+      "title": "Prime teaming and path finder",
+      "body": "A teaming section speaks to contractors building a bid or adding capacity to a task order. It is followed by a find-your-path block that routes government, defense, commercial and industrial visitors."
+    }
+  ],
+  "built": [
+    "Dark technical design with tactical grid motifs",
+    "Credentials bar with CAGE code and UEI",
+    "Cybersecurity capability page",
+    "IT systems and integration capability page",
+    "Logistics and freight capability page",
+    "Engagement model and methodology pages",
+    "Prime teaming inquiry section",
+    "Find-your-path routing by buyer type",
+    "Leadership and company pages",
+    "Contact and RFQ page"
+  ],
+  "result": [
+    "Buyers can now validate OvertureKT, review the discipline they care about and start a conversation in a single visit. The registration details that procurement teams always ask for are on the first screen, so early emails can move straight to scope instead of paperwork.",
+    "The site reads as seriously as the work it sells. Each discipline has room to make its own case, and prime contractors have a direct route to raise teaming opportunities. The company now has a credible home base to point to in proposals and capability statements."
+  ]
+}

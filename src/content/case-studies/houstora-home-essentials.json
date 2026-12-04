@@ -1,0 +1,48 @@
+{
+  "slug": "houstora-home-essentials",
+  "headline": "A quiet luxury Shopify store for a home goods and decor brand",
+  "intro": "Houstora sells considered home goods and decor, positioned around thoughtful living rather than discounts. We designed and built a Shopify storefront with copy that feels premium from the first scroll, and conversion details that reassure rather than push.",
+  "sector": "Home goods",
+  "market": "Online",
+  "status": "Delivered",
+  "highlights": [
+    { "value": "Shopify", "label": "platform for the theme build and store" },
+    { "value": "2", "label": "hero actions: Shop Now and Explore Collections" },
+    { "value": "3", "label": "trust themes in the moving ticker" }
+  ],
+  "overview": [
+    "Houstora is an online home goods and decor brand. Its products are meant to live in a home for years, and the brand speaks to people who choose pieces with care. Shoppers in this category judge the brand before they judge a product. A store that looks like a discount outlet undercuts the whole position.",
+    "We designed and built the Shopify theme and wrote the store copy. The look is quiet luxury in warm neutrals, with a serif wordmark and lifestyle photography. The header holds a shop drop-down with search, account and cart icons. The full shopping experience carries over to mobile."
+  ],
+  "challenge": [
+    "Many home goods stores lean on countdown timers, pop-ups and constant sale banners. Those tactics work against a premium brand. Houstora needed to convert without feeling aggressive, so every reassurance on the page had to read as calm and confident.",
+    "The store also had to earn trust before a shopper reached a product page. A new brand selling decor online has no showroom. Shoppers need signals about checkout safety, customer care and product quality early, presented in the same restrained voice as the rest of the brand."
+  ],
+  "approach": [
+    { "title": "Reassurance in the announcement bar", "body": "We led the top bar with secure checkout and friendly customer care. Those signals replace the usual discount message." },
+    { "title": "Warm neutrals and lifestyle images", "body": "The palette and photography show products in real rooms. Shoppers picture them at home rather than on a white background." },
+    { "title": "Two clear entry points", "body": "The hero offers Shop Now for direct buyers and Explore Collections for browsers. Both lead into the catalog without a detour." },
+    { "title": "Copy written for the brand", "body": "We wrote the store copy around thoughtful living. The tone stays calm on every page, from hero to product details." }
+  ],
+  "tour": [
+    { "title": "Announcement bar and header", "body": "A slim bar opens with secure checkout and friendly customer care. Below it, the header carries the serif wordmark, a shop drop-down and search, account and cart icons." },
+    { "title": "Lifestyle hero", "body": "The hero sets the quiet luxury tone with a warm lifestyle photograph. Shop Now and Explore Collections sit side by side." },
+    { "title": "Moving trust ticker", "body": "A ticker runs across the page with premium materials, lasting performance and modern design. It restates the brand promise without a hard sell." },
+    { "title": "Collections and products", "body": "The catalog follows, presented in the same warm neutral style. Shoppers move from the homepage into collections and product pages in one tap." }
+  ],
+  "built": [
+    "Custom Shopify theme build",
+    "Warm neutral design with serif wordmark",
+    "Announcement bar for checkout and care",
+    "Hero with two calls to action",
+    "Moving trust ticker",
+    "Shop drop-down in the header",
+    "Search, account and cart icons",
+    "Brand and product copy",
+    "Full mobile storefront"
+  ],
+  "result": [
+    "Houstora now has a boutique storefront where the brand feels premium before the first product page. The design, photography and copy work together, so shoppers meet a home brand with a point of view rather than another online catalog that competes on price.",
+    "Every purchase detail is reassuring without being loud. Secure checkout, customer care and product quality appear early and in a calm voice. On mobile, shoppers keep the full experience, from the shop menu to the cart, which matters for a brand often discovered on a phone."
+  ]
+}

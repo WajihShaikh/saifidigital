@@ -1,0 +1,80 @@
+{
+  "slug": "sage-summit-photography",
+  "headline": "A cinematic portfolio that books media days for martial arts schools",
+  "intro": "Sage and Summit Photography travels to martial arts schools across Utah and nearby states to run media days. We built a Squarespace portfolio that sells schools on hosting a session, using a free custom poster as the opening offer.",
+  "sector": "Sports photography",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "1",
+      "label": "free custom poster offer for host schools"
+    },
+    {
+      "value": "1",
+      "label": "inquiry flow for booking a media day"
+    },
+    {
+      "value": "Squarespace",
+      "label": "platform for the full build"
+    }
+  ],
+  "overview": [
+    "Sage and Summit Photography runs media days for martial arts schools. The studio brings its gear to the gym and photographs students in action, giving schools and families professional images. It works with schools across Utah and travels to surrounding states.",
+    "We designed and built the site in Squarespace with a dark, cinematic look, sage green accents and a torii gate hero image. The style reflects martial arts culture and shows the dramatic quality of the photography before a school owner reads any copy."
+  ],
+  "challenge": [
+    "The studio's customer is the school owner, not the individual student. Owners need to see that hosting a media day is easy, that it benefits their students and that it will not disrupt classes. A standard photography portfolio would show pictures without making that case.",
+    "The studio also needed a reason for owners to reach out now. The free custom poster for host schools is a strong hook, but it had to be visible on every visit rather than buried in a pricing page or mentioned only after an inquiry."
+  ],
+  "approach": [
+    {
+      "title": "Open with atmosphere",
+      "body": "A dark cinematic hero with a torii gate sets the tone and connects the brand to martial arts."
+    },
+    {
+      "title": "Keep the poster offer moving",
+      "body": "A moving banner promotes the free custom poster for host schools across the page."
+    },
+    {
+      "title": "Remove hosting friction",
+      "body": "A How Media Day Works section explains the process so new hosts know what to expect."
+    },
+    {
+      "title": "Sort the work by sport",
+      "body": "Portfolio galleries in the Our Work section are grouped by sport, so owners see images from their own discipline."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Torii gate hero",
+      "body": "The first screen uses a torii gate image with sage green accents and a dark cinematic finish. An Inquire About a Media Day button is the main action."
+    },
+    {
+      "title": "Free poster banner",
+      "body": "A moving banner promotes the free custom poster for schools that host a media day. It gives owners a concrete reason to inquire."
+    },
+    {
+      "title": "How Media Day Works",
+      "body": "This section walks new hosts through what a media day involves. It answers the practical questions that might otherwise stop an owner from reaching out."
+    },
+    {
+      "title": "Our Work and about",
+      "body": "Galleries organized by sport show the studio's work across martial arts disciplines. An about section then introduces the studio and its approach to working with schools."
+    }
+  ],
+  "built": [
+    "Dark cinematic design with sage green accents",
+    "Torii gate hero image",
+    "Inquire About a Media Day call to action",
+    "Moving free poster promotion banner",
+    "How Media Day Works section",
+    "Portfolio galleries organized by sport",
+    "About section for school owners",
+    "Media day inquiry flow"
+  ],
+  "result": [
+    "Schools now book media days from a portfolio that already shows what their students could look like on camera. Sorting galleries by sport lets each owner picture the result for their own gym. The cinematic style also gives students and parents images they want to share.",
+    "The free poster offer starts every conversation. It is visible as soon as a school owner lands, and the inquiry button is never far away, so interest turns into a booking request instead of a bookmarked page. The How Media Day Works section then answers the practical questions before the first reply."
+  ]
+}

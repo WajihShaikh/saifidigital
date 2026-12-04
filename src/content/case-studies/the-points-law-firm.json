@@ -1,0 +1,85 @@
+{
+  "slug": "the-points-law-firm",
+  "headline": "An authoritative law firm website built around the free case review",
+  "intro": "The Points Law Firm represents clients in criminal defense, tax litigation and personal injury across Texas and Louisiana. We designed and built a Squarespace site that makes a disciplined first impression and makes the free case review the main path from every page.",
+  "sector": "Legal services",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "3",
+      "label": "practice areas: criminal defense, tax litigation and personal injury"
+    },
+    {
+      "value": "2",
+      "label": "states served, Texas and Louisiana"
+    },
+    {
+      "value": "10+",
+      "label": "legal associations shown in the stats band"
+    }
+  ],
+  "overview": [
+    "The Points Law Firm provides strategic representation in three areas that rarely sit together: criminal defense, tax litigation and personal injury. It serves clients in Texas and Louisiana, and its tagline, We fight at every step, sets the tone. Many prospective clients reach the firm at a stressful moment and need to decide quickly whether to call.",
+    "We designed and built the site on Squarespace in a classic law office style, with dark brown and gold and small caps serif type. A practice areas menu covers the three specialties. Reviews and attorney pages build trust, and a Get a Free Case Review call to action appears in both the navigation and the hero."
+  ],
+  "challenge": [
+    "Legal clients make a judgment about a firm in seconds. A site that looks dated or improvised suggests the same about the representation. The firm needed a first impression that reads as established and serious, especially for criminal defense clients who may be facing charges and comparing several firms at once.",
+    "The three practice areas serve very different people, from someone in a tax dispute to someone injured in an accident. Each needed a clear route to the right information. Above all, the brief made the free case review the primary conversion. Every page had to point there without cluttering the message."
+  ],
+  "approach": [
+    {
+      "title": "Classic law office styling",
+      "body": "Dark brown, gold and small caps serif type borrow from the look of an established practice. The design signals discipline before a word is read."
+    },
+    {
+      "title": "Case review as the main action",
+      "body": "Get a Free Case Review sits in the navigation and the hero. It is the one action the site asks for on every page."
+    },
+    {
+      "title": "Practice areas in one menu",
+      "body": "A drop-down groups criminal defense, tax litigation and personal injury. Visitors go straight to the area that fits their situation."
+    },
+    {
+      "title": "Facts in a stats band",
+      "body": "A band of figures shows three practice areas, two licensed states and ten plus legal associations. It gives a sense of scale that is quick to read."
+    },
+    {
+      "title": "Trust before the call",
+      "body": "Reviews and attorney pages introduce the people behind the firm. Prospective clients know who they will speak to."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with the case review offer",
+      "body": "The first screen sets the firm's tone in dark brown and gold with small caps serif type. A Get a Free Case Review button sits in the hero and again in the navigation."
+    },
+    {
+      "title": "Three practice areas",
+      "body": "Criminal defense, tax litigation and personal injury are presented as distinct areas, also reachable from a navigation drop-down. Each one points back to the free case review."
+    },
+    {
+      "title": "Stats band with firm facts",
+      "body": "A band of figures summarizes three practice areas, two licensed states and ten plus legal associations. It answers the question of experience in a single glance."
+    },
+    {
+      "title": "Reviews and attorney profiles",
+      "body": "Client reviews and attorney pages close the trust gap before the first call. The free case review button follows, so the next step is always one click away."
+    }
+  ],
+  "built": [
+    "Dark brown and gold law office design",
+    "Small caps serif typography",
+    "Free Case Review button in the navigation",
+    "Case review call to action in the hero",
+    "Practice areas drop-down menu",
+    "Stats band with practice areas and states",
+    "Client reviews section",
+    "Attorney profile pages",
+    "Mobile menu with the review button"
+  ],
+  "result": [
+    "The site now reads as established and disciplined, which matches the firm's tagline, We fight at every step. Prospective clients see the practice areas, the states covered and the people involved without digging, and the free case review button is never more than one click away on desktop or mobile.",
+    "For the firm, the structure means enquiries begin in the right place. A visitor with a tax dispute and a visitor with a criminal charge each reach the relevant practice area, then the same simple review request. The design gives the firm a consistent presence it can extend as it adds attorneys, reviews and practice detail."
+  ]
+}

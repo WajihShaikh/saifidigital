@@ -1,0 +1,85 @@
+{
+  "slug": "apex-luxury-car-rental",
+  "headline": "A members-club website for an exotic car rental service in Mississippi",
+  "intro": "Apex Luxury Rentals rents exotic and luxury vehicles in Mississippi, delivered to the door, hotel or airport. We designed and built a Squarespace site that feels like a private club and makes renting as easy as calling or tapping.",
+  "sector": "Luxury car rental",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "4",
+      "label": "featured vehicles: Escalade V, G-Wagon, Range Rover Sport and Panamera"
+    },
+    {
+      "value": "3",
+      "label": "delivery points: door, hotel and airport"
+    },
+    {
+      "value": "2",
+      "label": "ways to drive: self-drive or chauffeur"
+    }
+  ],
+  "overview": [
+    "Apex Luxury Rentals offers exotic and luxury vehicles in Mississippi, with a fleet that includes the Escalade V, G-Wagon, Range Rover Sport and Panamera. Cars are delivered to the client's door, hotel or airport. Clients can drive themselves or book a chauffeur, and repeat customers can join the Apex Club.",
+    "We designed and built the site on Squarespace in a dark charcoal and gold automotive style. A gold Rent Now button sits in the navigation and a Call Now button in the hero. The site includes a fleet page, membership pages for the Apex Club and chauffeur options presented beside self-drive booking."
+  ],
+  "challenge": [
+    "Luxury rental customers are paying for an experience as much as a car. A site that looks like a standard rental counter, with long forms and small photos, undercuts the price and the brand. Apex needed a presence that felt exclusive, closer to a private club than a rental company.",
+    "At the same time, many rentals are decided quickly, for a weekend, an event or an arrival at the airport. The brief asked that renting be as easy as calling or tapping. Same day availability, delivery and chauffeur options had to be clear at a glance so visitors could act right away."
+  ],
+  "approach": [
+    {
+      "title": "Design like a private club",
+      "body": "Charcoal, gold and dark automotive imagery create a members-only mood. The look supports the premium price."
+    },
+    {
+      "title": "Two fast ways to rent",
+      "body": "A gold Rent Now button sits in the navigation and Call Now leads the hero. Visitors choose a tap or a call."
+    },
+    {
+      "title": "Lead with same day availability",
+      "body": "A feature row puts same day availability first, then door and airport delivery and chauffeur service. These answer the urgent questions."
+    },
+    {
+      "title": "Show the fleet by name",
+      "body": "The fleet page features each vehicle by model. Clients pick the exact car rather than a category."
+    },
+    {
+      "title": "Reward repeat clients",
+      "body": "Membership pages introduce the Apex Club for returning customers. The club feel becomes part of the business model."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with Call Now",
+      "body": "The first screen opens in charcoal and gold with a Call Now button in the hero. A gold Rent Now button stays in the navigation above it."
+    },
+    {
+      "title": "Feature row led by availability",
+      "body": "A row of features covers same day availability, door and airport delivery, and chauffeur service. Same day availability comes first, so it is the first thing every visitor reads."
+    },
+    {
+      "title": "The fleet by name",
+      "body": "The fleet section presents the Escalade V, G-Wagon, Range Rover Sport and Panamera by name. Each vehicle leads to the rental request."
+    },
+    {
+      "title": "Chauffeur and the Apex Club",
+      "body": "Chauffeur options sit beside self-drive booking for clients who would rather be driven. Membership content then introduces the Apex Club for repeat clients."
+    }
+  ],
+  "built": [
+    "Charcoal and gold automotive design",
+    "Gold Rent Now button in the navigation",
+    "Call Now button in the hero",
+    "Same day availability feature row",
+    "Door, hotel and airport delivery messaging",
+    "Fleet page with four named vehicles",
+    "Chauffeur options beside self-drive",
+    "Apex Club membership pages",
+    "Booking flow for rental requests"
+  ],
+  "result": [
+    "The rental now feels like a membership experience rather than a counter transaction. Same day availability is the first thing every visitor reads, and the call and rent buttons let a decision turn into a booking request in moments. The named fleet lets clients choose the exact car they want for the occasion.",
+    "The Apex Club pages give the business a way to keep repeat clients close. Combined with chauffeur and delivery options, the site presents Apex as a full service rather than a car lot. The structure can grow with the fleet, as new vehicles slot into the existing fleet page."
+  ]
+}

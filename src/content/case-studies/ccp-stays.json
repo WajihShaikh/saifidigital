@@ -1,0 +1,80 @@
+{
+  "slug": "ccp-stays",
+  "headline": "A lead-capture website for a UK short let manager serving landlords",
+  "intro": "CCP Stays manages short term rentals for UK landlords, from pricing and guest communication to cleaning and maintenance. We built a Squarespace site that presents the company as a premium operator and turns landlord interest into rental estimate requests.",
+  "sector": "Short let management",
+  "market": "United Kingdom",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "3",
+      "label": "fields in the rental estimate form"
+    },
+    {
+      "value": "4",
+      "label": "services explained for landlords"
+    },
+    {
+      "value": "Squarespace",
+      "label": "platform for the full build"
+    }
+  ],
+  "overview": [
+    "CCP Stays takes the day to day work of short let property off landlords' hands. It handles pricing, guest communication, cleaning, maintenance and operations, so owners earn from their property without managing guests themselves. Its pitch rests on running rentals at a higher standard than landlords could manage alone.",
+    "We designed and built the site in Squarespace with a dark charcoal and gold palette and London townhouse photography. The look signals a professional operator that landlords can trust with a valuable asset. The page is built around one action: asking for a free rental estimate."
+  ],
+  "challenge": [
+    "Landlords handing over a property want to know the operator is professional and that the numbers make sense. A site that looked like a cleaning service or a generic letting agent would not earn that trust, and it would not justify the management fee.",
+    "The site also had to produce leads the team could act on. A general contact form tends to bring vague enquiries that take several emails to qualify. CCP Stays needed enough detail from each landlord to prepare an estimate and make a useful callback."
+  ],
+  "approach": [
+    {
+      "title": "Make the estimate the offer",
+      "body": "Get Your Free Rental Estimate leads the hero, giving landlords a concrete reason to share their details."
+    },
+    {
+      "title": "Collect only what matters",
+      "body": "The lead form asks for name, email and property postcode, enough to prepare an estimate without slowing the landlord down."
+    },
+    {
+      "title": "Explain the service plainly",
+      "body": "A services explainer covers pricing, cleaning, maintenance and guest communication, so landlords see exactly what is handled."
+    },
+    {
+      "title": "Signal the standard visually",
+      "body": "Charcoal, gold and townhouse photography position CCP Stays as a premium operator, with high performing rental picked out in gold in the headline."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Townhouse hero with gold headline",
+      "body": "The first screen pairs London townhouse photography with a dark charcoal backdrop. The headline picks out high performing rental in gold, and a Book Now pill sits in the navigation."
+    },
+    {
+      "title": "Free rental estimate offer",
+      "body": "A Get Your Free Rental Estimate button gives landlords a specific reason to get in touch. It frames the first contact around their property and its potential."
+    },
+    {
+      "title": "Rental estimate form",
+      "body": "The lead capture form asks for name, email and property postcode. It gives the team what it needs to prepare an estimate before the callback."
+    },
+    {
+      "title": "Services explainer for landlords",
+      "body": "This section breaks down pricing, cleaning, maintenance and guest communication. Landlords can see each part of the work they will no longer have to do."
+    }
+  ],
+  "built": [
+    "Dark charcoal and gold design",
+    "London townhouse photography",
+    "Gold-highlighted hero headline",
+    "Free rental estimate call to action",
+    "Lead form with postcode field",
+    "Services explainer for landlords",
+    "Book Now pill button in the navigation",
+    "Mobile-ready Squarespace layout"
+  ],
+  "result": [
+    "Landlords now meet a polished operator from the first screen. The palette and photography match the kind of property CCP Stays wants to manage, which supports the case for handing a home to a professional team. The services explainer answers the question of what the fee covers.",
+    "The estimate form gives the team qualified leads to call back. Each request arrives with a postcode attached, so the first call can open with a view on the property instead of a round of basic questions. That makes each callback shorter and more useful for both sides."
+  ]
+}

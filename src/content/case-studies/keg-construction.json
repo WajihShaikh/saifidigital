@@ -1,0 +1,48 @@
+{
+  "slug": "keg-construction",
+  "headline": "A free-estimate website for a veteran-owned contractor in San Antonio",
+  "intro": "KEG Construction installs epoxy floors, builds accent walls and remodels homes across San Antonio, and its work sells best when people can see it. We built a Squarespace site that puts finished floors up front and keeps a free estimate one click away on every page.",
+  "sector": "Home contracting",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    { "value": "3", "label": "service lines: epoxy floors, accent walls and remodeling" },
+    { "value": "6", "label": "items in the main navigation, ending in the free quote" },
+    { "value": "Squarespace", "label": "platform the team updates without code" }
+  ],
+  "overview": [
+    "KEG Construction is a veteran-owned contractor based in San Antonio. The team covers three kinds of work: epoxy and garage floors, custom accent walls, and full home remodeling. Homeowners in the area usually compare a few contractors before inviting anyone over. The website has to show the quality of the finish and make the next step, a free on-site estimate, obvious.",
+    "We designed and built the site on Squarespace in a black and yellow industrial palette. Each service has its own page. A Request A Free Quote button closes out the navigation, and a tap to call button sits beside it in the hero. The layout lets the team add new project photos themselves as jobs are finished."
+  ],
+  "challenge": [
+    "Epoxy flooring is a visual sale. A glossy garage floor convinces people far more than a paragraph about coatings. The site needed close, high quality images of finished floors and walls, without letting the photography push the estimate request out of view.",
+    "The brand also had to feel like a trade you trust inside your house. Homeowners worry about pricing surprises, missed start dates and mess left behind. KEG needed those worries answered in plain terms, alongside the veteran-owned story that sets the company apart from other local contractors."
+  ],
+  "approach": [
+    { "title": "Estimate first in the header", "body": "We made Request A Free Quote the last and most visible item in the navigation. It follows the visitor onto every page." },
+    { "title": "Call and estimate together", "body": "The hero pairs a tap to call button with Get a Free Estimate. Mobile visitors can phone the office without scrolling." },
+    { "title": "Let the floors speak", "body": "We used close project imagery and a before and after slider. Visitors see the finish quality for themselves." },
+    { "title": "Answer the homeowner worries", "body": "A short section covers transparent pricing, punctuality and clean workspaces. A three question FAQ handles estimates, insurance and service area." }
+  ],
+  "tour": [
+    { "title": "Build It Right. Build It Once.", "body": "The hero introduces KEG as a veteran-owned San Antonio contractor for epoxy floors, accent walls and remodeling. Call and Get a Free Estimate buttons sit side by side above a strip of trust markers." },
+    { "title": "Expert services for your home", "body": "Three service cards cover epoxy and garage floors, custom accent walls, and remodeling. Each card links to its own detail page." },
+    { "title": "Local, reliable, veteran-owned", "body": "This section tells the company story and links to the About page. A scheduling prompt follows, asking homeowners to lock in a date for their project." },
+    { "title": "The KEG difference and transformations", "body": "Three promises cover pricing, punctuality and clean job sites. A before and after slider then shows real San Antonio projects." }
+  ],
+  "built": [
+    "Black and yellow Squarespace design",
+    "Free quote button in every header",
+    "Tap to call button for mobile",
+    "Separate pages for three service lines",
+    "Before and after comparison slider",
+    "Veteran-owned story section",
+    "Three question homeowner FAQ",
+    "Project gallery the team updates",
+    "Customer review cards"
+  ],
+  "result": [
+    "The finished work now speaks first. A visitor sees glossy floors and real before and after photos before reading any copy, and every page hands them a free estimate in a single click. Mobile visitors can call the office straight from the hero, which suits homeowners standing in their own garage.",
+    "The site also carries the reasons to choose KEG over another quote. The veteran-owned story, the pricing and punctuality promises, and the FAQ answer the usual hesitations. Because the team manages the gallery itself, the site grows with each completed job."
+  ]
+}

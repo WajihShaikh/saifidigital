@@ -1,0 +1,82 @@
+{
+  "slug": "solutions-to-your-problems",
+  "headline": "A bold trades website that turns UK homeowners into free quote requests",
+  "intro": "Solutions To Your Problems is a UK property maintenance and building services company. We designed a dark, workshop-style site that proves the work through portfolio and reviews and keeps a free quote and a phone call one tap away.",
+  "sector": "Property maintenance",
+  "market": "United Kingdom",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "2",
+      "label": "contact routes, a free quote form and click to call"
+    },
+    {
+      "value": "2",
+      "label": "service lines, property maintenance and building work"
+    },
+    {
+      "value": "Squarespace",
+      "label": "platform for the design and build"
+    }
+  ],
+  "overview": [
+    "Solutions To Your Problems is a UK company that handles property maintenance and building work for homeowners. Its brand is proud of the trade, with a crowned crest logo and a cheeky Do Not DIY message. The people it serves want a job done properly by someone they can trust inside their home.",
+    "We designed and built the site with service pages for maintenance and building work, a portfolio of completed jobs, a reviews section and social links to Facebook and Instagram. Every page leads to the same two actions: request a free quote or tap the phone number to call."
+  ],
+  "challenge": [
+    "Trades websites often look interchangeable: stock photos of hard hats, a list of services and a contact form at the bottom. Homeowners comparing several firms have little to go on, so they default to price. This company needed a site that wins trust quickly and makes it look like the premium option rather than the cheap one.",
+    "Many visitors arrive on a phone with a specific problem, like a leak or a job that has gone wrong. They want proof the team can handle it and a fast way to get in touch. The site had to show real work, real reviews and contact options without making anyone hunt for them."
+  ],
+  "approach": [
+    {
+      "title": "Lean into the workshop mood",
+      "body": "A dark style with gold serif headlines and neon accents makes the brand feel confident and premium."
+    },
+    {
+      "title": "Give the brand a character",
+      "body": "The crowned crest logo and an illustrated Do Not DIY badge add personality that generic trades sites lack."
+    },
+    {
+      "title": "Prove the work first",
+      "body": "Portfolio and reviews sections come before the quote request, so homeowners see results before they are asked for details."
+    },
+    {
+      "title": "Pair quote and call",
+      "body": "Get a Free Quote always sits beside a clickable phone number, giving visitors the choice of a form or a conversation."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Dark hero with crest and quote button",
+      "body": "The first screen introduces the crowned crest and a gold serif headline over a dark workshop backdrop. Get a Free Quote sits beside a clickable phone number."
+    },
+    {
+      "title": "Do Not DIY badge and services",
+      "body": "An illustrated Do Not DIY badge introduces the services. Clear sections cover property maintenance and building work, so visitors can match their job to the right offer."
+    },
+    {
+      "title": "Portfolio of completed jobs",
+      "body": "A portfolio section shows finished work before any sales pitch. It gives homeowners evidence of the standard they can expect in their own property."
+    },
+    {
+      "title": "Reviews and social links",
+      "body": "Customer reviews follow the portfolio and back up the photos with real experiences. Facebook and Instagram links let local customers check out the team further."
+    }
+  ],
+  "built": [
+    "Dark workshop design with gold serif headlines",
+    "Neon accent details",
+    "Crowned crest logo placement",
+    "Illustrated Do Not DIY badge",
+    "Property maintenance service page",
+    "Building services page",
+    "Portfolio of completed work",
+    "Customer reviews section",
+    "Get a Free Quote request flow",
+    "Click to call phone number"
+  ],
+  "result": [
+    "Homeowners can see the trade skills, read reviews and request a free quote in one visit, with the phone number one tap away at every step. The site does the early trust building that used to happen only after a first phone call.",
+    "The workshop style also does commercial work. It positions the company as a skilled, proud trade rather than a discount option, which supports quoting on quality instead of competing on price with every other local firm working in the area."
+  ]
+}

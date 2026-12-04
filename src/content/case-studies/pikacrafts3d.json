@@ -1,0 +1,85 @@
+{
+  "slug": "pikacrafts3d",
+  "headline": "A fan-shop Shopify store for 3D printed collectibles, with a wholesale path",
+  "intro": "PikaCrafts3D makes 3D printed, Pokemon inspired Pokéball collectibles for display, gifting and collecting. We designed and built a Shopify store with the energy of a fan shop, the structure of a real retailer and a dedicated channel for wholesale buyers.",
+  "sector": "Collectibles",
+  "market": "Online",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "100+",
+      "label": "designs referenced in the feature strip"
+    },
+    {
+      "value": "2",
+      "label": "audiences: collectors and retailers"
+    },
+    {
+      "value": "Shopify",
+      "label": "platform for the store and theme"
+    }
+  ],
+  "overview": [
+    "PikaCrafts3D is a maker of 3D printed collectibles, specializing in Pokemon inspired Pokéball designs. The pieces are made for display, gifting and collecting, and the range runs to more than one hundred designs. Customers are fans who know the source material well and expect a shop that understands it.",
+    "We designed the store and built the theme on Shopify. The look is bright yellow and white with a mascot logo, and an announcement bar promotes new Pokéball designs. The header holds a shop drop-down, search, account and cart. A For Retailers section opens a wholesale channel, and FAQ and contact pages answer collector questions."
+  ],
+  "challenge": [
+    "Hobby brands often stall between two looks. A shop that feels like a personal project struggles to earn trust for online payments, while a generic store theme loses the fan energy that draws collectors in. PikaCrafts3D needed both, a playful identity and the navigation and checkout of an established retailer.",
+    "The business also had a second audience. Retail shops interested in stocking the collectibles needed a way in that did not mix with the consumer shopping flow. With more than one hundred designs, the catalog itself also needed structure, so collectors could browse and search without getting lost."
+  ],
+  "approach": [
+    {
+      "title": "Fan energy in the branding",
+      "body": "Bright yellow, white and a mascot logo give the store a playful, collector-friendly face. It feels like a fan shop that takes itself seriously."
+    },
+    {
+      "title": "Real store structure",
+      "body": "A shop drop-down, search, account and cart sit in the header. Collectors move through a large range the way they would on any major store."
+    },
+    {
+      "title": "Say what makes it different",
+      "body": "A feature strip covers premium 3D printing, one hundred plus designs and display readiness. Each point answers a buyer's question about quality."
+    },
+    {
+      "title": "A separate wholesale door",
+      "body": "A For Retailers section gives shops their own path. Wholesale enquiries stay out of the consumer flow."
+    },
+    {
+      "title": "Keep new designs visible",
+      "body": "An announcement bar promotes new Pokéball designs. Returning collectors see what has been added right away."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Announcement bar and hero",
+      "body": "The first screen opens with a bar promoting new Pokéball designs, above a header with the mascot logo, shop menu, search, account and cart. The bright yellow and white palette sets a fan-shop tone from the start."
+    },
+    {
+      "title": "Feature strip on print quality",
+      "body": "A short strip states three reasons to buy: premium 3D printing, one hundred plus designs and display-ready pieces. It addresses quality before collectors start browsing."
+    },
+    {
+      "title": "Shop the collection",
+      "body": "Product sections bring the designs into view, with search in the header for collectors who know what they want. Each product leads to a standard Shopify cart and checkout."
+    },
+    {
+      "title": "For Retailers wholesale section",
+      "body": "A For Retailers section invites shops to stock the collectibles through a dedicated wholesale path. FAQ and contact links follow for collectors with questions."
+    }
+  ],
+  "built": [
+    "Bright yellow and white design",
+    "Mascot logo in the header",
+    "Announcement bar for new designs",
+    "Shop drop-down navigation",
+    "Search, account and cart in the header",
+    "Three-point feature strip",
+    "For Retailers wholesale section",
+    "FAQ page for collector questions",
+    "Contact page for collectors and shops"
+  ],
+  "result": [
+    "Collectors now browse a fan shop that feels official. The branding carries the enthusiasm of the hobby, while the header, search and checkout work the way shoppers expect from an established store. The feature strip and FAQ answer the usual questions about print quality and display before a collector reaches the cart.",
+    "Retailers find a dedicated wholesale path instead of a generic contact form. That gives PikaCrafts3D a second sales channel alongside direct orders, presented with the same care as the consumer store. As new Pokéball designs launch, the announcement bar and shop structure make it simple to bring them to the front."
+  ]
+}

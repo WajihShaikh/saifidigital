@@ -1,0 +1,86 @@
+{
+  "slug": "solopreneur-tools",
+  "headline": "A media-style authority site for an AI tools brand built for solo founders",
+  "intro": "Solopreneur, founded by Kevin Fernando, helps one-person businesses choose the right AI and business tools and put them to work. We built a high-contrast Squarespace content hub where tutorials and tool roundups drive the brand.",
+  "sector": "Business education",
+  "market": "International",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "15+",
+      "label": "years of business building in the credentials bar"
+    },
+    {
+      "value": "3",
+      "label": "navigation sections: Learn, Partnerships and Services"
+    },
+    {
+      "value": "3",
+      "label": "benefit areas: revenue, time and cost"
+    }
+  ],
+  "overview": [
+    "Solopreneur is an education brand for people who run a business on their own. Founder Kevin Fernando reviews AI and business tools, writes tutorials and helps solo founders build workflows that save time and money. He brings more than fifteen years of building businesses and more than ten years in SaaS marketing.",
+    "We designed and built the site on Squarespace as a content hub. The navigation is organized into Learn, Partnerships and Services, and the homepage moves from a bold hero through a benefit strip and credentials bar to the tutorials and tool guides that power the brand."
+  ],
+  "challenge": [
+    "The AI tools space is crowded with listicles and affiliate sites that all look the same. A solo founder reading them has no reason to trust one over another. Kevin needed a site with the polish of a media company, so readers would see a serious authority rather than another blog.",
+    "The brand also had to stay personal. Solo founders want advice from someone who has been in their position, not a faceless publication. The site needed to balance editorial polish with the founder's own voice and face, and to turn readers of free content into partners and clients."
+  ],
+  "approach": [
+    {
+      "title": "Design like a media brand",
+      "body": "A high-contrast dark design with yellow highlighted headlines gives the site the confidence of a publication."
+    },
+    {
+      "title": "Lead with the best tools",
+      "body": "The hero pairs a Best Tools call to action with a link to tutorials, the two things most visitors come for."
+    },
+    {
+      "title": "Speak in outcomes",
+      "body": "A benefit strip frames the content around revenue, time and cost, the results solo founders care about."
+    },
+    {
+      "title": "Show the experience",
+      "body": "A credentials bar states fifteen plus years building businesses and ten plus years in SaaS marketing."
+    },
+    {
+      "title": "Keep the founder visible",
+      "body": "Founder photography runs through the site, so the brand stays personal."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with Best Tools and tutorials",
+      "body": "The first screen uses a dark background and a yellow highlighted headline aimed at solo founders. A Best Tools button sits beside a tutorials link, the two main entry points into the content."
+    },
+    {
+      "title": "Revenue, time and cost strip",
+      "body": "A strip below the hero frames the brand around revenue, time and cost. It tells visitors what they stand to gain before they open a single guide."
+    },
+    {
+      "title": "Founder credentials bar",
+      "body": "A credentials bar lists more than fifteen years building businesses and more than ten years in SaaS marketing. Founder photography puts a face to that experience."
+    },
+    {
+      "title": "Learn, partnerships and services",
+      "body": "The page then routes visitors into learning content, partnership opportunities and paid services. Readers, tool companies and prospective clients each find their own next step."
+    }
+  ],
+  "built": [
+    "High-contrast dark design",
+    "Yellow highlighted headlines",
+    "Best Tools call to action",
+    "Tutorials link in the hero",
+    "Revenue, time and cost benefit strip",
+    "Founder credentials bar",
+    "Learn section for tutorials and guides",
+    "Partnerships section for tool companies",
+    "Services section for paid work",
+    "Founder photography throughout"
+  ],
+  "result": [
+    "Solo founders land on a credible authority brand rather than another tools blog. The tutorials and tool guides give them immediate value, and the credentials and founder photography make it clear who is behind the advice and why it is worth following.",
+    "The content hub also works as a funnel. Readers move from free tutorials toward paid services, and tool companies find a clear partnerships route. The brand now has a home that can grow with every new guide and tutorial Kevin publishes."
+  ]
+}

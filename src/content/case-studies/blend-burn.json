@@ -1,0 +1,48 @@
+{
+  "slug": "blend-burn",
+  "headline": "A membership-led website for a red light Pilates studio in The Hague",
+  "intro": "Blend and Burn is a ladies only Megaformer Pilates studio in The Hague that combines red light therapy with a coffee corner. We built a Squarespace site that sells the studio as a ritual, leads with memberships and keeps class booking effortless.",
+  "sector": "Pilates studio",
+  "market": "Netherlands",
+  "status": "Delivered",
+  "highlights": [
+    { "value": "€40", "label": "intro offer for three classes, beside Book a Class" },
+    { "value": "12", "label": "month membership with the first month free" },
+    { "value": "3", "label": "core navigation pages: packages, memberships, location" }
+  ],
+  "overview": [
+    "Blend and Burn is a women only studio in The Hague built around Megaformer Pilates. Classes run under red light and near-infrared therapy, and a coffee corner gives members a reason to linger. The studio is a mix of workout, recovery and social space, and it wanted its brand to feel that way.",
+    "We designed a moody deep red site on Squarespace with cream serif headlines. A promo bar at the top offers the first month free on twelve month memberships. The hero shows the red-lit studio and its Megaformer machines. Packages, memberships and the location page share one simple navigation."
+  ],
+  "challenge": [
+    "Boutique studios often sell single classes and drop-in passes, which keeps revenue unpredictable. Blend and Burn wanted memberships to be the main offer. The site had to make a long commitment feel attractive while still giving curious newcomers an easy first step.",
+    "The concept is also unusual. Megaformer Pilates, red light therapy and a coffee corner are three ideas a visitor may not know. The site needed to show the studio and name the classes quickly, so a visitor understood the experience before reaching the pricing."
+  ],
+  "approach": [
+    { "title": "Membership offer at the top", "body": "A promo bar above the header offers the first month free on twelve month memberships. Every visit starts with the anchor offer." },
+    { "title": "Low-risk first step beside it", "body": "Book a Class sits next to the three classes for €40 intro offer. Newcomers have an easy way in." },
+    { "title": "Show the room", "body": "The hero uses the red-lit studio and Megaformer machines. The concept makes sense at a glance." },
+    { "title": "Name every class", "body": "A moving marquee lists each signature class. Visitors learn the program without opening a timetable." },
+    { "title": "Ritual over gym styling", "body": "Deep red, cream serif type and a calm layout position the studio as wellness rather than a workout factory." }
+  ],
+  "tour": [
+    { "title": "Membership promo bar", "body": "A bar across the top offers the first month free on twelve month memberships. It frames the membership as the main way to join." },
+    { "title": "Red-lit studio hero", "body": "The hero shows the studio under red light with its Megaformer machines. Book a Class and the three classes for €40 offer sit side by side." },
+    { "title": "Signature class marquee", "body": "A moving band names every signature class the studio runs. It gives a quick sense of the program before any pricing appears." },
+    { "title": "Packages and memberships", "body": "The next sections lay out class packages and membership options. A location page link helps visitors plan their first visit." }
+  ],
+  "built": [
+    "Deep red Squarespace design with cream serif type",
+    "First month free promo bar",
+    "Book a Class button in the hero",
+    "Three classes for €40 intro offer",
+    "Moving signature class marquee",
+    "Class packages overview page",
+    "Membership options and pricing page",
+    "Location page for the studio"
+  ],
+  "result": [
+    "The studio now reads as a wellness ritual rather than a gym class. The red-lit photography, warm type and calm layout match the experience inside, and the Megaformer concept is clear from the first screen. Visitors understand the red light, the machines and the coffee corner before they see a price.",
+    "The membership offer anchors every visit, while the €40 intro pack gives newcomers a simple way to try a class. Both sit within one tap of booking. Packages, memberships and location are grouped in a short navigation, so a visitor can choose a plan and find the studio without searching."
+  ]
+}

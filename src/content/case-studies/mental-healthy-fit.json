@@ -1,0 +1,48 @@
+{
+  "slug": "mental-healthy-fit",
+  "headline": "One home for programs, films, events and donations at a mental health nonprofit",
+  "intro": "Mental Healthy F.i.T. is a nonprofit that uses films, workshops and practical tips to raise mental health awareness. We built a Squarespace site that brings its programs, short films, events and online donations together in one friendly, easy to navigate place.",
+  "sector": "Nonprofit",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    { "value": "3", "label": "content pillars: films, ideas and tips" },
+    { "value": "1", "label": "online donation flow, linked from the navigation" },
+    { "value": "3", "label": "more websites the client trusted us with after launch" }
+  ],
+  "overview": [
+    "Mental Healthy F.i.T. is a Utah-based nonprofit that teaches mental health awareness through creative work. It runs programs and workshops for youth, workplaces and treatment centers, produces short films called Feel Reels, and shares practical tips and materials. Before this project, that work lived in different places with no single front door.",
+    "We designed a bright, friendly site on Squarespace that suits a sensitive subject. The navigation groups content under Programs, Explore, Resources and Impact, with Events and Donate alongside. Donations are set up so supporters can give in a few taps. After launch, the client came back to us for three more websites."
+  ],
+  "challenge": [
+    "The organization does many things at once. It runs workshops, produces films, hosts events, publishes blogs and shares materials. A visitor could easily get lost, and a donor might never understand the full scope of the work. The site needed a clear structure that showed the whole mission without overwhelming anyone.",
+    "Mental health also calls for care in tone. The design had to feel hopeful and approachable rather than clinical or heavy. At the same time, the nonprofit needed a dependable way to collect donations online, since public support funds its programs."
+  ],
+  "approach": [
+    { "title": "Organize around three pillars", "body": "We structured the homepage around films, ideas and tips. Each pillar links to its own area of the site." },
+    { "title": "Group the navigation", "body": "Programs, Explore, Resources and Impact gather related pages under clear folders. Visitors browse without a long menu." },
+    { "title": "Bright and friendly tone", "body": "We chose a light, warm visual style for a sensitive subject. It invites people in rather than making them uneasy." },
+    { "title": "Donations in a few taps", "body": "We set up online giving and kept Donate in the main navigation. Supporters can give from any page." }
+  ],
+  "tour": [
+    { "title": "Innovative education for mental health", "body": "The hero states the mission of mental health awareness through films, ideas and tips. A short line underneath frames the work as changing minds through creative methods." },
+    { "title": "Films, ideas and tips", "body": "Three blocks introduce the organization's pillars. Each one links to Feel Reels, programs or tips so visitors can choose where to start." },
+    { "title": "Making sense of mental health", "body": "This section explains the creative approach behind the programs and films. Featured mental health videos follow, with a link to watch more Feel Reels." },
+    { "title": "Materials and partners", "body": "A materials section offers educational resources for workplaces, youth and communities. Partner logos and a closing mission statement lead to programs and tips." }
+  ],
+  "built": [
+    "Bright Squarespace design for a sensitive topic",
+    "Homepage organized around three pillars",
+    "Programs and workshops page",
+    "Feel Reels short film library",
+    "F.i.T. Tips and materials pages",
+    "Events page for upcoming gatherings",
+    "Online donation setup",
+    "Impact overview and blog",
+    "Grouped folder navigation"
+  ],
+  "result": [
+    "The nonprofit now has a single home for its programs, films, events and donations. Visitors can understand the full mission from the homepage, then go deeper into whichever part matters to them. Donors see the range of the work before they give.",
+    "Supporters can donate in a few taps from any page, and the team manages its own content as new films and events are added. The relationship continued after launch. The client trusted us with three more websites, which says more about the work than any claim we could make."
+  ]
+}

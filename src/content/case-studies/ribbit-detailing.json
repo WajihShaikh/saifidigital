@@ -1,0 +1,50 @@
+{
+  "slug": "ribbit-detailing",
+  "headline": "A booking-first website for a mobile auto detailer in North Dallas",
+  "intro": "Ribbit Detailing brings premium car care to driveways, offices and parking garages across North Dallas, and its customers compare detailers fast. We built a WordPress site where packages, pricing and an online booking flow sit one tap apart on every page.",
+  "sector": "Auto detailing",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    { "value": "$2,800", "label": "project value, design and WordPress build" },
+    { "value": "4", "label": "service categories, each with its own pricing" },
+    { "value": "6", "label": "steps in the booking walkthrough on the homepage" }
+  ],
+  "overview": [
+    "Ribbit is a mobile detailing company that works across Dallas, Frisco, Plano, Allen and McKinney. The detailer comes to the customer, so the business does not rely on a storefront or walk-in traffic. Most new customers arrive through search and referrals. That makes the website the first real conversation Ribbit has with a buyer, and often the only one before they decide to book.",
+    "We designed and built the site in WordPress with Elementor. The owner can edit every package and price himself without calling us. The site covers personal and business detailing, ceramic coating, window tint, add-ons, gift cards and location pages. Each of those routes ends at the same booking popup, with call and text options right beside it."
+  ],
+  "challenge": [
+    "Detailing customers shop with three questions in mind. Who comes to me, what does it cost, and when can I book? A site that hides pricing or sends people to a contact form loses them to the next result. Ribbit needed every visitor to see those answers within one screen, then book without hunting for a button.",
+    "The second goal was repeat business. A one-off detail is a single sale, while a service plan brings the customer back every month or quarter. Ribbit wanted plans presented as the smarter choice, not buried in a footer. The premium ceramic coating service also needed enough room to justify its price."
+  ],
+  "approach": [
+    { "title": "Booking reachable from everywhere", "body": "We placed a Book button in the header, the hero and every service block. Each one opens the same booking popup, so there are no dead ends." },
+    { "title": "Pricing in the open", "body": "Each package links to a pricing page with anchors for detailing, add-ons, ceramic coating and tint. Customers compare without asking for a quote." },
+    { "title": "Plans as the default upsell", "body": "A savings banner above the header points to monthly, bi-monthly and quarterly service plans. The same offer repeats beside the booking actions." },
+    { "title": "Trust before the keys", "body": "We set the rating, insurance and satisfaction notes directly under the hero buttons. Those are the checks people make before letting a stranger work on their car." },
+    { "title": "Owner-editable build", "body": "We structured the Elementor templates so prices and packages are plain fields. The owner updates them in minutes when the offer changes." }
+  ],
+  "tour": [
+    { "title": "We Hop. You Shine. hero", "body": "The first screen states the promise of premium detailing at home, at work or in a garage across North Dallas. Book, call and text buttons sit together, with six trust badges underneath." },
+    { "title": "The Ribbit Difference", "body": "This section explains the mobile model in six short blocks, from concierge convenience to consistent care. It answers why a customer would choose a detailer who comes to them." },
+    { "title": "Explore Ribbit, personal and business", "body": "A toggle splits the offer into personal services and business services such as fleet pricing and simplified billing. Each side ends with its own booking or quote button." },
+    { "title": "How to book a detail", "body": "Six numbered steps walk the customer from tapping Book to rating the finished car. It removes uncertainty about what happens after the booking is confirmed." }
+  ],
+  "built": [
+    "WordPress build with Elementor templates",
+    "Booking popup linked from every page",
+    "Call and text buttons in the hero",
+    "Savings banner for service plans",
+    "Dedicated ceramic coating page",
+    "Pricing page with anchored service sections",
+    "Personal and business service toggle",
+    "Five city location pages",
+    "Gift card and FAQ pages",
+    "Google review feed on the homepage"
+  ],
+  "result": [
+    "Every route through the site now ends at the same place, a booked detail. Packages, pricing and the booking popup are never more than one tap apart. The ceramic coating page gives the premium service space to explain itself, and the plan banner keeps recurring care in view on every visit.",
+    "The trust badges, five star rating and fully insured notes answer the questions detailing customers ask before they hand over their keys. The owner manages his own prices and packages, so the site keeps pace with the business without a developer in the loop."
+  ]
+}

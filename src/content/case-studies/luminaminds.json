@@ -1,0 +1,86 @@
+{
+  "slug": "luminaminds",
+  "headline": "A calm, booking-first website for a Hong Kong counselling and family practice",
+  "intro": "LuminaMinds is a Hong Kong counselling, parenting and wellbeing practice for children, families, schools and professionals. We built a Squarespace site that reassures worried parents first and makes a free discovery call the easiest next step.",
+  "sector": "Counselling",
+  "market": "Hong Kong",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "6",
+      "label": "service areas, from children to workplaces"
+    },
+    {
+      "value": "4",
+      "label": "steps in the how-it-works path"
+    },
+    {
+      "value": "2",
+      "label": "booking options, a free call or a session"
+    }
+  ],
+  "overview": [
+    "LuminaMinds is led by Heide, a psychotherapist and family mental health specialist based in Central, Hong Kong. She works with individuals, families, schools and organizations. The practice offers counselling for adults, children and teens, positive parenting coaching, mindfulness training, and wellbeing programs for schools and workplaces.",
+    "We designed and built the site in Squarespace with a dark green, blush and cream palette. The tone is warm and nurturing rather than clinical. Every section is written to lower anxiety for a parent who may be looking for help for the first time, and to make the practice feel approachable before any booking is requested."
+  ],
+  "challenge": [
+    "Parents choosing support for a child are often anxious and unsure what kind of help they need. They need reassurance first, credentials second and a booking path third. A site that opened with qualifications or a price list would have lost them before they felt understood.",
+    "The practice also serves very different groups. Schools booking educator training and companies booking resilience programs ask different questions from a parent of a teen. Each audience needed to find its own service quickly, without the homepage feeling crowded or losing its calm, personal tone."
+  ],
+  "approach": [
+    {
+      "title": "Lead with a free call",
+      "body": "Book a Free Discovery Call appears in the hero, the navigation and the footer, as the lowest-commitment first step."
+    },
+    {
+      "title": "Group services by audience",
+      "body": "Six service cards cover adults, children and teens, families, mindfulness, schools and workplaces, so each visitor finds their own entry point."
+    },
+    {
+      "title": "Introduce the person",
+      "body": "A Meet Heide section explains her background and approach in her own voice, before any request to book."
+    },
+    {
+      "title": "Make the process visible",
+      "body": "A four-step how-it-works section shows what happens from the first conversation to lasting change."
+    },
+    {
+      "title": "Offer familiar channels",
+      "body": "A WhatsApp contact path and an FAQ page answer questions in the way Hong Kong parents already communicate."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with two booking options",
+      "body": "The first screen describes counselling, parenting and wellbeing support for children, teens, parents, educators and teams. Two buttons offer a free discovery call or a counselling session."
+    },
+    {
+      "title": "Trust numbers and introduction",
+      "body": "A row of counters covers speaking engagements, educators trained, parent workshops and clients served. The next section explains counselling as a calm, collaborative space."
+    },
+    {
+      "title": "Support for every audience",
+      "body": "Six cards set out services for adults, children and teens, families, mindfulness, schools and workplaces. Each card says plainly who it is for and what it covers."
+    },
+    {
+      "title": "Meet Heide and how it works",
+      "body": "A personal introduction from the founder builds trust in the person behind the practice. A four-step process then shows the path from first call to lasting change."
+    }
+  ],
+  "built": [
+    "Dark green, blush and cream palette",
+    "Schedule a Free Call button in the navigation",
+    "Six audience-based service cards",
+    "Trust counters for sessions, schools and clients",
+    "Meet Heide founder section",
+    "Four-step how-it-works section",
+    "Google reviews section",
+    "FAQ page for parents' common questions",
+    "WhatsApp contact path",
+    "Mindfulness pages for adults and kids"
+  ],
+  "result": [
+    "The site lowers the barrier to the first conversation, which is the most important step in counselling. A parent can understand who Heide is, see the support available for their situation and book a free call without committing to anything.",
+    "Schools and companies now have their own entry points, so the practice can grow its workshop and training work alongside private sessions. The calm palette, plain language and visible WhatsApp option make the site feel like a safe place to start, whatever language or channel a family prefers."
+  ]
+}

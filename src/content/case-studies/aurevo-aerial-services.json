@@ -1,0 +1,85 @@
+{
+  "slug": "aurevo-aerial-services",
+  "headline": "A corporate front for a nationwide aerial imaging network, built around quotes",
+  "intro": "Aurevo coordinates local drone pilots, capture plans and quality reviews so organizations get consistent aerial imaging across the United States. We designed and built a Squarespace site that presents the network as one accountable company, with quote requests at the center.",
+  "sector": "Aerial imaging",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "3",
+      "label": "promises in the feature strip: one contact, quality review, nationwide capacity"
+    },
+    {
+      "value": "2",
+      "label": "first actions: Request a Quote and Book Now"
+    },
+    {
+      "value": "Squarespace",
+      "label": "platform, with a quote flow built in"
+    }
+  ],
+  "overview": [
+    "Aurevo is a drone and aerial imaging coordination service. Instead of flying every job itself, it works with a vetted network of local pilots, sets the capture plan for each project and reviews the results for quality. Organizations that need imagery in many locations get one point of contact and a consistent standard.",
+    "We designed and built the site on Squarespace in a corporate navy and teal palette over full-bleed aerial photography. It includes a services section for each imaging use case, a preferred pilot network page that explains the vetted model, a Request a Quote flow and a Book Now button in the navigation for clients ready to schedule."
+  ],
+  "challenge": [
+    "A distributed service has a credibility problem. Buyers worry that a network of independent pilots means uneven quality, missed deadlines and nobody to call when something goes wrong. Aurevo's real value, coordination and review, stays invisible unless the site explains it clearly.",
+    "The brief asked for a corporate front that feels like one company, with quoting at the center. The site also had to serve a second audience, drone pilots who might join the network, without letting that path distract from client enquiries. Quote requests needed enough context to arrive ready for a proper reply."
+  ],
+  "approach": [
+    {
+      "title": "Present one accountable partner",
+      "body": "Navy and teal with full-bleed aerial imagery give the brand a corporate, unified look. The network sits behind a single company face."
+    },
+    {
+      "title": "Quote first, pilots second",
+      "body": "Request a Quote leads in the hero, with the pilot network link beside it. Clients and pilots each see their path without competing."
+    },
+    {
+      "title": "Explain the vetted model",
+      "body": "A preferred pilot network page sets out how pilots are selected and reviewed. It turns a possible weakness into a reason to trust."
+    },
+    {
+      "title": "Name the three promises",
+      "body": "A feature strip covers one point of contact, quality review and nationwide capacity. These answer a buyer's main worries."
+    },
+    {
+      "title": "Fast path to schedule",
+      "body": "Book Now sits in the navigation for clients who already know what they need. Everyone else starts with a quote."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero over aerial photography",
+      "body": "The first screen sets a navy and teal headline over a full-bleed aerial photo. Request a Quote leads, with a link to the pilot network beside it and Book Now in the navigation."
+    },
+    {
+      "title": "Feature strip of three promises",
+      "body": "A short strip states three promises: one point of contact, quality review and nationwide capacity. It answers the main doubts about working with a network early on."
+    },
+    {
+      "title": "Services by use case",
+      "body": "A services section breaks aerial imaging into use cases so each client can recognize its own project. Each service leads back to the quote request."
+    },
+    {
+      "title": "Preferred pilot network",
+      "body": "A section on the preferred pilot network explains how local pilots are vetted and coordinated. It links to a full page for pilots and clients who want the detail."
+    }
+  ],
+  "built": [
+    "Navy and teal corporate design",
+    "Full-bleed aerial photography",
+    "Request a Quote button in the hero",
+    "Book Now button in the navigation",
+    "Quote flow for pre-qualified requests",
+    "Three-point feature strip",
+    "Services section by imaging use case",
+    "Preferred pilot network page",
+    "Pilot network link beside the quote button"
+  ],
+  "result": [
+    "Clients now see a single accountable partner rather than a loose network. The feature strip and pilot network page explain how Aurevo controls quality, and the corporate design backs that up. Quote requests arrive pre-qualified, from visitors who already understand how the service works before they get in touch.",
+    "The site also gives Aurevo a clean way to grow both sides of its business. Clients find a quote path on every page, and pilots find a dedicated explanation of the network. As Aurevo adds use cases, new services can slot into the existing section without changing the structure of the site."
+  ]
+}

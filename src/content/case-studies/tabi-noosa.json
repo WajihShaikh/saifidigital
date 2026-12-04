@@ -1,0 +1,82 @@
+{
+  "slug": "tabi-noosa",
+  "headline": "A concierge-style Squarespace site for a Noosa holiday rental manager",
+  "intro": "TABI NOOSA manages holiday rentals and offers transfers and owner services in Noosa Heads, Australia. We built a boutique Squarespace site that gives guests a clear path to book and gives property owners a clear path to request an appraisal.",
+  "sector": "Holiday rentals",
+  "market": "Australia",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "7",
+      "label": "pages in the main navigation"
+    },
+    {
+      "value": "2",
+      "label": "audiences, guests and property owners"
+    },
+    {
+      "value": "3",
+      "label": "steps in the owner onboarding process"
+    }
+  ],
+  "overview": [
+    "TABI NOOSA is a local team managing holiday rental properties in Noosa Heads and the surrounding Sunshine Coast. It looks after housekeeping, guest care, pricing and bookings for owners, and it runs transfers for guests. The brand draws on Japanese-inspired hospitality, with attention to detail and a personal approach to every stay.",
+    "We designed and built the site in Squarespace using a chocolate brown and cream palette suited to boutique hospitality. The site serves two very different visitors. Guests want to see the properties and book. Owners want to know their investment is in careful hands."
+  ],
+  "challenge": [
+    "TABI NOOSA sits at the premium end of the market, but a typical rental listing site makes every manager look the same. The site needed to feel like a concierge, not a listing agency, so that both guests and owners would sense the standard before reading a word.",
+    "Guests and owners also needed separate paths without the site splitting into two. A guest looking for a weekend stay should not wade through management fees, and an owner comparing managers should find the services, process and audit offer without hunting."
+  ],
+  "approach": [
+    {
+      "title": "Two paths from the hero",
+      "body": "The first screen offers Request a Rental Appraisal for owners and Find Your Noosa Stay for guests, side by side."
+    },
+    {
+      "title": "Book Now always visible",
+      "body": "A Book Now button sits in the navigation on every page, so a guest is never more than one click from booking."
+    },
+    {
+      "title": "Speak to owners directly",
+      "body": "A For Property Owners section, a four-part services block and a three-step process explain what hands-off management looks like."
+    },
+    {
+      "title": "Let the place sell itself",
+      "body": "Featured property cards and a gallery page show the homes and the Noosa setting before any sales copy."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with owner and guest paths",
+      "body": "The opening screen introduces full-service holiday rental and Airbnb management in Noosa. Two buttons split visitors into owners requesting an appraisal and guests finding a stay."
+    },
+    {
+      "title": "Trust strip and owner section",
+      "body": "A short strip notes the number of properties managed and the local, full-service team. The owner section that follows explains how the team handles housekeeping, maintenance and guest communication."
+    },
+    {
+      "title": "Every detail considered",
+      "body": "Four service pillars cover property care, guest service, pricing and occupancy, and effortless ownership. Each one is a short, plain description of what the team takes off the owner's plate."
+    },
+    {
+      "title": "Featured Noosa stays",
+      "body": "Property cards show selected Noosa homes with guest, bedroom and bathroom counts. Each card links to the property, and a Discover More button opens the wider collection."
+    }
+  ],
+  "built": [
+    "Chocolate brown and cream boutique design",
+    "Book Now button in the navigation",
+    "Find Your Noosa Stay hero call to action",
+    "Rental appraisal request for owners",
+    "Featured property cards with room details",
+    "Services and transfers pages",
+    "Gallery page for the Noosa experience",
+    "Revenue Audit page for property investors",
+    "Three-step owner onboarding section",
+    "Guest reviews section"
+  ],
+  "result": [
+    "Owners and guests now each find their own path from the first screen. Guests move from featured stays to booking, while owners move from the services block to an appraisal request. Neither group has to read content meant for the other.",
+    "The presentation finally matches the price point of the properties. The palette, photography and pacing give TABI NOOSA the feel of a boutique hospitality brand, which supports both nightly rates for guests and confidence for owners choosing who manages their home."
+  ]
+}

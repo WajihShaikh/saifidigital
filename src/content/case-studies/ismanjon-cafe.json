@@ -1,0 +1,48 @@
+{
+  "slug": "ismanjon-cafe",
+  "headline": "A warm, bilingual website for a specialty coffee lounge in Sharjah",
+  "intro": "Ismanjon Cafe is a coffee lounge in Sharjah that serves English and Arabic speaking guests from morning into late night. We built a Squarespace site that presents the menu, the space and the hours in both languages with the same warmth as the lounge itself.",
+  "sector": "Hospitality",
+  "market": "United Arab Emirates",
+  "status": "Live",
+  "highlights": [
+    { "value": "2", "label": "languages, English and Arabic" },
+    { "value": "7", "label": "menu categories presented on the site" },
+    { "value": "5", "label": "menu pages under Explore Menu" }
+  ],
+  "overview": [
+    "Ismanjon Cafe is a specialty coffee lounge on the ground floor of Burj Al Nahda. It serves hot and cold drinks, fresh juices, cocktails, snacks, desserts and shisha. Guests come for morning coffee, afternoon meetups and late evenings with friends. Its customers speak English and Arabic, and the brand already used both.",
+    "We designed the site on Squarespace in burgundy, gold and cream. A language switcher sits in the navigation, and the hero pairs an English headline with an Arabic line. Explore Menu opens into separate pages for beverages, cocktails, signature drinks and desserts, sandwiches and snacks, and shisha. A gallery and contact page round out the site."
+  ],
+  "challenge": [
+    "A lounge sells an atmosphere as much as a drink. The site had to feel premium and cozy, show the space well and still let a guest check the menu quickly on a phone. Generic cafe templates tend to look either cold or cluttered, and neither matched the brand.",
+    "The site also had to serve two language communities without feeling like a translation bolted on. Practical details mattered too. Guests want the opening hours, the exact location and a way to ask a question before they head over, and the cafe handles most enquiries on WhatsApp."
+  ],
+  "approach": [
+    { "title": "Bilingual from the first line", "body": "The hero sets English and Arabic together, and a language switcher stays in the header. Neither audience feels like an afterthought." },
+    { "title": "Menu split into pages", "body": "We gave each part of the offer its own menu page. Guests jump to the drinks or food they want." },
+    { "title": "Practical facts up front", "body": "Opening hours, menu categories and location sit in three cards under the hero. A guest can plan a visit without scrolling." },
+    { "title": "WhatsApp as the contact path", "body": "The FAQ and footer point to the cafe's WhatsApp number for directions and menu questions. That matches how guests already reach the team." }
+  ],
+  "tour": [
+    { "title": "Where every visit becomes a moment", "body": "The hero sets the English headline beside an Arabic line, with Explore Menu and Plan Your Visit buttons. Three cards below cover opening hours, menu categories and the Burj Al Nahda location." },
+    { "title": "Our story", "body": "This section describes the lounge as a place for conversation, comfort and connection. A short pull quote and a Discover the Experience link lead to the gallery." },
+    { "title": "Discover flavours for every moment", "body": "Six cards introduce hot drinks, cold drinks, fresh juices, cocktails, sandwiches and desserts. Each card links to the matching menu page." },
+    { "title": "More than a cafe, a place to slow down", "body": "Three short points cover the atmosphere, the curated menu and the hospitality. A four question FAQ follows with hours, location, menu and WhatsApp contact." }
+  ],
+  "built": [
+    "Burgundy, gold and cream Squarespace design",
+    "English and Arabic presentation",
+    "Language switcher in the navigation",
+    "Explore Menu with five menu pages",
+    "Six menu category cards on the homepage",
+    "Gallery of the lounge and drinks",
+    "Opening hours and location cards",
+    "FAQ with WhatsApp contact details",
+    "Guest review section"
+  ],
+  "result": [
+    "The cafe now presents itself online the way it does in person. The palette, photography and copy carry the warm lounge feel, and both language communities see themselves in the first screen. Guests can browse the full menu by category before they arrive.",
+    "The practical questions are answered early. Hours, location and the WhatsApp number appear on the homepage and in the footer, so a guest can decide and get directions in a minute. The menu pages give the team a simple place to update drinks and food as the offer changes."
+  ]
+}

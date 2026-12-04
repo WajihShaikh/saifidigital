@@ -1,0 +1,86 @@
+{
+  "slug": "jumpsocks-portal",
+  "headline": "A custom ordering portal for a Dutch grip sock maker and its trampoline parks",
+  "intro": "JumpSocks makes grip socks for trampoline parks. We built a custom web app where each park logs in to see its own designs and stock and reorder in seconds, while the JumpSocks team runs orders, stock and clients from one admin dashboard.",
+  "sector": "B2B manufacturing",
+  "market": "Netherlands",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "2",
+      "label": "dashboards, one for parks and one for the JumpSocks team"
+    },
+    {
+      "value": "200",
+      "label": "pairs per box, the standard order unit"
+    },
+    {
+      "value": "Custom",
+      "label": "web application, coded from scratch"
+    }
+  ],
+  "overview": [
+    "JumpSocks is a Dutch company that makes grip socks for trampoline parks. Each park has its own sock design and reorders as stock runs down. The business runs on repeat orders from a known set of clients, which makes it a natural fit for a self-service portal rather than email threads and spreadsheets.",
+    "We built a custom web application with two sides. Parks get a secure client space showing their sock design with its photo, their stock and their order history. The JumpSocks team gets an admin dashboard for orders, stock and clients. Orders are placed in boxes of 200 pairs, at any time."
+  ],
+  "challenge": [
+    "Reordering by email is slow for both sides. A park manager has to remember which design they use, check how many pairs are left and wait for a reply. Each message lands with the JumpSocks team as manual work, and details like design versions and quantities are easy to mix up.",
+    "An off-the-shelf store did not fit either. Each park should see only its own designs and history, not a public catalog. The team needed one place to manage every client, every order and every stock level, and the client side had to be simple enough to use without training."
+  ],
+  "approach": [
+    {
+      "title": "Give every park its own space",
+      "body": "Each park logs in to a secure client area that shows only its own sock designs, stock and orders."
+    },
+    {
+      "title": "Make reordering a few clicks",
+      "body": "Orders are placed in boxes of 200 pairs from the client dashboard, at any time of day."
+    },
+    {
+      "title": "Keep a full order history",
+      "body": "Every order is saved to the park's history, so repeat orders and records are easy to check."
+    },
+    {
+      "title": "Run the business from one view",
+      "body": "The admin dashboard brings orders, stock and clients together for the JumpSocks team."
+    },
+    {
+      "title": "Build it custom",
+      "body": "We coded the app from scratch so the data model matches how JumpSocks actually sells."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Client portal welcome panel",
+      "body": "The first screen introduces the JumpSocks client portal with a short promise: your socks, ready to order. Three points explain ordering in boxes of 200 pairs, seeing your own design and keeping every order in history."
+    },
+    {
+      "title": "Secure login form",
+      "body": "Beside the welcome panel, a simple form lets each park log in to its own space. A forgotten password link and a route back to the main website keep the screen self-explanatory."
+    },
+    {
+      "title": "Client dashboard for each park",
+      "body": "After logging in, a park sees its own sock designs with photos and its current stock. Reordering takes a few clicks, in boxes of 200 pairs."
+    },
+    {
+      "title": "Admin dashboard for the team",
+      "body": "The JumpSocks team works from a separate admin dashboard. Orders, stock and client accounts are all managed in one place."
+    }
+  ],
+  "built": [
+    "Custom-coded web application",
+    "Secure login for each trampoline park",
+    "Client dashboard with own sock designs",
+    "Design photos for every park",
+    "Stock levels per client",
+    "Reorders in boxes of 200 pairs",
+    "Saved order history",
+    "Admin dashboard for orders",
+    "Admin stock and client management",
+    "Forgotten password flow"
+  ],
+  "result": [
+    "Parks now reorder on their own in seconds, without emails or waiting for a reply. Each manager sees exactly their design, their stock and their past orders, so there is no guesswork about which socks to request or how many are left.",
+    "On the other side, the JumpSocks team runs orders, stock and clients from one place instead of an inbox. The portal turns repeat ordering into a routine task and gives the business a clear record of every client relationship it serves."
+  ]
+}

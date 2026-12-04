@@ -1,0 +1,86 @@
+{
+  "slug": "semsem",
+  "headline": "An order-first website for a Mediterranean restaurant chain",
+  "intro": "Semsem serves fresh Mediterranean food for pickup and delivery across its locations. We designed and built a WordPress site that turns a craving into an order, with ordering one tap from the first screen on any device.",
+  "sector": "Restaurant",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "2",
+      "label": "ways to order: online for pickup and delivery, or by phone"
+    },
+    {
+      "value": "4",
+      "label": "core sections: menu, locations, catering and franchise"
+    },
+    {
+      "value": "WordPress",
+      "label": "platform, with online ordering built in"
+    }
+  ],
+  "overview": [
+    "Semsem is a Mediterranean restaurant chain built around fresh food and an online ordering flow for pickup and delivery. Its customers arrive from search, maps and shared links, often on a phone and often already hungry. The site has one main job, which is to get them from the first screen into an order before the moment passes.",
+    "We designed and built the site on WordPress. The design uses warm cream and brown tones with bold serif headlines, so it feels like a place to eat rather than a corporate page. Menu, locations, catering and franchise sections cover the full business, while ordering stays in the hero and the header."
+  ],
+  "challenge": [
+    "Restaurant sites lose orders in small ways. A slow menu, a hidden order button or a confusing location picker can send a hungry visitor to a delivery app or a competitor. Semsem needed the order path to be the first and clearest thing on every screen, on desktop and on mobile.",
+    "At the same time, the restaurant has more than one audience. Catering clients need a different conversation from someone ordering lunch, and potential franchise partners need a separate path again. The brief was to serve all of them without letting the secondary paths compete with the order button."
+  ],
+  "approach": [
+    {
+      "title": "Ordering in the first screen",
+      "body": "Start Your Order and Order Online buttons sit in the hero and the header. A visitor never has to scroll to begin an order."
+    },
+    {
+      "title": "Phone orders alongside online",
+      "body": "A call us button sits next to the ordering actions. Customers who prefer to phone in have a direct line."
+    },
+    {
+      "title": "Warm, food-first design",
+      "body": "Cream and brown tones with bold serif headlines set a relaxed, appetizing mood. The palette lets the food lead."
+    },
+    {
+      "title": "Separate catering and franchise paths",
+      "body": "Catering and franchise each have their own section. Larger enquiries are routed away from the everyday order flow."
+    },
+    {
+      "title": "Tuned for every screen",
+      "body": "We tuned ordering messages and button placement for both desktop and mobile layouts. The order button stays easy to reach on a small screen."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with Start Your Order",
+      "body": "The first screen opens with a bold serif headline and a Start Your Order button, with a call us option beside it. The header repeats Order Online, so ordering stays one tap away as the page scrolls."
+    },
+    {
+      "title": "The full Semsem menu",
+      "body": "The menu section introduces the food in the same warm cream and brown palette. Each route through the menu leads back to the order flow."
+    },
+    {
+      "title": "Locations for pickup and delivery",
+      "body": "A locations section helps visitors find the nearest restaurant for pickup or delivery. It answers the question of where before the customer commits to an order."
+    },
+    {
+      "title": "Catering and franchise",
+      "body": "Catering and franchise sections cover larger orders and longer-term partnerships. They sit below ordering so they never compete with it."
+    }
+  ],
+  "built": [
+    "Start Your Order button in the hero",
+    "Order Online button in the header",
+    "Call us button for phone orders",
+    "Menu section covering the full offer",
+    "Locations section for pickup and delivery",
+    "Catering section for larger orders",
+    "Franchise section for growth enquiries",
+    "Warm cream and brown visual design",
+    "Bold serif headline typography",
+    "Desktop and mobile ordering layouts"
+  ],
+  "result": [
+    "Hungry visitors now reach the order flow in one tap from the first screen, whether they arrive from search, a map listing or a shared link. The path from craving to checkout is short and clear, and customers who would rather call have the phone option right beside the order button.",
+    "Semsem also has a site that represents the whole business. Catering clients and potential franchise partners find their own sections without getting in the way of everyday orders. The warm design gives the brand one consistent face across locations, and the WordPress build lets the team update menus and sections as the chain grows."
+  ]
+}

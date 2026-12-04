@@ -1,0 +1,86 @@
+{
+  "slug": "curious-minds",
+  "headline": "An illustrated bookshop site for a children's science story publisher",
+  "intro": "Curious Minds Explorers Publishing writes science adventure stories for children from age one to twelve. We built a bright, hand-drawn Squarespace site with a full book showcase and a cart, so the catalog sells straight from the homepage.",
+  "sector": "Children's publishing",
+  "market": "International",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "13",
+      "label": "books in the homepage showcase, each with its age range"
+    },
+    {
+      "value": "3",
+      "label": "new titles previewed in a coming soon section"
+    },
+    {
+      "value": "5",
+      "label": "pages in the main navigation"
+    }
+  ],
+  "overview": [
+    "Curious Minds Explorers Publishing creates adventure stories that mix science, creativity and cultural wisdom. Its recurring characters, including Zora and Lily, Colin, Nashe and Itai, explore topics from the moon and clouds to flight and sports physics. Readers range from age one to twelve, and the buyers are parents, teachers, librarians and homeschool families.",
+    "We designed and built the site on Squarespace with a shop setup. The navigation covers Home, About Us, Our Books, Explore and Learn, and Contact Us, with a cart in the header. The homepage introduces the brand, shows every title, previews upcoming books and invites families to join a free reading club."
+  ],
+  "challenge": [
+    "A children's publisher sells through its artwork. A plain product grid makes picture books look like any other item in a store, and parents skim past. The site had to feel like opening the first page of one of the books, with the covers treated as the main attraction.",
+    "The catalog also spans very different readers, from bedtime stories for toddlers to STEM books for preteens. Buyers needed to see the right age range for every title at a glance, and to buy without leaving for a separate store. The publisher's warm, curious voice had to carry through every page."
+  ],
+  "approach": [
+    {
+      "title": "Draw the brand by hand",
+      "body": "We used a hand-drawn illustrated style in sunny greens and blues, so the site looks like it belongs on the same shelf as the books."
+    },
+    {
+      "title": "Open with the storyteller",
+      "body": "A full-width illustrated hero of the storyteller with children sets the tone before any product appears."
+    },
+    {
+      "title": "Label every book by age",
+      "body": "Each title in the showcase carries its age range, a one-line hook, a Buy Now button and a Learn more link."
+    },
+    {
+      "title": "Sell without a second store",
+      "body": "A cart in the header lets parents and teachers buy books directly on the site."
+    },
+    {
+      "title": "Give families a reason to return",
+      "body": "A coming soon section and a free reading club keep families connected between purchases."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Illustrated hero and welcome",
+      "body": "The first screen welcomes visitors to Curious Minds Explorers with an illustrated scene and the promise of stories that launch curiosity. The copy explains how the books blend science, creativity and cultural wisdom."
+    },
+    {
+      "title": "Our Books showcase",
+      "body": "Thirteen titles appear with cover art, age ranges and short hooks. Each book has a Buy Now button and a Learn more link, so browsing and buying happen in one place."
+    },
+    {
+      "title": "New adventures coming soon",
+      "body": "Three upcoming titles are previewed with short descriptions and age ranges. The section gives returning visitors something new to look forward to."
+    },
+    {
+      "title": "Reading club invitation",
+      "body": "A closing section introduces the free Curious Minds Explorers Reading Club for home, classroom and library use. It points families to Explore and Learn to sign up and download the club kit."
+    }
+  ],
+  "built": [
+    "Hand-drawn illustrated design in greens and blues",
+    "Full-width illustrated storyteller hero",
+    "Our Books showcase with cover art",
+    "Age range label on every title",
+    "Buy Now and Learn more buttons per book",
+    "Cart in the header for direct purchases",
+    "Coming soon section for new titles",
+    "Reading club invitation section",
+    "Testimonials for parents and teachers",
+    "About and contact pages in the publisher's voice"
+  ],
+  "result": [
+    "The books now sell themselves from the first screen, with covers presented at gift-shop quality. A parent can find a title for the right age, read its hook and add it to the cart without leaving the homepage or opening a separate store.",
+    "Teachers and librarians get the same clear catalog, plus a free reading club that fits classrooms and libraries. The publisher has a single home for its growing series of characters, and the playful voice of the stories now carries through every section of the site."
+  ]
+}

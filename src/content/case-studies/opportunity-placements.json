@@ -1,0 +1,86 @@
+{
+  "slug": "opportunity-placements",
+  "headline": "Two clear funnels for a staffing agency serving Québec and Ontario",
+  "intro": "Opportunity Placements staffs warehouses, logistics and production sites across Montreal and the Greater Toronto Area. We built a bilingual Squarespace site that splits employers and job seekers into two clear funnels from the very first screen.",
+  "sector": "Staffing",
+  "market": "Canada",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "2",
+      "label": "funnels, one for employers and one for job seekers"
+    },
+    {
+      "value": "5",
+      "label": "industries staffed, from warehousing to general labor"
+    },
+    {
+      "value": "$1,000",
+      "label": "project value for design and build"
+    }
+  ],
+  "overview": [
+    "Opportunity Placements is a staffing agency for warehouses, logistics and production. It places order pickers, forklift operators, machine operators, cleaners and general laborers with employers in the Montreal area and across the Greater Toronto Area. The agency works both sides of every placement, so its website has to speak to the companies that hire and to the people who want the shifts.",
+    "We designed and built the site on Squarespace with English and French versions, since the agency operates in Québec as well as Ontario. The scope covered the homepage, dedicated pages for employers and job seekers, industries and services, why choose us, about and FAQ pages, all tied together by a Book now button in the navigation."
+  ],
+  "challenge": [
+    "A staffing agency sells to two audiences at once. Employers want reliable, pre-screened workers and proof that compliance is handled. Job seekers want steady pay, real companies and a quick start. Most staffing websites blend these messages into one page, and both groups have to dig to find the part that applies to them.",
+    "Industrial staffing also carries risk for the employer. Safety orientation, protective equipment, certifications and provincial insurance all matter before a worker arrives on site. The site needed to answer those concerns plainly while still feeling approachable to a candidate looking for work this week, and it had to do so in two languages."
+  ],
+  "approach": [
+    {
+      "title": "Split the hero into two paths",
+      "body": "The hero leads with Hire Staff and Find Jobs buttons side by side, so each visitor picks their route in the first second."
+    },
+    {
+      "title": "Mirror the process for each side",
+      "body": "Employers see three steps: tell us your needs, we send candidates, you scale your team. Job seekers get their own three: apply, interview, work."
+    },
+    {
+      "title": "Put compliance in plain view",
+      "body": "A dedicated safety section covers CNESST compliance, PPE, background checks and certified operators, the questions employers ask before signing."
+    },
+    {
+      "title": "Show where the agency works",
+      "body": "Service areas are listed by province, from Montreal Island and Laval to Mississauga and Brampton, so local employers can confirm coverage quickly."
+    },
+    {
+      "title": "Build for two languages",
+      "body": "An English and French switcher sits in the header, so the same structure serves both markets."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with two calls to action",
+      "body": "The first screen names the service area, Québec and Ontario, and the sectors served. Hire Staff and Find Jobs buttons sit together under the headline, followed by a row of key facts on support and compliance."
+    },
+    {
+      "title": "Industries the agency staffs",
+      "body": "Five cards cover warehousing and logistics, manufacturing and production, forklift and material handling, cleaning and maintenance, and general labor. Each card lists the roles the agency fills in that sector."
+    },
+    {
+      "title": "Employer and job seeker panels",
+      "body": "The employer panel lists the benefits of outsourced staffing and a three step process. The job seeker panel follows with pay, flexibility and support points and its own apply, interview, work steps."
+    },
+    {
+      "title": "Safety and compliance commitment",
+      "body": "This section explains safety orientation, payroll administration and ongoing monitoring. Four cards then cover CNESST compliance, PPE enforcement, background checks and certified operators."
+    }
+  ],
+  "built": [
+    "Hire Staff and Find Jobs hero buttons",
+    "English and French language switcher",
+    "Dedicated employer and job seeker pages",
+    "Industries and services page",
+    "Three step process for each audience",
+    "Safety and compliance section",
+    "Service areas listed by province",
+    "Why choose us page",
+    "FAQ page for both audiences",
+    "Book now button in the navigation"
+  ],
+  "result": [
+    "Employers and job seekers now each have a dedicated route through the site, so the two funnels support each other instead of competing for attention. An operations manager can go from the hero to compliance details and a booking in a few scrolls, without reading copy meant for candidates.",
+    "Candidates get the same clarity from their side: pay frequency, shift options and a three step path to work, in English or French. The agency now has one site that handles both halves of its business and gives each visitor a clear next step."
+  ]
+}

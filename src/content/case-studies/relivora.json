@@ -1,0 +1,48 @@
+{
+  "slug": "relivora",
+  "headline": "A calm, guarantee-led Shopify store for a Dutch smart massage brand",
+  "intro": "Relivora sells smart massage devices, including a shoulder-worn harness, to Dutch-speaking shoppers. We designed and built a Shopify store with a calm wellness brand and a checkout path reinforced by guarantees rather than discounts.",
+  "sector": "Wellness devices",
+  "market": "Netherlands",
+  "status": "Delivered",
+  "highlights": [
+    { "value": "90", "label": "day satisfaction guarantee in the trust bar" },
+    { "value": "1", "label": "order tracking link in the main navigation" },
+    { "value": "Shopify", "label": "platform for the Dutch language storefront" }
+  ],
+  "overview": [
+    "Relivora is a wellness brand selling smart massage devices designed to deliver comfort where the body needs it. Its range includes a massage harness worn over the shoulders. The store serves Dutch-speaking customers, who expect to shop in their own language and want to understand a device before they buy it.",
+    "We designed and built the Shopify theme and wrote the conversion copy in a calm white and charcoal palette with green review accents. A trust bar covers the satisfaction guarantee and free tracked shipping. The navigation includes order tracking, and an assortment section explains each device by the area of the body it serves."
+  ],
+  "challenge": [
+    "Massage devices are a considered purchase. Shoppers wonder whether a device will work for their pain, whether it is safe and what happens if it disappoints. Many stores in this category answer with heavy discounts and urgency, which can make a wellness product feel cheap and unproven.",
+    "Relivora wanted the opposite. The store had to feel trustworthy and calm, address hesitation with clear guarantees, and speak Dutch naturally. It also needed to support customers after purchase, since delivery questions are a common source of doubt for new online brands."
+  ],
+  "approach": [
+    { "title": "Guarantees instead of discounts", "body": "We opened the page with a trust bar for the ninety day guarantee and free tracked shipping. Reassurance replaces price cuts." },
+    { "title": "Order tracking in the menu", "body": "A tracking link sits in the main navigation. Customers can check delivery without emailing support." },
+    { "title": "Show the device at home", "body": "The hero uses a lifestyle image of the device in a relaxed home setting. Shoppers see how it fits into daily life." },
+    { "title": "Explain by body area", "body": "The assortment groups devices by the part of the body they help. Shoppers find the right product for their need." },
+    { "title": "Native Dutch storefront", "body": "We built the store and copy in Dutch for desktop and mobile. It reads as a local brand, not a translation." }
+  ],
+  "tour": [
+    { "title": "Trust bar", "body": "A slim bar at the very top states the ninety day satisfaction guarantee and free tracked shipping. It answers the two biggest objections before anything else." },
+    { "title": "Header with order tracking", "body": "The header keeps the navigation simple and includes a link to track an order. Existing customers find delivery updates without contacting support." },
+    { "title": "Lifestyle hero", "body": "The hero shows a Relivora device in use in a calm home setting. White and charcoal tones set a quiet, clinical-free wellness mood." },
+    { "title": "Assortment by body area", "body": "The assortment section explains each device by the area of the body it targets. Green review accents add social proof beside the products." }
+  ],
+  "built": [
+    "Custom Shopify theme in white and charcoal",
+    "Trust bar for guarantee and shipping",
+    "Order tracking in the main navigation",
+    "Lifestyle hero image",
+    "Assortment grouped by body area",
+    "Green review accents on products",
+    "Dutch conversion copy",
+    "Desktop and mobile storefront"
+  ],
+  "result": [
+    "Shoppers now meet a trustworthy wellness brand in their own language. The calm design and Dutch copy present Relivora as a considered choice rather than an impulse gadget, which suits a product people buy to ease real, everyday discomfort at home.",
+    "The guarantees answer the usual hesitations before checkout. Shoppers see the ninety day promise and free tracked shipping first, and they can follow their order from the navigation after buying. The assortment by body area helps each visitor find the device that fits their need."
+  ]
+}

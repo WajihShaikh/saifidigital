@@ -1,0 +1,86 @@
+{
+  "slug": "sentori-smart-ring",
+  "headline": "A single-product Shopify store that sells an AI smart ring like a launch",
+  "intro": "Sentori makes an AI smart ring that records voice, tracks everyday wellness and controls a phone hands-free. We designed and built a Shopify store that works like a launch page, with the ring, its benefits and checkout visible without scrolling twice.",
+  "sector": "Wearable tech",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "1",
+      "label": "product, sold from a focused launch-style store"
+    },
+    {
+      "value": "3",
+      "label": "core functions: voice recording, wellness tracking and phone controls"
+    },
+    {
+      "value": "3",
+      "label": "trust points: free shipping, tracked delivery and secure checkout"
+    }
+  ],
+  "overview": [
+    "Sentori is a wearable technology brand with one product, an AI smart ring. The ring combines voice recording, everyday wellness tracking and hands-free phone controls in a minimalist band. For a new product category, buyers need to understand what the ring does, trust that it will arrive and feel confident about fit before they buy.",
+    "We designed the store and built the theme on Shopify. The design is monochrome black and white, led by a single hero product shot. The navigation stays focused on features, size guide, FAQ and support, and a persistent cart and Shop the Ring button keep checkout in view from every page."
+  ],
+  "challenge": [
+    "Most Shopify themes are built for catalogs with collections, filters and many products. With one product, those patterns add noise. Every extra menu item or empty collection page pulls attention away from the ring, and a new brand cannot afford to look like a half-filled shop.",
+    "The ring also had to explain itself. A smart ring with voice recording is unfamiliar to many buyers, and fit is a real concern for a ring bought online. The brief asked for a store that works like a launch page, where every element sells a single object with total clarity and answers the practical questions on the way."
+  ],
+  "approach": [
+    {
+      "title": "A store built like a launch",
+      "body": "We removed catalog patterns and built the homepage around one product. The ring is the only thing competing for attention."
+    },
+    {
+      "title": "Monochrome so the product leads",
+      "body": "Black and white keeps the palette quiet. The hero product shot carries the visual weight."
+    },
+    {
+      "title": "Two clear first actions",
+      "body": "Shop Sentori and See What It Does sit side by side in the hero. Buyers who are ready go to the product, others go to the features."
+    },
+    {
+      "title": "Answer fit and support early",
+      "body": "Features, size guide, FAQ and support are the only navigation items. They cover the questions that most often stop a ring purchase."
+    },
+    {
+      "title": "Trust at the point of decision",
+      "body": "A free United States shipping bar and a trust row for tracked delivery and secure checkout reduce risk. They sit where buyers look before paying."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Announcement bar and focused header",
+      "body": "The page opens with a free United States shipping bar above a short navigation of features, size guide, FAQ and support. A Shop the Ring button and the cart stay in the header as the page scrolls."
+    },
+    {
+      "title": "Hero with a single product shot",
+      "body": "One black and white image of the ring fills the hero. Shop Sentori and See What It Does buttons sit side by side beneath the headline."
+    },
+    {
+      "title": "Trust row below the hero",
+      "body": "Directly below, a row covers free shipping, tracked delivery and secure checkout. It answers the main risks of buying from a new brand before the buyer has to ask."
+    },
+    {
+      "title": "What the ring does",
+      "body": "The features content explains the three functions: voice recording, everyday wellness tracking and hands-free phone controls. Each benefit leads back to the product, so the buyer can move to checkout at any point."
+    }
+  ],
+  "built": [
+    "Monochrome black and white store design",
+    "Single hero product shot",
+    "Free United States shipping announcement bar",
+    "Focused four-item navigation",
+    "Shop Sentori and See What It Does buttons",
+    "Trust row for shipping, tracking and checkout",
+    "Persistent cart in the header",
+    "Shop the Ring button on every page",
+    "Size guide page for fit questions",
+    "FAQ and support pages"
+  ],
+  "result": [
+    "Sentori now has a single product store with the focus of a flagship launch page. The ring, its benefits and the checkout are all visible without scrolling twice, and nothing in the navigation leads to an empty or irrelevant page. Buyers who want detail can find it, and buyers who are ready can check out at once.",
+    "The setup also suits how a new hardware brand grows. Shopify handles payments, shipping and orders, while the theme keeps the presentation tight. If Sentori adds colors, sizes or a second product later, the structure can extend without losing the clarity of a store built around one object."
+  ]
+}

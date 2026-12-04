@@ -1,0 +1,80 @@
+{
+  "slug": "chicago-golf-lounge",
+  "headline": "A members-club website for a Chicago indoor golf lounge with TrackMan simulators",
+  "intro": "Chicago Golf Lounge is an indoor golf facility built around TrackMan simulators, with memberships, leagues and PGA instruction. We built a Squarespace site that presents it as a private members club and puts memberships at the front of every visit.",
+  "sector": "Indoor golf",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "4",
+      "label": "features in the hero strip"
+    },
+    {
+      "value": "2",
+      "label": "membership buttons side by side in the hero"
+    },
+    {
+      "value": "1",
+      "label": "free session offer for first-time visitors"
+    }
+  ],
+  "overview": [
+    "Chicago Golf Lounge gives golfers a place to play year round, using TrackMan simulators in a lounge setting. It offers monthly memberships, leagues and lessons with PGA instruction. The business depends on recurring members rather than one-off bay rentals, so the website has to sell an ongoing relationship with the lounge.",
+    "We designed and built the site in Squarespace with a deep green and gold palette and condensed uppercase headlines. The look borrows from private clubs, so a visitor feels they are joining something rather than booking an hour of screen time."
+  ],
+  "challenge": [
+    "Many indoor golf sites look like pay-by-the-hour simulator bays, with booking grids and hourly rates up front. That framing pulls visitors toward single sessions. Chicago Golf Lounge wanted to sell memberships, so the brand had to feel exclusive and the membership offer had to lead.",
+    "First-time visitors still needed a low-risk way in. Asking someone to commit to a monthly membership before they have seen the lounge is a big step, so the site needed an easier first action that still points toward joining, without competing with the membership offer for attention."
+  ],
+  "approach": [
+    {
+      "title": "Promote memberships everywhere",
+      "body": "An announcement bar promotes monthly memberships on every page, before the visitor reaches any other content."
+    },
+    {
+      "title": "Keep a first step visible",
+      "body": "A gold Book Free Session button stays in the navigation at all times for visitors not ready to join."
+    },
+    {
+      "title": "Pair the membership buttons",
+      "body": "The hero places membership sign-up and explore memberships side by side, so both ready and curious visitors have a path."
+    },
+    {
+      "title": "Summarize the offer quickly",
+      "body": "A feature strip covers TrackMan, all-season play, flexible memberships and PGA instruction in four short points."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Announcement bar and navigation",
+      "body": "The page opens with a bar promoting monthly memberships. Below it, the navigation carries a gold Book Free Session button that stays visible as the visitor scrolls."
+    },
+    {
+      "title": "Membership-first hero section",
+      "body": "The hero uses condensed uppercase headlines over a dark green backdrop. Membership sign-up and explore memberships buttons sit side by side as the main actions."
+    },
+    {
+      "title": "Four-point feature strip",
+      "body": "Four short points cover TrackMan simulators, all-season play, flexible memberships and PGA instruction. It answers the main questions a golfer has before reading further."
+    },
+    {
+      "title": "Mobile layout and stacked buttons",
+      "body": "On phones, the navigation collapses into a menu and the calls to action stack vertically. The free session button and membership buttons stay easy to reach with one thumb."
+    }
+  ],
+  "built": [
+    "Deep green and gold upscale design",
+    "Condensed uppercase headline typography",
+    "Membership announcement bar on every page",
+    "Gold Book Free Session navigation button",
+    "Side-by-side membership buttons in the hero",
+    "Four-point feature strip",
+    "Membership pages and sign-up path",
+    "Mobile menu with stacked calls to action"
+  ],
+  "result": [
+    "The lounge now presents like an exclusive club rather than a simulator rental. Memberships appear before anything else on every visit, which keeps the recurring offer at the center of the conversation. The green and gold styling gives the lounge the feel of a place golfers want to belong to.",
+    "The free session button gives first-time visitors an easy first step. Someone curious about the lounge can try it without commitment, and the membership offer is waiting for them on every page when they return. The path from curious visitor to member is short and clear."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "crossfit-strength-base",
+  "headline": "A trial-led gym website for a CrossFit affiliate in Basingstoke",
+  "intro": "CrossFit Strength Base is a small-group strength and conditioning gym in Basingstoke that grows through first visits. We built a Squarespace site that leads with a 7 day free trial and explains the training, memberships and first steps for newcomers.",
+  "sector": "Fitness",
+  "market": "United Kingdom",
+  "status": "Live",
+  "highlights": [
+    { "value": "7", "label": "day free trial offered in the hero" },
+    { "value": "3", "label": "ways to train: classes, personal training, open gym" },
+    { "value": "3", "label": "membership levels explained on their own page" }
+  ],
+  "overview": [
+    "CrossFit Strength Base is an affiliate gym in Basingstoke built on small classes and hands-on coaching. It offers CrossFit classes, personal training and open gym access for members. Like most gyms, it lives on trial signups. A visitor who books a first session is far more likely to become a member than one who only reads about the gym.",
+    "We designed a dark athletic site with bold orange accents on Squarespace. The navigation is short: Home, Classes, Membership, Contact and What's On. The free trial links straight to the gym's WodBoard signup, so a visitor can claim it in the same session. Desktop and mobile layouts were tuned side by side."
+  ],
+  "challenge": [
+    "CrossFit can look intimidating from the outside. Many prospects worry they are not fit enough to start, or that the gym will feel cliquey. The site had to speak to complete beginners and experienced athletes at once, without turning into a wall of text about the method.",
+    "The gym also needed the trial to be the obvious next step. A brochure site that lists classes and prices leaves people to decide later, and most never come back. Strength Base wanted the offer in front of every visitor, with clear answers to the questions that stop beginners from booking."
+  ],
+  "approach": [
+    { "title": "Trial offer in the hero", "body": "Try 7 Days Free is the primary button on the first screen. It links directly to the gym's signup system." },
+    { "title": "Explain the training simply", "body": "We gave classes, personal training and open gym one short card each. A secondary Explore The Training button lets newcomers learn first." },
+    { "title": "Speak to beginners directly", "body": "A New here section invites first-timers to get in touch before class. A five question FAQ covers experience, the trial, open gym and single sessions." },
+    { "title": "Close with the offer again", "body": "The final section repeats the free trial. Visitors who scrolled the whole page find the button waiting for them." }
+  ],
+  "tour": [
+    { "title": "Find your strength, find your people", "body": "The hero sums up the gym as small classes, expert coaching and a community invested in progress. Try 7 Days Free and Explore The Training sit together under the headline." },
+    { "title": "Serious training, down to earth people", "body": "This section introduces the gym as unpretentious and results-oriented. Two numbered points cover personal coaching and belonging, followed by a Meet Your New Gym link." },
+    { "title": "Built for your next level", "body": "Three cards present CrossFit classes, personal training and open gym, each with its own next step. A stats row follows with open gym access, the free trial, joining fee and membership levels." },
+    { "title": "New here and first time questions", "body": "Three prompts guide newcomers to connect, try the free week or pick a membership. A five question FAQ then answers the doubts that usually stop a first booking." }
+  ],
+  "built": [
+    "Dark Squarespace design with orange accents",
+    "Free trial button linked to WodBoard",
+    "Classes and membership pages",
+    "Three training option cards",
+    "Stats row with key gym facts",
+    "Beginner FAQ with five questions",
+    "Contact path for pre-visit questions",
+    "Repeated trial offer before the footer",
+    "Desktop and mobile layouts tuned together"
+  ],
+  "result": [
+    "The trial offer is the first thing every visitor sees, and it is the last thing they pass before the footer. The site works as a signup path rather than a brochure. A prospect can understand the gym, check the price of entry and claim a free week in one visit.",
+    "Beginners get their own route through the page. They can read the FAQ, contact a coach before the first class or arrange a tour. Experienced athletes can skip straight to membership levels and open gym access. Both groups land on the same free trial."
+  ]
+}

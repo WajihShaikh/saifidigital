@@ -1,0 +1,85 @@
+{
+  "slug": "maison-gia",
+  "headline": "A gallery-style Shopify boutique for a luxury perfume house in Qatar",
+  "intro": "Maison Gia is an eau de parfum house that presents its collection as three fragrance lines. We designed and built a minimal Shopify storefront that feels like a boutique shelf and keeps the collection one click from the hero.",
+  "sector": "Luxury fragrance",
+  "market": "Qatar",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "3",
+      "label": "fragrance lines in the collection"
+    },
+    {
+      "value": "Shopify",
+      "label": "platform for the store design and theme build"
+    },
+    {
+      "value": "1",
+      "label": "click from the hero to the collection"
+    }
+  ],
+  "overview": [
+    "Maison Gia is a luxury eau de parfum house selling to customers in Qatar. Its collection is organized as three fragrance lines, with bottles finished in gold caps and photographed with minimal staging. The brand sells quiet luxury, so every detail of the store needs to feel considered and calm.",
+    "We designed the store, built the Shopify theme and styled the brand across it. The work covers a centered serif and script wordmark, a free shipping announcement bar, a hero leading to the collection, staged product photography and a mobile storefront that keeps the same boutique feel."
+  ],
+  "challenge": [
+    "Standard ecommerce themes push products into dense grids with badges and sale banners. For a perfume house, that layout makes fine fragrance look like everyday stock. Maison Gia needed a store that feels like walking into a gallery, where each bottle has space and the brand sets the mood before the price appears.",
+    "The store still had to sell. Visitors needed to reach the collection immediately, understand the delivery offer and buy comfortably on a phone. The challenge was to keep the restraint of a boutique while making the path from first screen to checkout short and obvious."
+  ],
+  "approach": [
+    {
+      "title": "Restrain the palette",
+      "body": "White, soft blue and gold keep the store calm and let the bottles and their gold caps stand out."
+    },
+    {
+      "title": "Center the wordmark",
+      "body": "A serif and script wordmark sits in the middle of the header, with navigation tucked into a hamburger menu."
+    },
+    {
+      "title": "State the delivery offer up front",
+      "body": "An announcement bar offers free shipping across Qatar on every page."
+    },
+    {
+      "title": "Stage products like a shelf",
+      "body": "Product photography uses travertine, candles and flowers, so each fragrance feels placed rather than listed."
+    },
+    {
+      "title": "Keep mobile just as quiet",
+      "body": "The mobile storefront holds the same spacing and pacing as the desktop version."
+    }
+  ],
+  "tour": [
+    {
+      "title": "First screen with wordmark and hero",
+      "body": "An announcement bar offers free shipping across Qatar above a centered serif and script wordmark. The hero below invites visitors to Discover Our Collection."
+    },
+    {
+      "title": "The three fragrance lines",
+      "body": "The collection is presented as three distinct lines rather than one long grid. Visitors can see how the range is organized before choosing a scent."
+    },
+    {
+      "title": "Staged product photography",
+      "body": "Bottles appear with travertine, candles and flowers in soft light. The staging gives each fragrance the feel of a boutique display."
+    },
+    {
+      "title": "Collection always in reach",
+      "body": "As visitors scroll, links back to the collection keep shopping one tap away. The page holds its calm spacing and white space all the way to the footer."
+    }
+  ],
+  "built": [
+    "White, soft blue and gold design",
+    "Centered serif and script wordmark",
+    "Hamburger menu navigation",
+    "Free shipping announcement bar",
+    "Discover Our Collection hero button",
+    "Collection organized into three lines",
+    "Staged product photography",
+    "Custom Shopify theme build",
+    "Mobile storefront with boutique spacing"
+  ],
+  "result": [
+    "The store reads like a boutique shelf rather than a product grid, and every scroll keeps the collection in reach. Shoppers see the brand first and the product details second, which suits fragrance bought as a gift or a personal treat.",
+    "The free shipping offer is clear before anyone has to ask, and the mobile layout keeps the same calm presentation on a small screen. Maison Gia now has a storefront that matches the care that goes into its bottles and its photography."
+  ]
+}

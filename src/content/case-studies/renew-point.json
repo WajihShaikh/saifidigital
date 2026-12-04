@@ -1,0 +1,82 @@
+{
+  "slug": "renew-point",
+  "headline": "A method-led coaching website with a dedicated page for The Men's Reset",
+  "intro": "Renew Point is a coaching practice that helps people break cyclical behaviors and rebuild discipline. We built a Squarespace site that explains the AWAKE method clearly and gives The Men's Reset program a page of its own.",
+  "sector": "Personal coaching",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "5",
+      "label": "principles in the AWAKE model"
+    },
+    {
+      "value": "4",
+      "label": "weeks in The Men's Reset program"
+    },
+    {
+      "value": "5",
+      "label": "pages in the main navigation"
+    }
+  ],
+  "overview": [
+    "Renew Point works with people who know what they need to change but struggle to follow through. Its method, the AWAKE model, moves through awareness, willingness, accountability, knowledge and execution. The practice also runs The Men's Reset, a structured program for men rebuilding discipline and ownership of their lives.",
+    "We designed and built the site in Squarespace with a navy and green palette and bold white typography. The design is direct and motivating, matching a coaching style built on structure and accountability rather than inspiration alone. The pages speak plainly to people who are tired of starting over."
+  ],
+  "challenge": [
+    "Coaching sites convert on clarity. Visitors want to know what the method is, who it is for and how to start. Many coaching sites lean on vague promises, and Renew Point needed to stand apart by showing a real framework with distinct steps.",
+    "The Men's Reset also had no home of its own. It is a specific program with a defined length and audience, and it was getting lost among general services. It needed its own page and a clear place on the homepage."
+  ],
+  "approach": [
+    {
+      "title": "Two paths in the hero",
+      "body": "Learn the AWAKE Model lets visitors understand the method first, while Start Your Reset serves those ready to act."
+    },
+    {
+      "title": "Name the problem",
+      "body": "A problem section describes overthinking, hesitation and fading structure in plain terms, so visitors recognize themselves."
+    },
+    {
+      "title": "Teach the framework",
+      "body": "The AWAKE model is laid out in five numbered steps with a short definition for each."
+    },
+    {
+      "title": "Feature The Men's Reset",
+      "body": "The program has its own navigation item, its own page and a featured block on the homepage."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with reset call to action",
+      "body": "The first screen promises to reset direction, rebuild discipline and reclaim your life. Two buttons let visitors learn the AWAKE model or start their reset."
+    },
+    {
+      "title": "AWAKE marquee and framework intro",
+      "body": "A moving band repeats the five AWAKE principles. Below it, an introduction explains how the practice structures change across different areas of life."
+    },
+    {
+      "title": "The problem and what Renew Point is",
+      "body": "Three cards name the habits that stall progress: overthinking, hesitating and losing structure. A comparison card then contrasts empty motivation with structured frameworks and accountability."
+    },
+    {
+      "title": "The AWAKE model and The Men's Reset",
+      "body": "Five numbered steps define each stage of the method. A featured program block introduces the four-week Men's Reset with a link to the full details."
+    }
+  ],
+  "built": [
+    "Navy and green design with bold white type",
+    "Start Your Reset hero call to action",
+    "Learn the AWAKE Model path",
+    "Moving band of AWAKE principles",
+    "Problem section with three pain points",
+    "What it is and is not comparison card",
+    "Five-step AWAKE model section",
+    "Dedicated Men's Reset program page",
+    "Services page for coaching offers",
+    "Free consultation closing call to action"
+  ],
+  "result": [
+    "Visitors can understand the method and start their reset in one visit. The homepage moves from the problem, to the framework, to a specific program, so the free consultation request arrives with context instead of curiosity alone. Visitors who reach the closing call to action already know how the work is structured.",
+    "The Men's Reset finally has a page of its own, with a clear length and purpose. That gives the practice a focused offer it can promote on its own, in conversations and on social media, alongside the broader AWAKE coaching services. Men looking for that kind of structure can land on one page and see exactly what the program involves."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "b2b-frakt",
+  "headline": "A Norwegian quote-first website for a Stavanger moving and freight company",
+  "intro": "B2B Frakt handles moving, freight and express delivery from its base in Sola, in the Stavanger region. We built a fully Norwegian WordPress site that puts services, routes and the quote request at the top of every page.",
+  "sector": "Moving and freight",
+  "market": "Norway",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "$800",
+      "label": "project value"
+    },
+    {
+      "value": "9",
+      "label": "service pages linked from the main menu"
+    },
+    {
+      "value": "4",
+      "label": "route pages from Stavanger to Oslo, Bergen, Trondheim and Ålesund"
+    }
+  ],
+  "overview": [
+    "B2B Frakt is a moving, freight and express delivery company based in Sola, just outside Stavanger. It works for private households and businesses, from a single sofa or piano to full office moves and pallet freight. Customers in this market are practical. They want to know what the company carries, where it drives and how to get a price, and they want those answers fast.",
+    "We designed and built the site on WordPress, written fully in Norwegian from navigation labels to page copy. The structure follows how customers think about a transport job: what needs to move, where it is going and when. Every service and every main route has its own page, and a quote button sits in the header throughout the site."
+  ],
+  "challenge": [
+    "Transport buyers rarely browse. Most arrive with a specific job in mind and leave if they cannot see quickly whether the company handles it. B2B Frakt offers a wide range of work, including vehicles, boats, pianos, storage and move-out cleaning through a partner, and that breadth had to be clear without turning the homepage into a wall of text.",
+    "The second issue was first contact. A phone call just to ask about basics costs the customer and the team time. The brief asked for a site that puts the quote form first, so a customer can describe the job, its start and end points and the service they need before anyone picks up the phone."
+  ],
+  "approach": [
+    {
+      "title": "Norwegian from the ground up",
+      "body": "We wrote the site directly in Norwegian rather than translating an English draft. Navigation, service names and form labels use the words local customers search for."
+    },
+    {
+      "title": "Quote request on every page",
+      "body": "A Få tilbud button sits in the header next to a Ring oss phone link. The hero adds a short request form with from, to and service fields."
+    },
+    {
+      "title": "One page per service",
+      "body": "Nine services, from express freight to piano and heavy transport, each get a dedicated page. A volume calculator helps customers estimate a move in cubic meters."
+    },
+    {
+      "title": "Routes as entry points",
+      "body": "Main corridors such as Stavanger to Oslo and Stavanger to Bergen have their own pages. They answer the question of where the company drives and support local search."
+    },
+    {
+      "title": "Content the team can grow",
+      "body": "A blog holds practical job examples, such as furniture freight to Oslo and grand piano transport in Stavanger. The team uses it for local search content."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with a built-in quote form",
+      "body": "The first screen states the offer, moving, freight and express delivery from the Stavanger region, with buttons to request a quote or see services. Beside it, a short form asks where the job goes and which service is needed."
+    },
+    {
+      "title": "Services grid for every job",
+      "body": "A grid of nine services follows, each with a short description and a link to its own page. A secondary link invites unsure customers to simply describe the job instead."
+    },
+    {
+      "title": "Company facts, features and reviews",
+      "body": "An about block introduces the Sola base and the team's way of working, followed by express delivery, liability insurance and live tracking. A Google review from a business customer adds proof from outside the company."
+    },
+    {
+      "title": "Customer types, routes and process",
+      "body": "Tabs split the work into private, business and special jobs, followed by a route map from Sola to cities such as Bergen, Oslo and Trondheim. A four-step process then explains how a request becomes a confirmed pickup."
+    }
+  ],
+  "built": [
+    "Fully Norwegian copy and navigation",
+    "Quote button in the header of every page",
+    "Hero quote form with from and to fields",
+    "Nine dedicated service pages",
+    "Volume calculator for estimating moves",
+    "Four Stavanger route pages",
+    "Biler page showing the vehicle fleet",
+    "Contact and quote forms sent to the team",
+    "Four-step booking process section",
+    "Blog for local search content"
+  ],
+  "result": [
+    "Customers now see prices, routes and the quote form at the top of the page, so they can request a job in a few clicks instead of calling for basics. Private customers, businesses and special jobs each have a clear way in, and the service pages explain what each job involves before the team gets involved.",
+    "For B2B Frakt, the site works as a sales desk that stays open after hours. Requests arrive with the start point, destination and service already filled in, which gives the team what it needs for a first reply. The route pages and blog give the company a base of Norwegian content it can keep adding to as it takes on new corridors."
+  ]
+}

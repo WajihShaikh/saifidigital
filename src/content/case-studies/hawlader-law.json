@@ -1,0 +1,86 @@
+{
+  "slug": "hawlader-law",
+  "headline": "A results-first Webflow site for a New York injury and employment law firm",
+  "intro": "Hawlader Law is a Queens firm representing injured people and employees across New York and New Jersey. We built a Webflow site that puts real case results up front and keeps a free case review one click away on every page.",
+  "sector": "Legal services",
+  "market": "New York and New Jersey",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "2",
+      "label": "core practice areas, personal injury and employment"
+    },
+    {
+      "value": "20",
+      "label": "practice area pages in the navigation"
+    },
+    {
+      "value": "5",
+      "label": "attorney profiles on the team pages"
+    }
+  ],
+  "overview": [
+    "Hawlader Law is a personal injury and employment firm based in Forest Hills, Queens, and licensed in New York and New Jersey. It takes on clients hurt in accidents and employees whose rights were violated at work. It also offers immigration, criminal defense and commercial litigation through of counsel attorneys.",
+    "We designed and built the site in Webflow. The palette is a trustworthy navy with serif accents, and the structure follows the questions a potential client asks: can this firm win, does it handle my kind of case, and how do I get help without paying up front."
+  ],
+  "challenge": [
+    "People looking for a lawyer after an injury or a firing are stressed and short on time. They compare firms quickly and leave if they cannot find proof or a clear next step. The firm needed its results and its contingency promise to be visible within seconds of landing.",
+    "The practice is also broad. Ten injury case types, ten employment case types and three other practice areas had to be findable without overwhelming visitors. A long flat list would have buried the specific case type a visitor came for."
+  ],
+  "approach": [
+    {
+      "title": "Show proof before the pitch",
+      "body": "We placed a results ticker directly under the hero, then a full Recent Victories section showing first offers next to final recoveries."
+    },
+    {
+      "title": "One persistent call to action",
+      "body": "Start your free case review appears in the hero, after the guarantee and at the end of the page, with a case review form waiting at the bottom."
+    },
+    {
+      "title": "Organize practice areas in two columns",
+      "body": "Personal injury and employment each got their own card with ten case types underneath, plus a separate link for other practice areas."
+    },
+    {
+      "title": "State the fee promise plainly",
+      "body": "A dedicated guarantee section explains contingency in three steps, so cost is never a reason to hesitate."
+    },
+    {
+      "title": "Put the attorneys forward",
+      "body": "Team cards with photos, roles and backgrounds show visitors who will actually handle their case."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with free case review",
+      "body": "The first screen states the firm's position in one line and confirms that clients pay nothing unless the firm wins. Two buttons lead to the free case review and to the firm's results."
+    },
+    {
+      "title": "Results ticker and practice areas",
+      "body": "A scrolling ticker lists recent awards, the no fee promise and 24/7 support. Below it, two practice area cards list the injury and employment case types the firm takes."
+    },
+    {
+      "title": "Recent victories case cards",
+      "body": "Case cards compare each first insurance offer with the final recovery and describe the facts briefly. A disclaimer notes that prior results do not guarantee a similar outcome."
+    },
+    {
+      "title": "The firm and the $0 guarantee",
+      "body": "An about section covers where the firm practices, with an interactive map of New York and New Jersey. The guarantee section then walks through free consultation, firm-funded investigation and payment only on recovery."
+    }
+  ],
+  "built": [
+    "Webflow build in navy with serif accents",
+    "Free case review call to action sitewide",
+    "Results ticker with recent case awards",
+    "Recent victories cards with offer comparisons",
+    "Twenty practice area pages",
+    "No fee unless we win guarantee section",
+    "Attorney profiles with photos and backgrounds",
+    "Client reviews carousel",
+    "Know your rights resources section",
+    "Case review form with case type selector"
+  ],
+  "result": [
+    "Case results and the free case review now work as a pair. Visitors see what the firm has recovered for people like them, then find a one-click path to ask for help. The contingency promise appears early and again before every request, which answers the cost question before it is asked.",
+    "Visitors with a specific problem, such as a construction fall or workplace retaliation, can find their case type in the navigation within two clicks. The team pages give the firm a human face, which matters when someone is deciding who to trust with a personal matter."
+  ]
+}

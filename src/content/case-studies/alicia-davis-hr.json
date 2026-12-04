@@ -1,0 +1,47 @@
+{
+  "slug": "alicia-davis-hr",
+  "headline": "A personal storefront for a California HR certification educator",
+  "intro": "Alicia Davis helps HR professionals prepare for the California PHR-CA exam with study resources, planners and practice questions. We built a Squarespace site that presents those products as premium, captures leads with a free guide and introduces the person behind the brand.",
+  "sector": "Professional education",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    { "value": "3", "label": "product types: study resources, planners, practice questions" },
+    { "value": "1", "label": "free guide button kept in the navigation" },
+    { "value": "4", "label": "main navigation areas, from PHR-CA to the blog" }
+  ],
+  "overview": [
+    "Alicia Davis is an HR educator focused on the California PHR-CA certification. Her business sells digital study products and runs a recertification program for HR professionals who already hold the credential. Her buyers are busy working professionals. They want to know the material is credible and that the person behind it understands the exam.",
+    "We designed a warm editorial site on Squarespace in cream and brown, with serif headlines and a script logotype. The navigation leads to PHR-CA, toolkits, recertification and the blog. A Get the Free Guide button stays visible in the header. A built-in cart lets buyers check out without leaving the site."
+  ],
+  "challenge": [
+    "Digital study products can look interchangeable. A downloadable planner on a plain template reads as low value, which makes a premium price hard to justify. Alicia needed her resources to look considered and trustworthy, so a buyer would feel confident paying for them.",
+    "Most visitors are not ready to buy on their first visit. Many are still deciding when to sit the exam. The site had to capture those people with a free guide, build a relationship through Alicia's own story, and keep the path to purchase clear for when they are ready."
+  ],
+  "approach": [
+    { "title": "Free guide always in reach", "body": "We placed Get the Free Guide in the navigation as a persistent button. Early-stage visitors always have a low-commitment next step." },
+    { "title": "Editorial styling for premium products", "body": "Cream and brown tones, serif headlines and a script logotype give the products a considered, boutique feel." },
+    { "title": "Introduce the educator", "body": "A Meet Alicia Davis section uses photography and a personal introduction. Buyers see who wrote the material they are studying." },
+    { "title": "Checkout on the same site", "body": "We set up a built-in cart. Buyers move from product page to payment without a handoff to another platform." }
+  ],
+  "tour": [
+    { "title": "Header with the free guide", "body": "The navigation links to PHR-CA, toolkits, recertification and the blog. A Get the Free Guide button sits at the end, visible on every page." },
+    { "title": "Editorial hero", "body": "The opening screen sets the calm cream and brown tone with a serif headline. It positions the brand as a trusted guide to the PHR-CA exam." },
+    { "title": "PHR-CA study products", "body": "Study resources, planners and practice questions are presented as a clear set of products. Each links to a page where buyers can add it to the cart." },
+    { "title": "Meet Alicia Davis", "body": "A photo-led section introduces Alicia and her approach to exam preparation. It gives visitors a personal reason to trust the material." }
+  ],
+  "built": [
+    "Cream and brown editorial Squarespace design",
+    "Script logotype and serif headlines",
+    "Persistent Get the Free Guide button",
+    "PHR-CA product presentation",
+    "Pages for toolkits and recertification",
+    "Meet Alicia Davis section with photography",
+    "Blog in the main navigation",
+    "Built-in cart and checkout"
+  ],
+  "result": [
+    "Visitors land on a calm, personal site where every path leads to the free guide or a purchase. The editorial presentation matches the price of the products, so the study resources read as a considered investment rather than a quick download.",
+    "The site also supports a longer buying cycle. People who are months from their exam can take the free guide and read the blog. When they are ready, the products, the recertification program and checkout are all in one place, presented by an educator they have come to know."
+  ]
+}

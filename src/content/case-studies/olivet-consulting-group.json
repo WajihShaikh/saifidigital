@@ -1,0 +1,82 @@
+{
+  "slug": "olivet-consulting-group",
+  "headline": "A consultation-led WordPress site for a Caribbean project management firm",
+  "intro": "Olivet Consulting Group is a Trinidad and Tobago firm delivering project management, strategic planning and process reengineering across the Caribbean. We built a WordPress site that presents the firm at the level of its clients and makes the consultation request the first and last step.",
+  "sector": "Management consulting",
+  "market": "Caribbean",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "5",
+      "label": "consulting service disciplines"
+    },
+    {
+      "value": "4",
+      "label": "stages in the delivery approach"
+    },
+    {
+      "value": "7",
+      "label": "industries served, listed on the homepage"
+    }
+  ],
+  "overview": [
+    "Olivet Consulting Group is a privately held consulting firm based in Arima, Trinidad and Tobago. It helps organizations across the Caribbean deliver complex initiatives, from PMO setup and digital transformation to governance and financial services modernization. Its clients include banks, government bodies, utilities and telecoms.",
+    "We designed and built the site in WordPress with a dark green palette and lime accents. The goal was a site that looks like the caliber of client the firm wants to win, with services, method and industries laid out clearly and a consultation request always close at hand."
+  ],
+  "challenge": [
+    "Consulting firms are judged on polish. A senior buyer at a bank or a ministry forms an opinion of a consultancy from its website in a few seconds. If the site looks dated or vague, the firm's experience never gets a hearing.",
+    "Olivet also covers a lot of ground. Five service lines, seven industries and a distinct delivery method all needed a place on the homepage without turning it into a brochure. The firm also wanted space for careers and a blog to support recruiting and authority."
+  ],
+  "approach": [
+    {
+      "title": "Consultation in the header",
+      "body": "Request a Consultation sits in the navigation and the hero, and returns in the closing section."
+    },
+    {
+      "title": "Name the services early",
+      "body": "The hero lists the core service areas as links, and an Explore Our Services button leads straight to the detail."
+    },
+    {
+      "title": "Show the method",
+      "body": "An Our Approach section breaks delivery into four stages: understand, structure, execute and embed."
+    },
+    {
+      "title": "Ground it in the region",
+      "body": "A Why Choose Olivet section and an industries list speak directly to Caribbean business and regulatory realities."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with consultation request",
+      "body": "The first screen introduces the firm under the line Delivering Excellence Through Experience. Buttons for a consultation and for services sit above links to four core service areas."
+    },
+    {
+      "title": "About Olivet and its track record",
+      "body": "This section explains the firm's track record with organizations across the Caribbean. It ends with a short statement on turning vision into strategy and strategy into results."
+    },
+    {
+      "title": "Five service disciplines",
+      "body": "Numbered cards cover project management, digital transformation, business analysis, governance and risk, and payments consulting. Each card gives a one-line description of the outcome."
+    },
+    {
+      "title": "Approach and why Olivet",
+      "body": "A four-step approach shows how engagements run from discovery to lasting change. The why section then lists the firm's strengths and the seven industries it serves."
+    }
+  ],
+  "built": [
+    "Dark green design with lime accents",
+    "Request a Consultation button in the header",
+    "Explore Our Services path from the hero",
+    "Five numbered service discipline cards",
+    "Four-stage Our Approach section",
+    "Industries served list",
+    "About Us page",
+    "Careers page for recruiting",
+    "Blog for thought leadership",
+    "Closing consultation call to action"
+  ],
+  "result": [
+    "Olivet now presents at the level of the work it does. Senior buyers see a structured firm with a clear method, defined services and regional expertise, all within the first few scrolls of the homepage. The dark green and lime palette gives the firm a confident look of its own.",
+    "The consultation request is the first and last call to action on the page, so every visit has a clear next step, whether the reader is ready to talk or still comparing firms. The careers and blog sections give the firm a place to recruit senior talent and publish its own thinking on delivery and transformation. Both support its standing with prospective clients across the region."
+  ]
+}

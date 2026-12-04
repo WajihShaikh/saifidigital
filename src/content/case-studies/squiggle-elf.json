@@ -1,0 +1,85 @@
+{
+  "slug": "squiggle-elf",
+  "headline": "A storybook website and shop for a children's drawing game",
+  "intro": "The Squiggle Elf is a picture book and family game that turns a child's squiggle into a drawing and a story. We designed and built a Squarespace site that charms parents and children, explains the play in seconds and sells the book directly.",
+  "sector": "Children's books",
+  "market": "Online",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "4",
+      "label": "steps that explain the game, from squiggle to the Elf's reply"
+    },
+    {
+      "value": "1",
+      "label": "product, sold through a direct Shop the Book flow"
+    },
+    {
+      "value": "4",
+      "label": "pages in the main navigation"
+    }
+  ],
+  "overview": [
+    "The Squiggle Elf is a picture book and drawing game created by author Shana. It grew from a family tradition started by her mother, Belinda, a school teacher who turned squiggle drawings into stories for her children. A child draws a twisty line, turns it into a picture, tells a story about it and leaves it out overnight for the Elf to answer.",
+    "We designed and built the site on Squarespace, with a whimsical cream and purple palette and rounded, friendly type. The pages are led by illustration so the site feels like an extension of the book. A Shop the Book flow and a cart in the header let parents buy directly, and YouTube and Instagram links sit in the navigation."
+  ],
+  "challenge": [
+    "The product is new and unusual. A parent landing on the site does not yet know what a Squiggle Elf is, and a game built on a nightly ritual is harder to explain than a toy in a box. If the idea took more than a moment to grasp, the visitor would leave before reaching the shop.",
+    "The site also had two audiences. Children respond to color, characters and play, while the person paying is a parent, grandparent or teacher looking for something worthwhile. The brief was to charm both, tell the origin story with warmth and make the book an easy gift purchase."
+  ],
+  "approach": [
+    {
+      "title": "Explain the game first",
+      "body": "We turned the play into short labeled steps, shown right under the hero and again in detail. Parents understand the idea before they read a paragraph."
+    },
+    {
+      "title": "Feel like the book",
+      "body": "Illustration, soft cream backgrounds and purple accents carry the tone of the picture book. The site reads as part of the product."
+    },
+    {
+      "title": "Shop always one click away",
+      "body": "Shop the Book appears in the hero, the navigation and the closing section, with the cart in the header. Gift buyers never have to hunt for it."
+    },
+    {
+      "title": "Tell the origin story",
+      "body": "The story section explains how a mother's classroom game became a family tradition. It gives parents a reason to trust the idea."
+    },
+    {
+      "title": "Speak to learning too",
+      "body": "A learning section frames the benefits for imagination, storytelling and confidence. That speaks to teachers as well as parents."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with Shop the Book",
+      "body": "The first screen introduces the idea in one line, where every squiggle becomes a story, with Shop the Book and Our Story buttons. A row of four words, Imagine, Create, Tell and Connect, sums up the game just below."
+    },
+    {
+      "title": "Four simple steps to magic",
+      "body": "After a short introduction to the benefits, numbered steps walk through the game: draw a squiggle, create the picture, tell the story and wait for the Elf. A note that no perfect drawing is required removes an easy objection."
+    },
+    {
+      "title": "Learning through play",
+      "body": "Four cards cover imaginative thinking, storytelling skills, creative confidence and family connection. This section speaks to teachers and parents who want the game to be worth their time."
+    },
+    {
+      "title": "Origin story and closing call",
+      "body": "The story behind the Elf explains how Shana's mother turned squiggles into a family tradition. A final section invites families to start their own tradition, with one more Shop the Book button."
+    }
+  ],
+  "built": [
+    "Whimsical cream and purple design",
+    "Rounded, friendly typography",
+    "Shop the Book buttons across the page",
+    "Cart in the header",
+    "Imagine, Create, Tell, Connect steps row",
+    "Numbered four-step how-to-play section",
+    "Learning benefits cards",
+    "Our Story section on the book's origin",
+    "YouTube and Instagram links in the navigation"
+  ],
+  "result": [
+    "Parents now grasp the game within one scroll. The step labels and the numbered walkthrough explain the idea faster than a paragraph could, and the shop is always one click away. That matters for a book that is often bought as a gift, where the buyer wants to understand it and check out quickly.",
+    "The site also gives the brand a home that matches the book. The origin story, the learning benefits and the illustration-led design together make a small independent title look considered and trustworthy. The brand now has one place to send readers from social media, with the book and its story on the same page."
+  ]
+}

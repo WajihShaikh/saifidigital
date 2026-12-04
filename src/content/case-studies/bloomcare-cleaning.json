@@ -1,0 +1,86 @@
+{
+  "slug": "bloomcare-cleaning",
+  "headline": "An eco-first quote site for a Glasgow home cleaning service",
+  "intro": "BloomCare Cleaning is a Glasgow cleaning company that uses only plant-based, non-toxic products. We built a fresh green Squarespace site that puts the eco promise in the first screen and keeps Get a Free Quote in reach on every page.",
+  "sector": "Home cleaning",
+  "market": "United Kingdom",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "4",
+      "label": "cleaning services, from homes to construction sites"
+    },
+    {
+      "value": "3",
+      "label": "steps from quote request to a regular slot"
+    },
+    {
+      "value": "2",
+      "label": "guarantees, one for every visit and one for first cleans"
+    }
+  ],
+  "overview": [
+    "BloomCare Cleaning was founded in Glasgow to offer cleaning without harsh chemicals. The team uses plant-based, biodegradable products on every job and publishes product safety data openly. It serves homeowners, Airbnb and short-term rental hosts, offices and building sites, all under the same eco standard.",
+    "We designed and built the site on Squarespace with a Services menu covering residential cleaning, Airbnb and short-term rental turnovers, commercial cleaning and construction clean-up. The homepage carries the brand story, trust points, process, guarantees and FAQs, and closes with a quote request and a call option."
+  ],
+  "challenge": [
+    "Glasgow has plenty of cleaning companies, and most websites in the category look the same: blue palettes, sparkle icons and a price list. BloomCare's difference is how it cleans, not only what it cleans. The website had to make its care for home, health and planet tangible before the first visit.",
+    "Eco claims also invite doubt. Visitors need to know what eco-friendly actually means, whether the cleaners are vetted and insured, and what happens if a clean falls short. The site had to answer those questions with specifics, while keeping the quote request one tap away for people browsing on their phones."
+  ],
+  "approach": [
+    {
+      "title": "Use green without the cliches",
+      "body": "We built a deep green and mint palette that signals eco credentials without leaves and globes on every section."
+    },
+    {
+      "title": "Keep the quote button fixed",
+      "body": "Get a Free Quote sits in the navigation on every page, and the hero pairs it with Explore Services."
+    },
+    {
+      "title": "Explain the eco promise plainly",
+      "body": "An early section explains why conventional products matter for indoor air and what BloomCare uses instead."
+    },
+    {
+      "title": "Turn trust into a checklist",
+      "body": "Insurance, vetting, eco products and same-day response appear as a short strip of trust points under the brand story."
+    },
+    {
+      "title": "Design for the sofa",
+      "body": "The mobile layout keeps the quote button and service cards easy to use on a phone, so visitors can request a quote from home."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with the eco promise",
+      "body": "The first screen names BloomCare as Glasgow's eco-friendly cleaning service and states its promise of care for home, health and planet. Get Your Free Quote and Explore Services buttons sit directly under it."
+    },
+    {
+      "title": "Brand story and trust points",
+      "body": "A short story explains why the company was founded and what it uses instead of harsh chemicals. A strip below lists insurance, eco products, Disclosure Scotland checks, a satisfaction guarantee and same-day response."
+    },
+    {
+      "title": "Why choose BloomCare",
+      "body": "Three cards cover eco cleaning as standard, reliability on every visit and full insurance and vetting. Each one answers a specific worry a new customer might have."
+    },
+    {
+      "title": "Four services at a glance",
+      "body": "Four service cards present residential cleaning, construction clean-up, commercial cleaning and Airbnb turnovers. Each one links through to its own page in the Services menu."
+    }
+  ],
+  "built": [
+    "Get a Free Quote button on every page",
+    "Services menu with four service pages",
+    "Eco brand story section",
+    "Trust strip on insurance and vetting",
+    "Three step how it works section",
+    "Two satisfaction guarantee panels",
+    "Client stories section",
+    "FAQ on products and home access",
+    "Closing quote and call buttons",
+    "Green and mint mobile-ready layout"
+  ],
+  "result": [
+    "The quote button is always in reach, and the eco positioning is visible in the first screen, which is what sets BloomCare apart in a crowded local market. A visitor learns what the company does differently before they see a single service card.",
+    "The guarantees, FAQs and trust points do the reassuring that a sales call would otherwise have to do. By the time a homeowner or host reaches the final quote button, they know the products are safe, the team is vetted and a bad clean will be put right."
+  ]
+}

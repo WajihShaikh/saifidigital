@@ -1,0 +1,85 @@
+{
+  "slug": "master-of-hypnosis",
+  "headline": "A calm, discreet appointment site for a hypnotherapy practice near Hamburg",
+  "intro": "Master of Hypnosis is the practice of Reinhard Hüttmann, who has worked as a hypnotherapist for over thirty years in Neu Wulmstorf. We built a serene German-language Squarespace site that explains each treatment clearly and keeps Make an Appointment one click away.",
+  "sector": "Hypnotherapy",
+  "market": "Germany",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "30+",
+      "label": "years of practice highlighted in the trust strip"
+    },
+    {
+      "value": "3",
+      "label": "trust points: experience, discretion and ongoing training"
+    },
+    {
+      "value": "1",
+      "label": "click to make an appointment from anywhere"
+    }
+  ],
+  "overview": [
+    "Master of Hypnosis is the practice of Reinhard Hüttmann in Neu Wulmstorf, just outside Hamburg. He has guided people through hypnosis for more than thirty years and continues to train. His clients come with personal concerns they may not discuss with many people, so trust and privacy shape every first contact.",
+    "We designed and built the site on Squarespace in German, with treatment and price pages, an about section and a clear appointment path. The design uses mauve, cream and plum over sunset photography, and it works on desktop and phone so people can read about sessions wherever they are."
+  ],
+  "challenge": [
+    "Hypnotherapy draws curiosity and skepticism in equal measure. Many people considering it are unsure what a session involves, what it costs and whether the therapist is serious. A site that feels loud or sales-driven would confirm their doubts. This one had to feel calm, discreet and professional from the first second.",
+    "Booking still had to be easy. A visitor who has finally decided to act should not have to search for a contact form. The task was to make the appointment button obvious on every page without making the practice look pushy, and to explain treatments and prices in plain German."
+  ],
+  "approach": [
+    {
+      "title": "Set a serene visual tone",
+      "body": "Mauve, cream and plum over sunset photography give the site a quiet, reassuring mood."
+    },
+    {
+      "title": "Make booking obvious, not loud",
+      "body": "Make an Appointment sits in the navigation and the hero, styled to stand out without pressure."
+    },
+    {
+      "title": "Explain treatments and prices",
+      "body": "Dedicated pages describe each session and its price, so visitors know what to expect before they get in touch."
+    },
+    {
+      "title": "Lead with experience and discretion",
+      "body": "A trust strip covers thirty years of experience, discretion and ongoing training."
+    },
+    {
+      "title": "Introduce the person behind it",
+      "body": "An about section presents the therapist with empathy, so visitors know who they will meet."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero over sunset photography",
+      "body": "The first screen sets a calm tone with sunset imagery and soft mauve and plum tones. Make an Appointment sits in the hero and again in the navigation above."
+    },
+    {
+      "title": "Strip of trust points",
+      "body": "A short strip highlights more than thirty years of experience, discretion and ongoing training. It answers the first doubts a cautious visitor brings."
+    },
+    {
+      "title": "Overview of the treatments",
+      "body": "The treatment section explains what each session addresses and links to full pages with prices. Visitors can understand the offer before deciding to book."
+    },
+    {
+      "title": "About the therapist",
+      "body": "An about section introduces Reinhard Hüttmann with warmth and empathy. It helps new clients feel they know him before the first session."
+    }
+  ],
+  "built": [
+    "Mauve, cream and plum design",
+    "Sunset photography throughout",
+    "Make an Appointment button in the navigation",
+    "Appointment call to action in the hero",
+    "Treatment pages for each session",
+    "Clear price page",
+    "Trust strip on experience and discretion",
+    "About section for the therapist",
+    "German-language responsive layout"
+  ],
+  "result": [
+    "New clients arrive feeling reassured before the first session, and appointments are one click from anywhere on the site. Treatment and price pages answer the practical questions in advance, so first calls can focus on the person rather than the basics.",
+    "The calm design fits the work itself. It presents a long-established practice with quiet confidence, which suits people approaching hypnotherapy for the first time and anyone who values discretion over hard selling. The practice now has an online home that matches the experience clients have in the room."
+  ]
+}

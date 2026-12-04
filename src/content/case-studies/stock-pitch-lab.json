@@ -1,0 +1,85 @@
+{
+  "slug": "stock-pitch-lab",
+  "headline": "A finance-grade coaching site that gets interview candidates on a call",
+  "intro": "Stock Pitch Lab prepares candidates for stock pitch rounds in hedge fund and equity research interviews. We designed and built a WordPress site that reads like a serious finance brand and moves candidates to a booked call in a few clicks.",
+  "sector": "Finance coaching",
+  "market": "Online",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "3",
+      "label": "coach credentials in the About section: CFA, former CIO and professor"
+    },
+    {
+      "value": "1",
+      "label": "Schedule a Call flow, repeated after every section"
+    },
+    {
+      "value": "WordPress",
+      "label": "platform for the site and blog"
+    }
+  ],
+  "overview": [
+    "Stock Pitch Lab is a coaching practice for people preparing for the hardest interviews in finance. The coach is a CFA charterholder, a former chief investment officer and portfolio manager, and a finance professor. Candidates come to the practice to sharpen the stock pitch they will present to hedge funds and equity research teams.",
+    "We designed and built the site on WordPress with a classic navy and white look, serif headlines and a deep red call to action. The site includes coaching program pages, an About section built around the coach's credentials, a blog for pitch guides and a Schedule a Call booking flow placed throughout."
+  ],
+  "challenge": [
+    "The audience is skeptical by training. Candidates for hedge fund and equity research roles judge credibility quickly, and a coaching site that looks like a generic course funnel would lose them. The design and copy had to signal the same discipline these candidates expect from the firms they are trying to join.",
+    "The goal was also narrow. The practice does not sell a library of videos. It sells time with an experienced coach. That meant every page had to lead toward one action, a call with the coach, and do so without feeling pushy to an audience that dislikes a hard sell."
+  ],
+  "approach": [
+    {
+      "title": "A serious finance look",
+      "body": "Navy, white and serif headlines borrow from the visual language of research reports and investment firms. The deep red is reserved for the call to action."
+    },
+    {
+      "title": "Say exactly what is offered",
+      "body": "The hero names the service plainly: stock pitch coaching for hedge fund and equity research interviews. Candidates know within a line if they are in the right place."
+    },
+    {
+      "title": "Credentials up front",
+      "body": "The About section lists the coach's CFA charter, CIO and portfolio manager roles and teaching work. Trust comes from facts, not adjectives."
+    },
+    {
+      "title": "One action, repeated",
+      "body": "Schedule a Call sits in the header and after every section. Whenever a candidate is convinced, the next step is right there."
+    },
+    {
+      "title": "Content that teaches",
+      "body": "A blog holds pitch guides and interview prep articles. It shows the coach's thinking before a candidate books."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero that names the offer",
+      "body": "The first screen states the service in one line, stock pitch coaching for hedge fund and equity research interviews. A deep red Schedule a Call button sits beside it and again in the header."
+    },
+    {
+      "title": "About the coach",
+      "body": "The About section sets out the coach's background as a CFA charterholder, former CIO and portfolio manager, and finance professor. A booking prompt follows directly after it."
+    },
+    {
+      "title": "How the coaching works",
+      "body": "Coaching program content explains how sessions run and what candidates work on. Each program leads to the same Schedule a Call step."
+    },
+    {
+      "title": "Pitch guides and a final call",
+      "body": "A blog section surfaces pitch guides and interview prep articles. The page ends with one more invitation to book a call with the coach."
+    }
+  ],
+  "built": [
+    "Navy and white financial design",
+    "Serif headline typography",
+    "Deep red call-to-action buttons",
+    "Hero stating the exact offer",
+    "About section with coach credentials",
+    "Coaching program pages",
+    "Schedule a Call in the header",
+    "Booking prompt after every section",
+    "Blog for pitch guides and interview prep"
+  ],
+  "result": [
+    "Candidates now land on a page that reads like a serious finance brand. Within a few seconds they see what is on offer and who is behind it, and the coach's credentials do the persuading. From any section, booking a call takes a few clicks, so a candidate who is ready never has to look for the next step.",
+    "The practice also has a base for longer-term visibility. The blog gives the coach a place to publish pitch guides and interview advice that candidates look for while preparing. Each article ties back to the same booking flow, so the writing and the coaching work together on one site."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "bloom-toddler-classes",
+  "headline": "One bright site for parents booking toddler classes and future franchisees",
+  "intro": "Bloom Toddler Classes runs music, movement and play sessions for children from walking age to four, delivered by franchisees across the UK. We built a cheerful Squarespace site that sends parents to a local class and prospective owners to the franchise path.",
+  "sector": "Early years classes",
+  "market": "United Kingdom",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "2",
+      "label": "audiences served from the hero, parents and franchisees"
+    },
+    {
+      "value": "1",
+      "label": "Book a Class button fixed in the navigation"
+    },
+    {
+      "value": "Squarespace",
+      "label": "platform for the design and build"
+    }
+  ],
+  "overview": [
+    "Bloom Toddler Classes is a multi-award winning class brand for children from walking age to four years. Sessions combine music, movement and structured play, and they are run by local franchisees in communities across the UK. The brand depends on two groups: parents who book classes and people who want to run a Bloom franchise of their own.",
+    "We designed and built the site on Squarespace with class pages organized by age, a franchise section, an FAQ and a blog. A language selector and a green Book a Class button sit in the navigation, and award badges appear early to show the brand's track record."
+  ],
+  "challenge": [
+    "The website has two jobs at once. A parent wants to know what happens in a class, whether it suits their child's age and where the nearest session is. A prospective franchisee wants to understand the business, the support and how to apply. Mixing both on one homepage can confuse each of them.",
+    "The brand also needed to look as joyful as the classes. Parents of toddlers judge quickly, often on a phone with a child in one arm. The design had to be bright and friendly while keeping booking obvious, and the franchise story had to sound credible to someone weighing a business decision."
+  ],
+  "approach": [
+    {
+      "title": "Split the hero by audience",
+      "body": "Find a UK Toddler Class and Join Our Franchise sit side by side in the hero, so each visitor chooses their route immediately."
+    },
+    {
+      "title": "Lead with credibility",
+      "body": "An announcement bar and award badges show the brand's multi-award winning record before visitors scroll."
+    },
+    {
+      "title": "Organize classes by age",
+      "body": "Class pages run from walking age to four years, so parents can find the right fit for their child quickly."
+    },
+    {
+      "title": "Answer franchise questions in depth",
+      "body": "A franchise section, FAQ and blog give prospective operators the detail they need before getting in touch."
+    },
+    {
+      "title": "Make booking constant",
+      "body": "A green Book a Class button stays in the navigation beside a language selector."
+    }
+  ],
+  "tour": [
+    {
+      "title": "First screen with two clear paths",
+      "body": "An announcement bar celebrates the brand's awards above a navigation with a language selector and a green Book a Class button. The hero below offers Find a UK Toddler Class and Join Our Franchise side by side."
+    },
+    {
+      "title": "Strip of award badges",
+      "body": "Award badges follow the hero and back up the announcement with specifics. They reassure parents and prospective owners before either reads further."
+    },
+    {
+      "title": "Classes by age",
+      "body": "Class information is organized by age, from walking age to four years. Each stage explains how music, movement and play fit that point in a child's development."
+    },
+    {
+      "title": "Franchise path and FAQ",
+      "body": "A dedicated franchise section explains what it means to run Bloom classes locally. An FAQ and blog answer the questions operators ask before they apply."
+    }
+  ],
+  "built": [
+    "Cobalt blue and lime green brand design",
+    "Rounded, friendly typography",
+    "Multi-award winning announcement bar",
+    "Find a Class and Join Our Franchise hero",
+    "Award badge strip",
+    "Class pages organized by age",
+    "Franchise recruitment section",
+    "FAQ for parents and operators",
+    "Blog for news and advice",
+    "Language selector and Book a Class button"
+  ],
+  "result": [
+    "Parents reach a local class in a few clicks, while future franchisees get a dedicated recruitment path, all on one bright, joyful site. Neither audience has to read through content meant for the other to find what they came for.",
+    "The award badges and age-based class pages give parents confidence, and the franchise section, FAQ and blog give operators the depth a business decision needs. The brand now has a site that can grow with the network as new franchisees open classes."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "my-yard-vault",
+  "headline": "A WooCommerce store that takes steel storage buyers from first look to custom quote",
+  "intro": "My Yard Vault sells and installs flat-pack steel storage units across New Mexico from locations in Albuquerque and Gallup. We built a WooCommerce site with product pages, pricing, local service-area pages and a quote builder for custom orders.",
+  "sector": "Outdoor storage",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "100+",
+      "label": "installs shown in the photo gallery"
+    },
+    {
+      "value": "3",
+      "label": "local service-area pages for search"
+    },
+    {
+      "value": "6",
+      "label": "product categories, from storage to kiosks"
+    }
+  ],
+  "overview": [
+    "My Yard Vault sells steel storage units that arrive flat-packed, fit through narrow gates and assemble on site. Customers range from homeowners who need backyard storage to contractors, vendors and small businesses that need secure space that can move with them. The company covers New Mexico from Albuquerque and Gallup.",
+    "We built the site on WordPress and WooCommerce. It works as a catalog, a pricing guide and a quote tool, with local pages for Albuquerque, Rio Rancho and Santa Fe to help the company show up in local search. Every page leads back to the quote builder."
+  ],
+  "challenge": [
+    "A steel storage unit is a considered purchase. Buyers compare sizes, check whether it will fit their yard and weigh the cost against renting storage. They rarely buy on the first visit, so the site had to answer those questions and lead to a quote.",
+    "The product range is also wide. Standard units come in several sizes, and there are office units, kiosks, multi-compartment units, custom builds and accessories. Many orders need configuration or delivery planning, so a simple add to cart button was not enough on its own."
+  ],
+  "approach": [
+    {
+      "title": "Build a quote flow",
+      "body": "Build Your Quote sits in the header and repeats through the page, giving buyers a path for custom orders."
+    },
+    {
+      "title": "Organize products by use",
+      "body": "A product menu groups storage units by size, plus specialty kiosks and office units, with home and business entry points."
+    },
+    {
+      "title": "Compare against the alternatives",
+      "body": "A Storage Trap section compares owning a vault with renting portable storage, self-storage and sheds."
+    },
+    {
+      "title": "Prove it with installs",
+      "body": "An install gallery with photos of more than 100 units shows real vaults in real yards and job sites."
+    },
+    {
+      "title": "Target local search",
+      "body": "Service-area pages for Albuquerque, Rio Rancho and Santa Fe help the company reach nearby buyers."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with quote builder",
+      "body": "The first screen promises secure storage anywhere, with buttons to build a quote or see how it works. Three short points cover quick setup, gate-friendly panels and ownership instead of rent."
+    },
+    {
+      "title": "What we do and the storage trap",
+      "body": "A short section explains the problem of full garages and failing sheds. The storage trap block then compares buying a vault with renting portable units or self-storage."
+    },
+    {
+      "title": "Home and business paths",
+      "body": "Two panels split visitors into homeowners and businesses. Each links to its own range, from backyard storage to job site and retail units."
+    },
+    {
+      "title": "Differentiators and the three-step process",
+      "body": "Five numbered points cover assembly, site prep, fit, mobility and steel construction. A three-step section then explains picking a vault, delivery and install, and ownership."
+    }
+  ],
+  "built": [
+    "WordPress and WooCommerce build",
+    "Product pages with pricing",
+    "Build Your Quote flow for custom orders",
+    "Storage unit sizes in the product menu",
+    "Office, kiosk and multi-compartment units",
+    "Home and business landing pages",
+    "Local pages for three service areas",
+    "Install gallery with 100+ units",
+    "Storage savings comparison section",
+    "Free size guide signup in the footer"
+  ],
+  "result": [
+    "Buyers can compare units, see real installs and request a custom quote without leaving the site. The page answers the main objections, such as fit, cost and installation, before asking for contact details. Home and business visitors each get their own path into the range, so they see the units that suit their situation first.",
+    "The local service-area pages give the company a presence in the towns it serves, and the install gallery gives every visitor proof from their own state. The quote builder turns a considered purchase into a clear next step, whether a buyer wants a standard unit or a custom layout."
+  ]
+}

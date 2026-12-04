@@ -1,0 +1,264 @@
+{
+  "b2b-frakt": {
+    "mobile": "/images/mobile/b2b-frakt.webp",
+    "mobileFull": "/images/mobile-full/b2b-frakt.webp",
+    "desktopFull": "/images/desktop-full/b2b-frakt.webp",
+    "tour": [
+      "/images/tour/b2b-frakt-1.webp",
+      "/images/tour/b2b-frakt-2.webp",
+      "/images/tour/b2b-frakt-3.webp",
+      "/images/tour/b2b-frakt-4.webp"
+    ]
+  },
+  "back-nine-retreat": {
+    "mobile": "/images/mobile/back-nine-retreat.webp",
+    "mobileFull": "/images/mobile-full/back-nine-retreat.webp",
+    "desktopFull": "/images/desktop-full/back-nine-retreat.webp",
+    "tour": [
+      "/images/tour/back-nine-retreat-1.webp",
+      "/images/tour/back-nine-retreat-2.webp",
+      "/images/tour/back-nine-retreat-3.webp",
+      "/images/tour/back-nine-retreat-4.webp"
+    ]
+  },
+  "bellum-creations": {
+    "mobile": "/images/mobile/bellum-creations.webp",
+    "mobileFull": "/images/mobile-full/bellum-creations.webp",
+    "desktopFull": "/images/desktop-full/bellum-creations.webp",
+    "tour": [
+      "/images/tour/bellum-creations-1.webp",
+      "/images/tour/bellum-creations-2.webp",
+      "/images/tour/bellum-creations-3.webp",
+      "/images/tour/bellum-creations-4.webp"
+    ]
+  },
+  "bloomcare-cleaning": {
+    "mobile": "/images/mobile/bloomcare-cleaning.webp",
+    "mobileFull": "/images/mobile-full/bloomcare-cleaning.webp",
+    "desktopFull": "/images/desktop-full/bloomcare-cleaning.webp",
+    "tour": [
+      "/images/tour/bloomcare-cleaning-1.webp",
+      "/images/tour/bloomcare-cleaning-2.webp",
+      "/images/tour/bloomcare-cleaning-3.webp",
+      "/images/tour/bloomcare-cleaning-4.webp"
+    ]
+  },
+  "crossfit-strength-base": {
+    "mobile": "/images/mobile/crossfit-strength-base.webp",
+    "mobileFull": "/images/mobile-full/crossfit-strength-base.webp",
+    "desktopFull": "/images/desktop-full/crossfit-strength-base.webp",
+    "tour": [
+      "/images/tour/crossfit-strength-base-1.webp",
+      "/images/tour/crossfit-strength-base-2.webp",
+      "/images/tour/crossfit-strength-base-3.webp",
+      "/images/tour/crossfit-strength-base-4.webp"
+    ]
+  },
+  "curious-minds": {
+    "mobile": "/images/mobile/curious-minds.webp",
+    "mobileFull": "/images/mobile-full/curious-minds.webp",
+    "desktopFull": "/images/desktop-full/curious-minds.webp",
+    "tour": [
+      "/images/tour/curious-minds-1.webp",
+      "/images/tour/curious-minds-2.webp",
+      "/images/tour/curious-minds-3.webp",
+      "/images/tour/curious-minds-4.webp"
+    ]
+  },
+  "emotion-iq": {
+    "mobile": "/images/mobile/emotion-iq.webp",
+    "mobileFull": "/images/mobile-full/emotion-iq.webp",
+    "desktopFull": "/images/desktop-full/emotion-iq.webp",
+    "tour": [
+      "/images/tour/emotion-iq-1.webp",
+      "/images/tour/emotion-iq-2.webp",
+      "/images/tour/emotion-iq-3.webp",
+      "/images/tour/emotion-iq-4.webp"
+    ]
+  },
+  "finding-ways": {
+    "mobile": "/images/mobile/finding-ways.webp",
+    "mobileFull": "/images/mobile-full/finding-ways.webp",
+    "desktopFull": "/images/desktop-full/finding-ways.webp",
+    "tour": [
+      "/images/tour/finding-ways-1.webp",
+      "/images/tour/finding-ways-2.webp",
+      "/images/tour/finding-ways-3.webp",
+      "/images/tour/finding-ways-4.webp"
+    ]
+  },
+  "hawlader-law": {
+    "mobile": "/images/mobile/hawlader-law.webp",
+    "mobileFull": "/images/mobile-full/hawlader-law.webp",
+    "desktopFull": "/images/desktop-full/hawlader-law.webp",
+    "tour": [
+      "/images/tour/hawlader-law-1.webp",
+      "/images/tour/hawlader-law-2.webp",
+      "/images/tour/hawlader-law-3.webp",
+      "/images/tour/hawlader-law-4.webp"
+    ]
+  },
+  "ismanjon-cafe": {
+    "mobile": "/images/mobile/ismanjon-cafe.webp",
+    "mobileFull": "/images/mobile-full/ismanjon-cafe.webp",
+    "desktopFull": "/images/desktop-full/ismanjon-cafe.webp",
+    "tour": [
+      "/images/tour/ismanjon-cafe-1.webp",
+      "/images/tour/ismanjon-cafe-2.webp",
+      "/images/tour/ismanjon-cafe-3.webp",
+      "/images/tour/ismanjon-cafe-4.webp"
+    ]
+  },
+  "jumpsocks-portal": {
+    "mobile": "/images/mobile/jumpsocks-portal.webp",
+    "mobileFull": "/images/mobile-full/jumpsocks-portal.webp",
+    "desktopFull": "/images/desktop-full/jumpsocks-portal.webp"
+  },
+  "keg-construction": {
+    "mobile": "/images/mobile/keg-construction.webp",
+    "mobileFull": "/images/mobile-full/keg-construction.webp",
+    "desktopFull": "/images/desktop-full/keg-construction.webp",
+    "tour": [
+      "/images/tour/keg-construction-1.webp",
+      "/images/tour/keg-construction-2.webp",
+      "/images/tour/keg-construction-3.webp",
+      "/images/tour/keg-construction-4.webp"
+    ]
+  },
+  "luminaminds": {
+    "mobile": "/images/mobile/luminaminds.webp",
+    "mobileFull": "/images/mobile-full/luminaminds.webp",
+    "desktopFull": "/images/desktop-full/luminaminds.webp",
+    "tour": [
+      "/images/tour/luminaminds-1.webp",
+      "/images/tour/luminaminds-2.webp",
+      "/images/tour/luminaminds-3.webp",
+      "/images/tour/luminaminds-4.webp"
+    ]
+  },
+  "mental-healthy-fit": {
+    "mobile": "/images/mobile/mental-healthy-fit.webp",
+    "mobileFull": "/images/mobile-full/mental-healthy-fit.webp",
+    "desktopFull": "/images/desktop-full/mental-healthy-fit.webp",
+    "tour": [
+      "/images/tour/mental-healthy-fit-1.webp",
+      "/images/tour/mental-healthy-fit-2.webp",
+      "/images/tour/mental-healthy-fit-3.webp",
+      "/images/tour/mental-healthy-fit-4.webp"
+    ]
+  },
+  "olivet-consulting-group": {
+    "mobile": "/images/mobile/olivet-consulting-group.webp",
+    "mobileFull": "/images/mobile-full/olivet-consulting-group.webp",
+    "desktopFull": "/images/desktop-full/olivet-consulting-group.webp",
+    "tour": [
+      "/images/tour/olivet-consulting-group-1.webp",
+      "/images/tour/olivet-consulting-group-2.webp",
+      "/images/tour/olivet-consulting-group-3.webp",
+      "/images/tour/olivet-consulting-group-4.webp"
+    ]
+  },
+  "opportunity-placements": {
+    "mobile": "/images/mobile/opportunity-placements.webp",
+    "mobileFull": "/images/mobile-full/opportunity-placements.webp",
+    "desktopFull": "/images/desktop-full/opportunity-placements.webp",
+    "tour": [
+      "/images/tour/opportunity-placements-1.webp",
+      "/images/tour/opportunity-placements-2.webp",
+      "/images/tour/opportunity-placements-3.webp",
+      "/images/tour/opportunity-placements-4.webp"
+    ]
+  },
+  "overture-kt": {
+    "mobile": "/images/mobile/overture-kt.webp",
+    "mobileFull": "/images/mobile-full/overture-kt.webp",
+    "desktopFull": "/images/desktop-full/overture-kt.webp",
+    "tour": [
+      "/images/tour/overture-kt-1.webp",
+      "/images/tour/overture-kt-2.webp",
+      "/images/tour/overture-kt-3.webp",
+      "/images/tour/overture-kt-4.webp"
+    ]
+  },
+  "patriot-painting": {
+    "mobile": "/images/mobile/patriot-painting.webp",
+    "mobileFull": "/images/mobile-full/patriot-painting.webp",
+    "desktopFull": "/images/desktop-full/patriot-painting.webp",
+    "tour": [
+      "/images/tour/patriot-painting-1.webp",
+      "/images/tour/patriot-painting-2.webp",
+      "/images/tour/patriot-painting-3.webp",
+      "/images/tour/patriot-painting-4.webp"
+    ]
+  },
+  "renew-point": {
+    "mobile": "/images/mobile/renew-point.webp",
+    "mobileFull": "/images/mobile-full/renew-point.webp",
+    "desktopFull": "/images/desktop-full/renew-point.webp",
+    "tour": [
+      "/images/tour/renew-point-1.webp",
+      "/images/tour/renew-point-2.webp",
+      "/images/tour/renew-point-3.webp",
+      "/images/tour/renew-point-4.webp"
+    ]
+  },
+  "ribbit-detailing": {
+    "mobile": "/images/mobile/ribbit-detailing.webp",
+    "mobileFull": "/images/mobile-full/ribbit-detailing.webp",
+    "desktopFull": "/images/desktop-full/ribbit-detailing.webp",
+    "tour": [
+      "/images/tour/ribbit-detailing-1.webp",
+      "/images/tour/ribbit-detailing-2.webp",
+      "/images/tour/ribbit-detailing-3.webp",
+      "/images/tour/ribbit-detailing-4.webp"
+    ]
+  },
+  "sanjeevan-sandhu": {
+    "mobile": "/images/mobile/sanjeevan-sandhu.webp",
+    "mobileFull": "/images/mobile-full/sanjeevan-sandhu.webp",
+    "desktopFull": "/images/desktop-full/sanjeevan-sandhu.webp",
+    "tour": [
+      "/images/tour/sanjeevan-sandhu-1.webp",
+      "/images/tour/sanjeevan-sandhu-2.webp",
+      "/images/tour/sanjeevan-sandhu-3.webp",
+      "/images/tour/sanjeevan-sandhu-4.webp"
+    ]
+  },
+  "semsem": {
+    "mobile": "/images/mobile/semsem.webp",
+    "mobileFull": "/images/mobile-full/semsem.webp",
+    "desktopFull": "/images/desktop-full/semsem.webp"
+  },
+  "squiggle-elf": {
+    "mobile": "/images/mobile/squiggle-elf.webp",
+    "mobileFull": "/images/mobile-full/squiggle-elf.webp",
+    "desktopFull": "/images/desktop-full/squiggle-elf.webp",
+    "tour": [
+      "/images/tour/squiggle-elf-1.webp",
+      "/images/tour/squiggle-elf-2.webp",
+      "/images/tour/squiggle-elf-3.webp",
+      "/images/tour/squiggle-elf-4.webp"
+    ]
+  },
+  "tabi-noosa": {
+    "mobile": "/images/mobile/tabi-noosa.webp",
+    "mobileFull": "/images/mobile-full/tabi-noosa.webp",
+    "desktopFull": "/images/desktop-full/tabi-noosa.webp",
+    "tour": [
+      "/images/tour/tabi-noosa-1.webp",
+      "/images/tour/tabi-noosa-2.webp",
+      "/images/tour/tabi-noosa-3.webp",
+      "/images/tour/tabi-noosa-4.webp"
+    ]
+  },
+  "my-yard-vault": {
+    "mobile": "/images/mobile/my-yard-vault.webp",
+    "desktopFull": "/images/desktop-full/my-yard-vault.webp",
+    "tour": [
+      "/images/tour/my-yard-vault-1.webp",
+      "/images/tour/my-yard-vault-2.webp",
+      "/images/tour/my-yard-vault-3.webp",
+      "/images/tour/my-yard-vault-4.webp"
+    ]
+  }
+}

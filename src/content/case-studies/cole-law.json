@@ -1,0 +1,47 @@
+{
+  "slug": "cole-law",
+  "headline": "A calm, consultation-first website for an estate planning and mediation practice",
+  "intro": "Cole Law helps individuals, families and landowners protect their assets and plan their legacies. We built a Squarespace site that feels personal rather than corporate, with a consultation booking button one click away on every page.",
+  "sector": "Legal services",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    { "value": "2", "label": "practice areas: estate planning and conflict resolution" },
+    { "value": "1", "label": "Book a Consultation button in the navigation" },
+    { "value": "Squarespace", "label": "platform for the build and booking flow" }
+  ],
+  "overview": [
+    "Cole Law is a practice focused on estate planning and conflict resolution. Its clients are individuals, families and landowners making decisions about property and legacy. These are personal, often emotional matters. People choosing a lawyer for them want someone thoughtful and approachable, not a faceless firm.",
+    "We designed the site on Squarespace in an editorial cream and navy palette with an orange serif accent. A Book a Consultation pill button sits in the navigation. The hero introduces the attorney directly, and practice area pages explain estate planning and conflict resolution. The mobile layout matches the desktop design."
+  ],
+  "challenge": [
+    "Law firm websites often default to dark wood, stock gavels and dense text. That style signals size and formality, which can push away clients facing a family matter. Cole Law needed to look established and credible while still feeling like a conversation with one person.",
+    "The practice also wanted fewer steps between interest and a first meeting. Prospective clients often hesitate to call a lawyer. The site had to make booking a consultation the natural next step from any page, without hard sales language around it."
+  ],
+  "approach": [
+    { "title": "Editorial, not corporate", "body": "Cream, navy and a single orange serif accent give the site a considered feel. It reads as established without looking like a large firm." },
+    { "title": "Put the attorney first", "body": "The hero introduces the lawyer with a Meet Your Lawyer call to action. Visitors see who they will work with right away." },
+    { "title": "Consultation always visible", "body": "A pill-shaped Book a Consultation button stays in the navigation. It is one click from any page." },
+    { "title": "Explain the approach plainly", "body": "A navy section describes how the firm works with clients. Practice area pages then cover each service in plain language." }
+  ],
+  "tour": [
+    { "title": "Navigation with consultation button", "body": "The header keeps navigation short and ends with a Book a Consultation pill button. It stays in view as visitors move through the site." },
+    { "title": "Meet your lawyer hero", "body": "The hero introduces the attorney in a calm cream setting with an orange serif accent. A Meet Your Lawyer call to action invites visitors to learn more." },
+    { "title": "The firm's thoughtful approach", "body": "A navy section explains how the practice works with clients. It sets expectations for a personal, unhurried process." },
+    { "title": "Practice areas", "body": "Estate planning and conflict resolution are presented as the two areas of focus. Each links to its own page with more detail." }
+  ],
+  "built": [
+    "Editorial cream and navy Squarespace design",
+    "Orange serif accent typography",
+    "Book a Consultation pill button",
+    "Attorney-led hero section",
+    "Navy firm approach section",
+    "Estate planning practice page",
+    "Conflict resolution practice page",
+    "Mobile layout with hamburger menu"
+  ],
+  "result": [
+    "The site presents Cole Law as an established practice while staying approachable. Visitors meet the attorney first and read about the firm's approach before any legal detail. That order suits clients who are choosing a person to trust with family and property decisions.",
+    "The consultation button is the natural next step on every page. Prospective clients do not need to find a phone number or fill in a long form to begin. On mobile, the same calm design and booking path carry over through a simple hamburger menu."
+  ]
+}

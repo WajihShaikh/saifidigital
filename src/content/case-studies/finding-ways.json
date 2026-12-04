@@ -1,0 +1,48 @@
+{
+  "slug": "finding-ways",
+  "headline": "A booking-ready speaker website for a mental health and burnout keynote",
+  "intro": "Brian Higgins speaks to teams and communities about mental health, burnout, trust and creative communication. We built a Squarespace site that shows how he holds a room, lays out his signature keynotes and makes booking him a one-tap step.",
+  "sector": "Keynote speaking",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    { "value": "3", "label": "signature keynotes, each with its own summary" },
+    { "value": "2", "label": "hero actions: Book Brian and Explore Topics" },
+    { "value": "5", "label": "pages in the navigation" }
+  ],
+  "overview": [
+    "Brian Higgins is a speaker, trainer and campaign creator who works with leaders, teams and communities. His talks mix personal storytelling, humor and practical tools on mental health, burnout prevention, trust and communication. Event organizers book speakers on a shortlist basis. They need to judge fit quickly and contact the right person without delay.",
+    "We designed the site on Squarespace with a deep blue gradient, warm yellow accents and bold type that carries his energy. The navigation keeps to Home, About, Work, Speaking and Contact. Book Brian appears in the hero and again at the close, alongside a direct call button."
+  ],
+  "challenge": [
+    "A speaker site has three jobs. It must prove the speaker can hold a room, show the topics he owns and make booking him obvious. Brian's range is wide, from youth films to leadership sessions, and a site that listed everything at once would blur what an organizer should actually book him for.",
+    "Mental health is also a sensitive subject to market. The tone had to stay warm and human rather than clinical or salesy. Organizers needed to sense the honesty and humor of the talks from the page itself, so the copy and design had to carry that personality."
+  ],
+  "approach": [
+    { "title": "Lead with the message", "body": "We built the hero around Turn Pressure Into Possibility. Book Brian and Explore Topics sit directly below it." },
+    { "title": "Describe the room, not the resume", "body": "An audience experience section explains what people take away from a keynote. It covers humor and honesty, practical tools and creative energy." },
+    { "title": "Narrow to three keynotes", "body": "We framed his speaking around three signature talks. Organizers can match a topic to their event in seconds." },
+    { "title": "End on a direct contact", "body": "The closing section lists the formats he offers and pairs Contact Brian with a Call Now button. There is no form maze before a conversation starts." }
+  ],
+  "tour": [
+    { "title": "Turn Pressure Into Possibility", "body": "The hero introduces Finding Ways with Brian Higgins and the themes he speaks on. Book Brian and Explore Topics sit side by side under the headline." },
+    { "title": "An experience people remember", "body": "This section explains how his keynotes feel from the audience seat. Three short points cover humor and honesty, practical tools and creative energy." },
+    { "title": "About Brian", "body": "A personal introduction describes his background in campaigns, nonprofit leadership and mental health advocacy. A row of figures from his own record follows." },
+    { "title": "Signature keynotes", "body": "Three numbered keynotes cover pressure and burnout, trust and safety, and creativity that connects. Each has a one line summary an organizer can scan." }
+  ],
+  "built": [
+    "Deep blue gradient Squarespace design",
+    "Hero with Book Brian call to action",
+    "Explore Topics link to the speaking page",
+    "Audience experience section",
+    "About Brian section and bio page",
+    "Three signature keynote cards",
+    "Audience testimonial section",
+    "Work page with talks in action",
+    "Contact Brian and Call Now buttons"
+  ],
+  "result": [
+    "Organizers can assess the speaker, browse his topics and start a booking in a single visit. They no longer need a round of emails just to learn what Brian talks about. The three keynote summaries give event planners clear language to take back to their committee.",
+    "The design carries the personality that makes the talks work. The bold blue and yellow palette, direct copy and audience voices show an energetic, honest speaker. Every section ends close to a booking action, so interest turns into a conversation while it is still fresh."
+  ]
+}

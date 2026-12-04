@@ -1,0 +1,86 @@
+{
+  "slug": "emotion-iq",
+  "headline": "A nonprofit website that gives three programs one clear home and a donate path",
+  "intro": "Emotion IQ is a nonprofit working across education, affordable housing and elderly care, guided by emotional intelligence and empathy. We designed and built a Squarespace site that holds the programs together and puts a donation one click from every page.",
+  "sector": "Nonprofit",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "3",
+      "label": "program pillars: education, housing and elderly care"
+    },
+    {
+      "value": "3",
+      "label": "ways to support: contribute, partner and advocate"
+    },
+    {
+      "value": "1",
+      "label": "click from any page to Donate Now"
+    }
+  ],
+  "overview": [
+    "Emotion IQ is a nonprofit built on the idea that progress is measured by how a society cares for its most vulnerable people. Its work spans education through scholarships and mentorship, affordable multifamily housing and home health care for older people. Emotional intelligence and empathy are the thread that ties the programs together.",
+    "We designed and built the site on Squarespace with a warm palette, purple accents and dark, human photography. Each program has its own page in the main navigation, alongside a contact page and a Donate Now button. The homepage introduces the philosophy, the approach and the three pillars, then closes with clear ways to give, partner or volunteer."
+  ],
+  "challenge": [
+    "Organizations with several programs often end up with a site that explains none of them well. A visitor interested in housing should not have to read through education copy to find it, and a donor should be able to see how the pieces connect. Emotion IQ needed each program to stand on its own without losing the shared mission.",
+    "Supporters also needed a direct way to act. Donors, corporate partners and volunteers each want a different next step, and a single generic contact form would blur them together. The brief asked for a site that makes giving immediate while still routing partners and advocates to the right conversation."
+  ],
+  "approach": [
+    {
+      "title": "One mission, three pillars",
+      "body": "We framed the programs as connected pillars on the homepage, each with its own page. Visitors see the whole picture and can go deep on one part."
+    },
+    {
+      "title": "Lead with the philosophy",
+      "body": "A short philosophy section explains why the organization exists before it lists what it does. Donors understand the reasoning behind the work."
+    },
+    {
+      "title": "Giving in every view",
+      "body": "Donate Now sits in the navigation on every page. The hero adds Fund the Vision next to Explore Our Work."
+    },
+    {
+      "title": "Separate support paths",
+      "body": "The closing section splits support into contribute, partner and advocate. Each has its own button and next step."
+    },
+    {
+      "title": "Warm, human visuals",
+      "body": "Dark photography of people with purple accents keeps the tone personal. The design avoids the cold look of a corporate foundation."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with two clear paths",
+      "body": "The first screen opens with the line Intelligence driven by Empathy and a one-sentence statement of purpose. Two buttons, Explore Our Work and Fund the Vision, separate curious visitors from ready donors."
+    },
+    {
+      "title": "Impact strip and philosophy",
+      "body": "A scrolling ribbon and impact cards summarize the work with students, communities and older people. The philosophy section then explains the belief behind it, that basic human needs should not be a luxury."
+    },
+    {
+      "title": "Four principles and three pillars",
+      "body": "Four principles, from radical empathy to measurable impact, describe how the organization works. Tabs for education, housing and care then introduce each pillar with a link to its own page."
+    },
+    {
+      "title": "Voices and ways to join",
+      "body": "Testimonials from a housing resident and a student put people at the center. The page closes with contribute, partner and advocate options and a final Fund the Vision button."
+    }
+  ],
+  "built": [
+    "Warm design with purple accents",
+    "Donate Now button in the navigation",
+    "Fund the Vision and Explore Our Work buttons",
+    "Dedicated Education page",
+    "Dedicated Affordable Housing page",
+    "Dedicated Elderly Care page",
+    "Tabbed three-pillar homepage section",
+    "Four-principle approach section",
+    "Contribute, partner and advocate paths",
+    "Contact page for supporters and partners"
+  ],
+  "result": [
+    "Each program now has a clear home, both on the homepage and in the navigation. A visitor can understand the mission in a few seconds, then follow the pillar that matters to them. The donate path is never more than one click away, so a supporter who is ready to give does not have to search for it.",
+    "The site also gives Emotion IQ a stronger footing with partners. The approach section and the three support paths show an organization that has thought about how it works, not just what it wants to fund. Corporate sponsors, volunteers and individual donors each find a next step written for them."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "patriot-painting",
+  "headline": "An estimate-first website for a painting and handyman firm in South Jersey",
+  "intro": "Patriot Painting & Handyman serves homeowners across South Jersey and Philadelphia with painting, drywall and home repairs. We designed and built a Squarespace site that looks like an established local firm and keeps the free estimate within reach on every scroll.",
+  "sector": "Painting and handyman",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "7",
+      "label": "services presented on the homepage"
+    },
+    {
+      "value": "5",
+      "label": "pages in the main navigation"
+    },
+    {
+      "value": "6",
+      "label": "homeowner questions answered in the FAQ"
+    }
+  ],
+  "overview": [
+    "Patriot Painting & Handyman is a home improvement business led by its owner, Asher, serving South Jersey and Philadelphia. Painting and drywall are the core of the work, covering interior and exterior painting, cabinet refinishing and drywall repair. Handyman repairs, deck work, landscaping and hardscaping round out the offer for homeowners with a longer list of jobs.",
+    "We designed the brand presentation and built the site on Squarespace. It uses a bold red, white and blue palette with confident type that suits the Patriot name. A homepage, services page, about page, projects gallery and contact page with an estimate form make up the site, and the phone number is always visible."
+  ],
+  "challenge": [
+    "Homeowners choose tradespeople on trust. They are letting someone into their house, and many will compare two or three firms before calling. A small business can lose that comparison simply by looking temporary, with thin pages, no photos of real work and no clear sense of the area it covers.",
+    "The offer itself also needed structure. Seven types of work, from cabinet refinishing to hardscaping, could easily read as a scattered list. The brief asked for a site that looks established, explains each service plainly and makes asking for a free estimate the obvious next step for anyone who is ready to start."
+  ],
+  "approach": [
+    {
+      "title": "A trade brand with presence",
+      "body": "We built the look around red, white and blue with strong headings. It reads as a local firm with a track record, not a side project."
+    },
+    {
+      "title": "Estimate and phone in view",
+      "body": "Request a Free Estimate sits in the navigation, and the hero pairs it with a call button. The same two actions close the page."
+    },
+    {
+      "title": "Proof before the pitch",
+      "body": "A stats bar under the hero covers projects completed, painting specialties, service area and free estimates. Google reviews appear further down."
+    },
+    {
+      "title": "Services with their own anchors",
+      "body": "Each of the seven services links to its own section on the services page. Visitors go straight to the job they have in mind."
+    },
+    {
+      "title": "Built for phones",
+      "body": "The mobile layout keeps the menu simple and the phone number tappable. A homeowner can call straight from the page."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with estimate and call buttons",
+      "body": "The first screen leads with a simple promise, a fresh finish and a better home, followed by a short summary of the services and area. Two buttons sit underneath, one to request a free estimate and one to call."
+    },
+    {
+      "title": "Stats bar and painting introduction",
+      "body": "A four-part stats bar covers projects completed, painting specialties, service area and free estimates. Below it, an introduction to painting and drywall work leads into the full services list."
+    },
+    {
+      "title": "Seven services, one card each",
+      "body": "Interior and exterior painting, cabinet refinishing, drywall, handyman repairs, decks and landscaping each get a short card. Every card links to its own section on the services page."
+    },
+    {
+      "title": "About, projects, FAQ and reviews",
+      "body": "An about section introduces the business and its owner, followed by a gallery of recent work and six common questions. Google reviews and a closing estimate call to action finish the page."
+    }
+  ],
+  "built": [
+    "Red, white and blue trade brand",
+    "Free estimate button in the header",
+    "Click-to-call phone link in the hero",
+    "Four-part stats bar under the hero",
+    "Seven service cards with deep links",
+    "Projects gallery of real jobs",
+    "Six-question homeowner FAQ",
+    "Google reviews section",
+    "Estimate form on the contact page",
+    "Mobile layout with tap-to-call"
+  ],
+  "result": [
+    "The site now carries the credibility of an established local firm. A homeowner can see what Patriot does, where it works and what past jobs look like within one scroll, and the estimate button is always close by. The FAQ answers the questions that usually fill the first phone call, such as drywall prep and whether cabinets can be refinished.",
+    "For the owner, the site sets up better first conversations. Visitors who reach the estimate form already know which service they want and that their area is covered. The structure also leaves room to grow. New jobs can be added to the gallery and new services to the list without changing the layout."
+  ]
+}

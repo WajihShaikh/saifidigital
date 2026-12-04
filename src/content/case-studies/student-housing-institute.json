@@ -1,0 +1,85 @@
+{
+  "slug": "student-housing-institute",
+  "headline": "A program-first website for a student housing investor education brand",
+  "intro": "The Student Housing Institute helps investors and operators build wealth through student housing with education, mentorship and community. We built a Squarespace site that feels premium and academic at once and leads every visit toward its programs.",
+  "sector": "Investor education",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "4",
+      "label": "program pillars on the homepage"
+    },
+    {
+      "value": "2",
+      "label": "placements of Explore Programs, navigation and hero"
+    },
+    {
+      "value": "Squarespace",
+      "label": "platform for the full build"
+    }
+  ],
+  "overview": [
+    "The Student Housing Institute teaches investors and operators how to build wealth in student housing. Its offer combines practical investor education, mentorship, deal introductions and a community of people working in the same asset class. It serves both new investors and operators already running properties.",
+    "We designed and built the site in Squarespace with a dark and gold palette, serif headlines and college town photography. The design draws on the look of a university, which suits an education brand teaching a specialist investment niche. It feels premium without feeling like a sales funnel."
+  ],
+  "challenge": [
+    "Investor education is a crowded and often distrusted space. Many programs look like quick-win courses, and serious investors are quick to dismiss them. The institute needed to look credible and academic while still feeling like a premium offer worth paying for.",
+    "The site also had to keep visitors moving toward the programs. Investors arriving from a talk or a referral needed to understand the four parts of the offer and the case for student housing without losing sight of the next step."
+  ],
+  "approach": [
+    {
+      "title": "Borrow academic cues",
+      "body": "Serif headlines, a dark and gold palette and college town photography give the brand an institutional feel."
+    },
+    {
+      "title": "Lead with programs",
+      "body": "An Explore Programs button in gold appears in both the navigation and the hero."
+    },
+    {
+      "title": "Show the offer in four pillars",
+      "body": "A card strip sets out investor education, mentorship, deal introduction and community side by side."
+    },
+    {
+      "title": "Make the investment case",
+      "body": "A Why Student Housing section explains the asset class before asking for a commitment."
+    },
+    {
+      "title": "Close with the mission",
+      "body": "An Our Mission section uses an editorial serif layout to explain why the institute exists."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with Explore Programs",
+      "body": "The first screen pairs college town photography with a serif headline and a gold Explore Programs button. The same button sits in the navigation so it is always one click away."
+    },
+    {
+      "title": "Four pillar card strip",
+      "body": "Four cards introduce investor education, mentorship, deal introduction and community. Together they show that the institute offers more than a course."
+    },
+    {
+      "title": "Why Student Housing",
+      "body": "This section makes the case for student housing as an asset class. It gives investors the reasoning they need before they look at a program."
+    },
+    {
+      "title": "Our Mission editorial section",
+      "body": "An editorial serif layout explains the institute's purpose and who it serves. It closes the page on the brand's values rather than a hard sell."
+    }
+  ],
+  "built": [
+    "Dark and gold design with serif headlines",
+    "College town photography",
+    "Gold Explore Programs navigation button",
+    "Explore Programs hero call to action",
+    "Four pillar program card strip",
+    "Why Student Housing section",
+    "Editorial Our Mission section",
+    "Program pages for each offer",
+    "Mobile layout with stacked pillar cards"
+  ],
+  "result": [
+    "Investors now meet an education brand that looks as serious as the asset class it teaches. The academic styling separates the institute from quick-win investing courses and supports a premium price for its programs. The four pillars make clear that members get mentorship and community, not only lessons.",
+    "Every path on the site leads toward a program. Visitors who want to start right away use the gold button, and those who need convincing read the pillars and the investment case first, then arrive at the same next step."
+  ]
+}

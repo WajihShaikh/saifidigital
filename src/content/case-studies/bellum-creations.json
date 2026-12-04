@@ -1,0 +1,49 @@
+{
+  "slug": "bellum-creations",
+  "headline": "A cosmic online store for a solo maker of handcrafted dice",
+  "intro": "Bellum Creations is a one-artist brand making handcrafted dice and tabletop accessories for players and collectors. We built a WordPress store that feels as atmospheric as the dice, with collections, a cart and commission enquiries that stay simple to use.",
+  "sector": "Tabletop gaming",
+  "market": "International",
+  "status": "Live",
+  "highlights": [
+    { "value": "4", "label": "collections: sets, singles, squishies, accessories" },
+    { "value": "WordPress", "label": "platform for the store, cart and wishlist" },
+    { "value": "1", "label": "commission enquiry path for custom sets" }
+  ],
+  "overview": [
+    "Bellum Creations is run by Dani, a solo artist who designs and polishes each set of dice by hand. The products are small, detailed and often one of a kind. Buyers in the tabletop gaming community collect them the way others collect art. The store needed to reflect that care rather than look like a generic marketplace listing.",
+    "We designed a cosmic purple and violet store in WordPress with elegant serif display type. The header carries search, wishlist and cart. The shop splits into dice sets, singles, squishies, stickers and accessories. Our Story, FAQ, shipping and contact pages support the community, and a commissions section invites custom orders."
+  ],
+  "challenge": [
+    "Handmade dice are hard to sell through a standard template. Small product photos on a white grid strip away the depth and shimmer that make each piece special. Bellum needed an atmosphere that matched the product while keeping browsing, adding to cart and checking out as plain as any larger store.",
+    "As a one-person business, the brand also had to work when stock was thin. New pieces arrive in small drops, and the store must still feel alive between them. Telling Dani's story and offering commissions gave visitors a reason to stay connected even when a collection sold out."
+  ],
+  "approach": [
+    { "title": "Logo carries the hero", "body": "We built a centered brand presentation with the logo and a short line about little galaxies. Explore the collections is the single call to action." },
+    { "title": "Shop by product type", "body": "Four collection cards split the catalog into sets, singles, squishies and accessories. Visitors pick a path in one click." },
+    { "title": "Put the maker forward", "body": "A Meet Dani section explains the process from design to final polish. It links to the full story page." },
+    { "title": "Plan for small drops", "body": "The new arrivals block shows a friendly holding message when listings are being prepared. Instagram links keep followers updated between drops." },
+    { "title": "Open the door to commissions", "body": "A closing section invites custom dice requests. It leads to a dedicated contact and commissions page." }
+  ],
+  "tour": [
+    { "title": "A universe in every roll", "body": "The hero introduces handcrafted dice inspired by distant galaxies. One button, Explore the collections, takes visitors straight into the shop." },
+    { "title": "Find your constellation", "body": "Four numbered collection cards cover sets, singles, squishies and accessories. Each card links to its own shop category." },
+    { "title": "Meet Dani, the artist", "body": "This section introduces the solo maker and the work behind each set. A link leads to the story behind Bellum." },
+    { "title": "Dream it, let's make it", "body": "The closing section invites visitors to commission a set of their own. An enquiry button opens the commissions contact page." }
+  ],
+  "built": [
+    "Cosmic purple WordPress store design",
+    "Serif display typography throughout",
+    "Search, wishlist and cart in the header",
+    "Four collection cards on the homepage",
+    "Shop categories for each product type",
+    "Our Story and FAQ pages",
+    "Shipping and returns page",
+    "Commission enquiry section",
+    "Mobile bottom bar for shop and bag"
+  ],
+  "result": [
+    "The store now matches the craftsmanship of the dice. The dark cosmic palette gives each piece the setting it needs, while the shop itself stays familiar. Collectors can browse by type, save favorites and check out without friction, which is what turns browsers into repeat buyers.",
+    "The site also supports how a solo maker actually works. Small drops, sold out sets and custom commissions all have a place. Dani's story gives the brand a face, and the commissions page creates sales that do not depend on what is in stock that week."
+  ]
+}

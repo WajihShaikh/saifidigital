@@ -1,0 +1,80 @@
+{
+  "slug": "common-ground-public-affairs",
+  "headline": "An authority-first website for a public affairs and government relations group",
+  "intro": "Common Ground Public Affairs helps organizations navigate public policy and build relationships across tech, business, government and community. We built a Squarespace site with the authority and restraint the industry expects, with a strategy session as the central offer.",
+  "sector": "Public affairs",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "1",
+      "label": "core offer, the strategy session"
+    },
+    {
+      "value": "2",
+      "label": "scoping sections, services and industries"
+    },
+    {
+      "value": "Squarespace",
+      "label": "platform for the full build"
+    }
+  ],
+  "overview": [
+    "Common Ground Public Affairs advises organizations on public policy and government relations. It works where tech, business, government and community interests meet, helping clients build relationships and shape outcomes. Its value lies in judgment, access and trust, which are hard to show and easy to undermine on a website.",
+    "We designed and built the site in Squarespace with a navy and gold palette over capitol photography. The design is deliberately restrained. In a trust-driven industry, a site that tries too hard can undermine the credibility a firm needs, so we let the photography, typography and spacing carry the message."
+  ],
+  "challenge": [
+    "Public affairs firms are often lumped together as lobbyists. Common Ground wanted to be seen as a broader advisory partner that builds relationships across sectors, and the site needed to make that distinction in its first line without sounding defensive.",
+    "The firm also needed a clear starting point for new clients. Advisory work is hard to scope from a website, so rather than list fees or packages, the site needed one simple offer that let prospects begin a conversation on the firm's terms and gave the team context before the first meeting."
+  ],
+  "approach": [
+    {
+      "title": "Position beyond lobbying",
+      "body": "The headline frames the firm as more than a lobbying shop, setting the tone for everything below it."
+    },
+    {
+      "title": "One clear offer",
+      "body": "Schedule a Strategy Session appears in gold in the navigation and the hero as the single next step."
+    },
+    {
+      "title": "Scope the practice",
+      "body": "Services and industries sections show what the firm does and where it works, without overloading the page."
+    },
+    {
+      "title": "Build ongoing authority",
+      "body": "A blog gives the firm a home for policy commentary that supports its standing over time."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Capitol hero with strategy session",
+      "body": "The first screen sets a navy and gold design over capitol photography. A headline positions the firm as more than lobbying, with a gold Schedule a Strategy Session button."
+    },
+    {
+      "title": "Services and advisory scope",
+      "body": "This section sets out the advisory work the firm provides. It helps prospects see where Common Ground can help before they request a session."
+    },
+    {
+      "title": "Industries the firm serves",
+      "body": "An industries section shows the sectors the firm works across, from tech and business to government and community. Prospects can quickly see whether their field is covered."
+    },
+    {
+      "title": "Blog and mobile layout",
+      "body": "A blog carries the firm's policy commentary. On phones, the menu collapses and the same strategy session button stays in view."
+    }
+  ],
+  "built": [
+    "Navy and gold design over capitol photography",
+    "Headline positioning beyond lobbying",
+    "Gold Schedule a Strategy Session button",
+    "Strategy session call to action in the hero",
+    "Services section scoping the practice",
+    "Industries section covering key sectors",
+    "Blog for policy commentary",
+    "Mobile menu with session button"
+  ],
+  "result": [
+    "The group now opens every conversation with credibility. Visitors see a restrained, serious firm and understand from the headline that it offers more than lobbying. The services and industries sections then show the range of work, and the blog shows the firm thinking in public about current policy questions.",
+    "Strategy session requests arrive from a position of authority. Prospects have already read what the firm does and where it works, so the first session can focus on their policy challenge rather than on introductions. The same gold button carries through to mobile, so the offer is never hidden."
+  ]
+}

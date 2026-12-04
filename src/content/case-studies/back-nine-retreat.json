@@ -1,0 +1,86 @@
+{
+  "slug": "back-nine-retreat",
+  "headline": "A direct booking site for a luxury Smoky Mountains cabin with a golf simulator",
+  "intro": "The Back Nine Retreat is a four-bedroom luxury cabin in Sevierville, Tennessee, with a private golf simulator and a hot tub. We built a dark, photography-led Squarespace site that sells the escape and keeps Check Availability one click away on every page.",
+  "sector": "Vacation rental",
+  "market": "United States",
+  "status": "Live",
+  "highlights": [
+    {
+      "value": "4",
+      "label": "king suites, each with its own bath"
+    },
+    {
+      "value": "12",
+      "label": "amenities in the closer look grid"
+    },
+    {
+      "value": "1",
+      "label": "click to check availability from any page"
+    }
+  ],
+  "overview": [
+    "The Back Nine Retreat is a luxury vacation rental in the Smoky Mountains, a few minutes from Dollywood and Pigeon Forge. It sleeps up to ten guests in four king suites, and its signature feature is a private golf simulator. The audience is families, golf groups and friends planning a reunion who want an upscale private stay.",
+    "We designed and built the site on Squarespace with a short navigation: Home, About, The Retreat, Reviews and Contact, plus a Check Availability button. The homepage carries most of the story, moving from the hero through the simulator, bedrooms, amenities and FAQs to guest reviews."
+  ],
+  "challenge": [
+    "Listing platforms show every cabin in the same grid with the same layout. A property at the top of the market loses its character there, and the golf simulator becomes one icon among many. The owners needed a home of their own that presents the cabin the way guests actually experience it.",
+    "The site also had a commercial job. It needed to push guests toward booking directly while answering the practical questions that hold a group booking back: how many people fit, when check-in starts, how far the attractions are and whether the simulator costs extra."
+  ],
+  "approach": [
+    {
+      "title": "Design like the cabin feels",
+      "body": "We chose a dark lodge palette with cream serif type, so the site carries the same warm, quiet mood as the interiors."
+    },
+    {
+      "title": "Keep availability always visible",
+      "body": "Check Availability sits in the navigation on every page, and the hero pairs Book Your Stay with See Retreat."
+    },
+    {
+      "title": "Lead with the golf simulator",
+      "body": "The simulator gets its own full section right after the highlights bar, because it is the reason many groups choose this cabin."
+    },
+    {
+      "title": "Answer group questions early",
+      "body": "Bedrooms, capacity, check-in times and distances to attractions are covered on the homepage and in a short FAQ."
+    },
+    {
+      "title": "Close with guest reviews",
+      "body": "Guest reviews and category scores sit near the end of the page, just before visitors decide to book."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with two booking paths",
+      "body": "The first screen introduces the retreat as a private Smoky Mountain escape over full-bleed photography. Book Your Stay and See Retreat buttons sit under the headline, with Check Availability in the navigation above."
+    },
+    {
+      "title": "Highlights bar of signature features",
+      "body": "A four-part bar sums up the property: the golf simulator, the hot tub, the mountain views and room for ten. Guests get the essentials before they scroll any further."
+    },
+    {
+      "title": "Private golf simulator section",
+      "body": "This section explains the simulator, its library of courses and the other sports games it runs. It positions the feature as entertainment for every guest, whatever the weather."
+    },
+    {
+      "title": "Four king suites",
+      "body": "The bedroom section presents four king suites, each with its own bath and premium linens. Short labels confirm capacity, bathrooms and bedding at a glance."
+    }
+  ],
+  "built": [
+    "Check Availability button in every navigation",
+    "Book Your Stay and See Retreat hero buttons",
+    "Highlights bar of four signature features",
+    "Golf simulator feature section",
+    "King suite and capacity section",
+    "Amenity grid with twelve items",
+    "Concierge services section",
+    "Frequently asked questions block",
+    "Guest reviews with category scores",
+    "Dark lodge design with cream serif type"
+  ],
+  "result": [
+    "Guests browsing the cabin can reach availability in one click from anywhere on the site, and the presentation now matches the nightly rate. The golf simulator, the suites and the mountain setting each get room to make their case, instead of competing in a listing thumbnail.",
+    "The FAQ and reviews handle the last questions before a group commits. Visitors leave knowing how many people fit, when they can check in and what past guests thought, which is the information a group organizer needs before sharing the link with everyone else."
+  ]
+}

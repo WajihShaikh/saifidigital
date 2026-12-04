@@ -1,0 +1,1604 @@
+[
+  {
+    "slug": "ribbit-detailing",
+    "name": "Ribbit Detailing",
+    "location": "Mobile auto detailing, North Dallas, Texas",
+    "platform": "WordPress",
+    "value": "$2,800",
+    "client": "Mobile auto detailing company in North Dallas",
+    "services": [
+      "Design",
+      "WordPress build",
+      "online booking"
+    ],
+    "liveUrl": "https://ribbitdetailing.com/",
+    "domain": "ribbitdetailing.com",
+    "image": "/images/projects/ribbit-detailing.webp",
+    "brief": [
+      "Ribbit is a mobile auto detailing company serving North Dallas. Customers find detailers through search and referrals, and they compare fast: who comes to me, what does it cost, and when can I book.",
+      "The website had one job: turn those comparisons into booked appointments, and keep customers coming back between details."
+    ],
+    "delivered": [
+      "WordPress build with Elementor, structured so the owner can edit every package and price himself.",
+      "An online booking flow reachable from every page, with no dead ends.",
+      "Clear service pages for each package, with pricing in the open.",
+      "A dedicated ceramic coating page that gives the premium service room to sell.",
+      "Service plans that bring customers back on a schedule instead of one-off visits.",
+      "Call and text buttons plus a savings banner placed right beside the booking actions."
+    ],
+    "result": [
+      "Every route through the site now ends at the same place: a booked detail. Packages, pricing and booking sit one tap apart, and the ceramic coating page carries the premium positioning.",
+      "The trust badges, five star rating and fully insured notes, answer the three questions detailing customers ask before they hand over their keys."
+    ],
+    "featured": true
+  },
+  {
+    "slug": "overture-kt",
+    "name": "OvertureKT",
+    "location": "Cybersecurity, IT and logistics, Austin, Texas",
+    "platform": "WordPress, Elementor",
+    "value": null,
+    "client": "Cybersecurity, IT and logistics contractor",
+    "services": [
+      "Design",
+      "WordPress build",
+      "capability pages"
+    ],
+    "liveUrl": "https://overturekt.com",
+    "domain": "overturekt.com",
+    "image": "/images/projects/overture-kt.webp",
+    "brief": [
+      "OvertureKT sells to government buyers and enterprise clients, so the site had to look as serious as the work: technical, precise and credible, with clear capability pages and an easy way to start a conversation."
+    ],
+    "delivered": [
+      "A dark, technical design with tactical grid motifs and monospace details that fit government and enterprise work.",
+      "Separate capability pages for cybersecurity, IT systems and logistics, each with its own focus.",
+      "A credentials bar with entity details, CAGE code and UEI, so procurement teams can validate the company instantly.",
+      "An Our Approach section that explains how the company delivers technical and operational solutions.",
+      "Company pages that build trust before the first call.",
+      "A Start a Conversation call to action placed throughout the site."
+    ],
+    "result": [
+      "Government and enterprise buyers can validate the company, review capabilities and start a conversation in one visit. The site now reads as serious as the work it sells."
+    ],
+    "featured": true
+  },
+  {
+    "slug": "opportunity-placements",
+    "name": "Opportunity Placements",
+    "location": "Staffing agency, Québec and Ontario, Canada",
+    "platform": "Squarespace",
+    "value": "$1,000",
+    "client": "Staffing agency for warehouses and production",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "two funnels"
+    ],
+    "liveUrl": "https://www.opportunityplacements.com/",
+    "domain": "opportunityplacements.com",
+    "image": "/images/projects/opportunity-placements.webp",
+    "brief": [
+      "A staffing agency sells to two audiences at once: employers who need reliable workers, and job seekers who need shifts now. Most staffing websites blur the two together and lose both.",
+      "Opportunity Placements needed each audience to land on its own clear path."
+    ],
+    "delivered": [
+      "Two funnels from the hero: Find Talent for employers and Find Jobs for candidates.",
+      "Industries and services pages covering the sectors the agency staffs.",
+      "A why choose us section built around the agency's key numbers.",
+      "A simple three step process for each audience.",
+      "FAQ pages answering the questions both audiences ask most."
+    ],
+    "result": [
+      "Employers and job seekers each get a dedicated route through the site, so both funnels convert instead of competing for attention."
+    ],
+    "featured": true
+  },
+  {
+    "slug": "b2b-frakt",
+    "name": "B2B Frakt",
+    "location": "Moving and freight, Stavanger, Norway",
+    "platform": "WordPress",
+    "value": "$800",
+    "client": "Moving, freight and express delivery company",
+    "services": [
+      "WordPress build",
+      "Norwegian content",
+      "quote forms"
+    ],
+    "liveUrl": "https://b2bfrakt.no/",
+    "domain": "b2bfrakt.no",
+    "image": "/images/projects/b2b-frakt.webp",
+    "brief": [
+      "B2B Frakt runs moving, freight and express deliveries out of the Stavanger region. Their customers are practical: they want prices, routes and a way to book, and they want it fast.",
+      "The brief called for a fully Norwegian website that puts the quote form first."
+    ],
+    "delivered": [
+      "A fully Norwegian website, from navigation labels to page copy.",
+      "A quote button in the header of every page, always one click away.",
+      "Services sections covering moving, freight and express delivery.",
+      "A Biler page showing the vehicle fleet, which buyers of freight care about.",
+      "Contact and quote forms wired directly to the team.",
+      "A blog section the team uses for local search content."
+    ],
+    "result": [
+      "Prices, routes and the quote form sit right at the top of the page, so customers can book in a few clicks instead of calling for basics."
+    ],
+    "featured": true
+  },
+  {
+    "slug": "keg-construction",
+    "name": "KEG Construction",
+    "location": "Epoxy and remodeling contractor, San Antonio, Texas",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Epoxy floors, remodeling and accent walls contractor",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "estimate flow"
+    ],
+    "liveUrl": "https://www.kegconstruction.llc/",
+    "domain": "kegconstruction.llc",
+    "image": "/images/projects/keg-construction.webp",
+    "brief": [
+      "KEG Construction finishes floors and remodels homes across San Antonio. Epoxy work sells visually, so the website had to show glossy finished floors up close while making the free estimate impossible to miss.",
+      "The brand needed the sturdy confidence of a trade you trust in your house."
+    ],
+    "delivered": [
+      "A Squarespace design in a black and yellow industrial palette.",
+      "Service sections for epoxy and garage floors, remodeling and accent walls.",
+      "A free estimate call to action in the header on every page.",
+      "A tap to call button for mobile visitors.",
+      "Project imagery that shows floor finishes in close detail.",
+      "A layout the team updates with new projects without touching code."
+    ],
+    "result": [
+      "The finished work now speaks first, and every page hands the visitor a free estimate in a single click."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "hawlader-law",
+    "name": "Hawlader Law",
+    "location": "Law firm, New York",
+    "platform": "Webflow",
+    "value": null,
+    "client": "Personal injury and employment law firm",
+    "services": [
+      "Design",
+      "Webflow build",
+      "case review flow"
+    ],
+    "liveUrl": "https://www.hawladerlaw.com/",
+    "domain": "hawladerlaw.com",
+    "image": "/images/projects/hawlader-law.webp",
+    "brief": [
+      "Hawlader Law represents employees across New York and New Jersey in personal injury and employment matters. Legal clients need two things from a firm's website: proof the firm wins, and an easy way to ask for help."
+    ],
+    "delivered": [
+      "A Webflow build with a trustworthy navy palette and serif accents.",
+      "A free case review call to action that follows the visitor through the site.",
+      "Practice area pages for personal injury and employment law.",
+      "A results ticker showing real case awards.",
+      "A no fee unless we win promise stated plainly.",
+      "Team pages with photos and backgrounds that build courtroom credibility."
+    ],
+    "result": [
+      "Case results and the free case review work together: proof first, then a one click path to help."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "back-nine-retreat",
+    "name": "The Back Nine Retreat",
+    "location": "Luxury vacation rental, Smoky Mountains, Tennessee",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Luxury cabin rental with golf simulator",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "booking flow"
+    ],
+    "liveUrl": "https://www.thebacknineretreat.com/",
+    "domain": "thebacknineretreat.com",
+    "image": "/images/projects/back-nine-retreat.webp",
+    "brief": [
+      "The Back Nine Retreat is a luxury Smoky Mountains cabin with a golf simulator and a hot tub, aimed at guests who want an upscale private escape rather than a standard rental.",
+      "The site had to feel like the cabin: dark, warm and quietly expensive, and it had to push guests toward direct booking."
+    ],
+    "delivered": [
+      "An elegant dark lodge design with cream serif typography.",
+      "A Check Availability button in the navigation at all times.",
+      "Book Your Stay and See the Retreat calls to action in the hero.",
+      "Amenity cards that show off the golf simulator, hot tub and interiors.",
+      "A reviews section for social proof before booking.",
+      "Photography-led pages that sell the escape before the amenities."
+    ],
+    "result": [
+      "Guests browsing the cabin now reach availability in one click from anywhere, and the presentation matches the nightly rate."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "patriot-painting",
+    "name": "Patriot Painting & Handyman",
+    "location": "Painting and handyman services, South Jersey and Philadelphia",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Painting and handyman company",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "estimate flow"
+    ],
+    "liveUrl": "https://cod-carillon-76cx.squarespace.com/",
+    "domain": "cod-carillon-76cx.squarespace.com",
+    "image": "/images/projects/patriot-painting.webp",
+    "brief": [
+      "Patriot Painting & Handyman serves South Jersey and Philadelphia with interior and exterior painting, cabinet refinishing, drywall and carpentry. Homeowners pick tradespeople on trust, so the site had to look established and make the estimate effortless."
+    ],
+    "delivered": [
+      "A bold red, white and blue trade brand with confident typography.",
+      "Service pages for interior and exterior painting, cabinet refinishing, drywall and carpentry.",
+      "A free estimate call to action and phone number in the header.",
+      "A stats bar with projects completed and local service reach.",
+      "A projects gallery showing real jobs.",
+      "A mobile layout with click to call built in."
+    ],
+    "result": [
+      "The site now carries the credibility of an established local firm, and the estimate button sits beside every scroll."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "crossfit-strength-base",
+    "name": "CrossFit Strength Base",
+    "location": "Strength and conditioning gym, United Kingdom",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "CrossFit affiliate gym",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "trial offer"
+    ],
+    "liveUrl": "https://www.crossfit-sb.co.uk/",
+    "domain": "crossfit-sb.co.uk",
+    "image": "/images/projects/crossfit-strength-base.webp",
+    "brief": [
+      "CrossFit Strength Base is a strength and conditioning gym built on small group classes and coaching. Gyms live and die by trial signups, so the site had to convert visitors into first visits."
+    ],
+    "delivered": [
+      "A dark athletic design with bold orange accents.",
+      "A Try 7 Days Free trial offer placed in the hero.",
+      "Classes and membership pages that explain how the gym works.",
+      "An Explore The Training section for newcomers who want to understand the method.",
+      "Contact paths for questions before the first visit.",
+      "Desktop and mobile presentations tuned side by side."
+    ],
+    "result": [
+      "The trial offer is the first thing every visitor sees, which turns the site into a signup machine instead of a brochure."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "tabi-noosa",
+    "name": "TABI NOOSA",
+    "location": "Holiday rentals and property management, Noosa, Australia",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Holiday rental and property management company",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "booking flow"
+    ],
+    "liveUrl": "https://www.tabinoosa.com.au/",
+    "domain": "tabinoosa.com.au",
+    "image": "/images/projects/tabi-noosa.webp",
+    "brief": [
+      "TABI NOOSA manages holiday rentals, transfers and property ownership services in Noosa, Australia. The brand sits at the premium end of boutique hospitality, so the site had to feel like a concierge rather than a listing agency."
+    ],
+    "delivered": [
+      "A luxurious chocolate brown and cream boutique hospitality design.",
+      "A Book Now call to action in the navigation.",
+      "Services covering rentals, transfers and property management.",
+      "A gallery that sells the Noosa experience.",
+      "An Ownership Audit page speaking to property investors.",
+      "A Find Your Noosa Stay search call to action in the hero."
+    ],
+    "result": [
+      "Owners and guests each find their own path, and the presentation finally matches the price point of the properties."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "bloomcare-cleaning",
+    "name": "BloomCare Cleaning",
+    "location": "Eco-friendly home cleaning, Glasgow, Scotland",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Eco-friendly home cleaning service",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "quote flow"
+    ],
+    "liveUrl": "https://vibraphone-frog-3cct.squarespace.com/",
+    "domain": "vibraphone-frog-3cct.squarespace.com",
+    "image": "/images/projects/bloomcare-cleaning.webp",
+    "brief": [
+      "BloomCare Cleaning is an eco-friendly cleaning service in Glasgow. The brand promise is care in every sense: for the home, for health and for the planet, and the website had to make that promise tangible before the first visit."
+    ],
+    "delivered": [
+      "A fresh deep green and mint palette that signals eco without the usual cliches.",
+      "A Get a Free Quote call to action in the navigation on every page.",
+      "An Explore Services section explaining the cleaning range.",
+      "Messaging that connects cleaning with health and the planet.",
+      "A responsive mobile presentation for on the sofa quote requests."
+    ],
+    "result": [
+      "The quote button is always in reach, and the eco positioning is visible in the first screen, which is exactly what sets BloomCare apart in a crowded local market."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "semsem",
+    "name": "Semsem",
+    "location": "Mediterranean restaurant with online ordering",
+    "platform": "WordPress",
+    "value": null,
+    "client": "Mediterranean restaurant chain",
+    "services": [
+      "Design",
+      "WordPress build",
+      "online ordering"
+    ],
+    "liveUrl": "https://mysemsem.com/",
+    "domain": "mysemsem.com",
+    "image": "/images/projects/semsem-mediterranean.webp",
+    "brief": [
+      "Semsem serves fresh Mediterranean food with an online ordering flow for pickup and delivery. Restaurant sites get one job done: turn a craving into an order before it fades, on any device."
+    ],
+    "delivered": [
+      "An appetizing design in warm cream and brown tones with bold serif headlines.",
+      "Start Your Order and Order Online calls to action in the hero and header.",
+      "Menu, locations and catering sections covering the full offer.",
+      "A franchise section for growth conversations.",
+      "A call us button alongside ordering for phone orders.",
+      "Messaging tuned across desktop and mobile ordering."
+    ],
+    "result": [
+      "Hungry visitors reach the order flow in one tap from the first screen, on the way from search to checkout."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "bellum-creations",
+    "name": "Bellum Creations",
+    "location": "Handcrafted dice and tabletop gaming brand",
+    "platform": "WordPress",
+    "value": null,
+    "client": "Handcrafted dice and tabletop gaming store",
+    "services": [
+      "Design",
+      "WordPress build",
+      "shop setup"
+    ],
+    "liveUrl": "https://bellumcreations.com/",
+    "domain": "bellumcreations.com",
+    "image": "/images/projects/bellum-creations.webp",
+    "brief": [
+      "Bellum Creations handcrafts dice and tabletop treasures for the tabletop gaming community. The brand deserves a store that feels like its product: cosmic, atmospheric and collectible, with shopping that stays frictionless."
+    ],
+    "delivered": [
+      "A cosmic purple and violet e-commerce design with elegant serif display typography.",
+      "A shop with search and cart in the header.",
+      "An Explore the Collections call to action in the hero.",
+      "Our Story and FAQ pages that serve the community.",
+      "A centered brand presentation with the logo carrying the hero."
+    ],
+    "result": [
+      "The store finally matches the craftsmanship of the dice, which is what turns browsers into collectors."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "olivet-consulting-group",
+    "name": "Olivet Consulting Group",
+    "location": "Project management consulting",
+    "platform": "WordPress",
+    "value": null,
+    "client": "Project management consulting firm",
+    "services": [
+      "Design",
+      "WordPress build",
+      "consultation flow"
+    ],
+    "liveUrl": "https://ocgcaribbean.com/",
+    "domain": "ocgcaribbean.com",
+    "image": "/images/projects/ocg-caribbean.webp",
+    "brief": [
+      "Olivet Consulting Group delivers project management, strategic planning and process reengineering for organizations that need senior delivery experience. Consulting firms are judged on polish, so the site had to look like the caliber of client it wants."
+    ],
+    "delivered": [
+      "A professional dark green design with lime accents.",
+      "A Request a Consultation call to action in the header.",
+      "Service sections for project management, strategic planning and process reengineering.",
+      "An Explore Our Services path from the hero.",
+      "About Us, careers and blog sections that support recruiting and authority."
+    ],
+    "result": [
+      "The firm now presents at the level of the work it does, and the consultation request is the first and last call to action."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "curious-minds",
+    "name": "Curious Minds Explorers Publishing",
+    "location": "Children's book publisher",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Children's adventure book publisher",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "shop setup"
+    ],
+    "liveUrl": "https://www.curiousmindsexplorerspublishing.com/",
+    "domain": "curiousmindsexplorerspublishing.com",
+    "image": "/images/projects/curious-minds-publishing.webp",
+    "brief": [
+      "Curious Minds Explorers Publishing creates adventure stories for young explorers. A children's publisher sells through the artwork, so the site had to read like opening the first page of the book."
+    ],
+    "delivered": [
+      "A bright, hand-drawn illustrated design in sunny greens and blues.",
+      "A full-width illustrated hero of the storyteller with children.",
+      "An Our Books showcase with cover art for each title.",
+      "A testimonials section for parents and teachers.",
+      "A cart in the header for direct book purchases.",
+      "About and contact pages that keep the publisher's voice."
+    ],
+    "result": [
+      "The books now sell themselves from the first screen, with covers presented at gift-shop quality."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "squiggle-elf",
+    "name": "The Squiggle Elf",
+    "location": "Children's picture book and game brand",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Children's picture book and drawing game brand",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "shop setup"
+    ],
+    "liveUrl": "https://www.squiggleelf.com/",
+    "domain": "squiggleelf.com",
+    "image": "/images/projects/squiggle-elf.webp",
+    "brief": [
+      "The Squiggle Elf is a magical picture book and game that turns children's drawings into stories. The site had to charm parents and children alike, explain the Draw, Create, Tell, Connect play, and sell the book directly."
+    ],
+    "delivered": [
+      "A whimsical cream and purple design with rounded, friendly typography.",
+      "A Shop the Book flow with cart in the header.",
+      "An Our Story section that tells the origin the way the book does.",
+      "A Draw, Create, Tell and Connect steps row that explains the game in seconds.",
+      "Illustration-led pages that feel like the book itself."
+    ],
+    "result": [
+      "Parents grasp the game in one scroll, and the shop is always one click away, which is exactly what a gift purchase needs."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "ismanjon-cafe",
+    "name": "Ismanjon Cafe",
+    "location": "Specialty coffee lounge, Sharjah, United Arab Emirates",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Specialty coffee lounge",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "bilingual presentation"
+    ],
+    "liveUrl": "https://ismanjoncafe.com/",
+    "domain": "ismanjoncafe.com",
+    "image": "/images/projects/ismanjon-cafe.webp",
+    "brief": [
+      "Ismanjon Cafe is a specialty coffee lounge with bilingual English and Arabic branding. The site had to feel warm and premium, show the menu and space beautifully, and work for both language communities."
+    ],
+    "delivered": [
+      "A warm burgundy, gold and cream design that feels premium and cozy.",
+      "Bilingual English and Arabic presentation throughout.",
+      "An Explore Menu section for the coffee and food offer.",
+      "A gallery of the lounge and the coffee.",
+      "An opening hours card, running six in the morning to one at night.",
+      "Find Us directions and social links."
+    ],
+    "result": [
+      "The cafe now presents itself online the way it does in person: warm, bilingual and unmistakably specialty."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "luminaminds",
+    "name": "LuminaMinds",
+    "location": "Counselling and wellbeing practice, Hong Kong",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Counselling practice for families, children and schools",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "booking flow"
+    ],
+    "liveUrl": "https://www.luminaminds.com/",
+    "domain": "luminaminds.com",
+    "image": "/images/projects/lumina-minds.webp",
+    "brief": [
+      "LuminaMinds is a counselling, parenting and wellbeing practice serving families, children, schools and professionals in Hong Kong. Parents choosing support for a child need reassurance first, credentials second and a booking path third."
+    ],
+    "delivered": [
+      "A calm dark green, blush and cream palette that feels nurturing, not clinical.",
+      "Service sections for children, families, schools and professionals.",
+      "A Schedule a Free Call call to action for low friction first contact.",
+      "Trust numbers covering sessions, schools, parents and clients.",
+      "An FAQ section answering the questions worried parents ask.",
+      "A WhatsApp contact path for the channel parents already use."
+    ],
+    "result": [
+      "The site now lowers the barrier to that first conversation, which is the single most important conversion in counselling."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "sanjeevan-sandhu",
+    "name": "Sanjeevan Sandhu",
+    "location": "Mental fitness and performance coaching",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Performance coach for athletes, students and professionals",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "booking flow"
+    ],
+    "liveUrl": "https://www.sanjeevssandhu.com/",
+    "domain": "sanjeevssandhu.com",
+    "image": "/images/projects/sanjeevan-sandhu.webp",
+    "brief": [
+      "Sanjeevan Sandhu coaches mental fitness and performance for athletes, students and corporate professionals. A personal brand lives or dies by the first impression, so the site had to be as high energy as the coaching."
+    ],
+    "delivered": [
+      "A bold black, white and orange editorial design.",
+      "A hero slider with coaching imagery and a clear message.",
+      "Coaching and sport sections explaining the programs.",
+      "Workshops and speaking pages for corporate bookings.",
+      "A blog for the coaching ideas that build authority.",
+      "A trusted by logo strip for instant credibility."
+    ],
+    "result": [
+      "The personal brand now lands at full impact in the first screen, and corporate buyers find a dedicated path to workshops and speaking."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "emotion-iq",
+    "name": "Emotion IQ",
+    "location": "Emotional intelligence education, nonprofit",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Nonprofit for emotional intelligence education and affordable housing",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "donations"
+    ],
+    "liveUrl": "https://emotioniq.org/",
+    "domain": "emotioniq.org",
+    "image": "/images/projects/emotion-iq.webp",
+    "brief": [
+      "Emotion IQ runs emotional intelligence education alongside an affordable housing mission and an Empathy Lab program. The site had to hold three connected programs together without diluting any of them, and give supporters a direct way to fund the vision."
+    ],
+    "delivered": [
+      "A warm nonprofit design with purple accents over dark, human photography.",
+      "Dedicated sections for Education, Affordable Housing and the Empathy Lab.",
+      "A Donate Now call to action for one click giving.",
+      "Fund the Vision and Explore Our Work paths in the hero.",
+      "A contact section that routes supporters and partners to the right conversation."
+    ],
+    "result": [
+      "Each program now has a clear home, and the donate path is never more than one click from any page."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "finding-ways",
+    "name": "Finding Ways",
+    "location": "Mental health and burnout speaker",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Speaker on mental health, burnout and resilience",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "booking flow"
+    ],
+    "liveUrl": "https://octopus-grey-5bpp.squarespace.com",
+    "domain": "octopus-grey-5bpp.squarespace.com",
+    "image": "/images/projects/finding-ways.webp",
+    "brief": [
+      "Brian Higgins helps teams turn pressure into possibility. His site had to do what a speaker site must: prove he can hold a room, show the topics he owns, and make booking him obvious."
+    ],
+    "delivered": [
+      "A deep blue gradient design with warm yellow accents and bold typography that carries his energy into the page.",
+      "A hero built around his message, Turn Pressure Into Possibility, with a Book Brian call to action.",
+      "An Explore Topics section covering his speaking themes, from mental health and burnout prevention to trust, storytelling and communication.",
+      "About and bio sections that build the personal connection organizers look for.",
+      "Work samples showing the talks in action.",
+      "A contact flow that starts a booking conversation in one tap."
+    ],
+    "result": [
+      "Organizers can assess the speaker, browse topics and start a booking in a single visit, without a back and forth of emails."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "renew-point",
+    "name": "Renew Point",
+    "location": "Coaching and personal growth",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Coaching practice for breaking cyclical behaviors",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "program pages"
+    ],
+    "liveUrl": "https://www.renewpoint.co/",
+    "domain": "renewpoint.co",
+    "image": "/images/projects/renew-point.webp",
+    "brief": [
+      "Renew Point helps people break cyclical behaviors and rebuild the structure of their lives, including a dedicated Men's Reset program. Coaching sites convert on clarity: what the method is, who it is for, and how to start."
+    ],
+    "delivered": [
+      "A motivating navy and green design with bold white typography.",
+      "A Start Your Reset call to action in the hero.",
+      "Program pages for the AWAKE services and the Men's Reset.",
+      "A Learn the AWAKE Model path that explains the method before the ask.",
+      "Contact paths for the first coaching conversation."
+    ],
+    "result": [
+      "Visitors can understand the method and start their reset in one visit, and the Men's Reset finally has a page of its own."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "solutions-to-your-problems",
+    "name": "Solutions To Your Problems",
+    "location": "Property maintenance and building services, United Kingdom",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "UK property maintenance and building services company",
+    "services": [
+      "Design",
+      "build",
+      "free quote flow",
+      "click to call"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Solutions To Your Problems",
+    "image": "/images/projects/solutions-to-your-problems.webp",
+    "brief": [
+      "A UK trades company needed a site that wins trust fast and turns visits into quotes. The brand leans into the workshop vibe: dark, bold and proud of the trade."
+    ],
+    "delivered": [
+      "A dark workshop style with gold serif headlines and neon accents that feels premium rather than discount.",
+      "A crowned crest logo and an illustrated Do Not DIY badge that give the brand personality.",
+      "Clear service pages covering property maintenance and building work.",
+      "A portfolio and reviews section that prove the work before the quote.",
+      "A Get a Free Quote call to action beside a clickable phone number.",
+      "Social links to Facebook and Instagram so local customers can check out the team."
+    ],
+    "result": [
+      "Homeowners can see the trade skills, read reviews and get a free quote in one visit, with the phone number one tap away at every step."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "stock-pitch-lab",
+    "name": "Stock Pitch Lab",
+    "location": "Stock pitch coaching for hedge fund and equity research interviews",
+    "platform": "WordPress",
+    "value": null,
+    "client": "Finance coaching practice led by a CFA charterholder and former CIO",
+    "services": [
+      "Design",
+      "build",
+      "coaching program pages",
+      "booking flow"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Stock Pitch Lab",
+    "image": "/images/projects/stock-pitch-lab.webp",
+    "brief": [
+      "Stock Pitch Lab prepares candidates for the toughest interviews in finance. The site had to read like a serious finance brand and get candidates on a call with the coach fast."
+    ],
+    "delivered": [
+      "A classic navy and white financial look with serif headlines and a deep red call to action.",
+      "A hero that states exactly what is on offer: stock pitch coaching for hedge fund and equity research interviews.",
+      "An About section that carries the coach's credentials, including CFA charterholder, former CIO and portfolio manager, and finance professor.",
+      "Coaching program pages that explain how the sessions work.",
+      "A Schedule a Call booking flow placed in the header and after every section.",
+      "A blog for pitch guides and interview prep articles."
+    ],
+    "result": [
+      "Candidates land on a page that reads like a serious finance brand, see the coach's credentials and book a call in a few clicks."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "alicia-davis-hr",
+    "name": "Alicia Davis HR",
+    "location": "HR certification preparation, California",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "California HR certification educator",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "product pages"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Alicia Davis HR",
+    "image": "/images/projects/alicia-davis-hr.webp",
+    "brief": [
+      "Alicia Davis helps HR professionals prepare for the California PHR-CA certification with study resources, planners, practice questions and a recertification program.",
+      "The site needed to present digital products as premium and trusted, capture leads with a free guide, and introduce the person behind the brand."
+    ],
+    "delivered": [
+      "A warm editorial design in cream and brown with serif headlines and a script logotype.",
+      "A persistent Get the Free Guide button in the navigation to capture leads.",
+      "Product presentation for PHR-CA study resources, planners and practice questions.",
+      "A Meet Alicia Davis section with photography that builds personal trust.",
+      "Clear navigation to PHR-CA, toolkits, recertification and the blog.",
+      "A built-in cart so buyers can check out without leaving the site."
+    ],
+    "result": [
+      "Visitors land on a calm, personal site where every path leads to the free guide or a purchase, and the presentation matches the price of the products."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "chicago-golf-lounge",
+    "name": "Chicago Golf Lounge",
+    "location": "Indoor golf lounge, Chicago, Illinois",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Indoor golf lounge with TrackMan simulators",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "membership pages"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Chicago Golf Lounge",
+    "image": "/images/projects/chicago-golf-lounge.webp",
+    "brief": [
+      "Chicago Golf Lounge is an indoor golf facility built around TrackMan simulators, with monthly memberships, leagues and PGA instruction.",
+      "The brand needed to feel like a private members club rather than a pay-by-the-hour simulator bay, and memberships had to lead every conversation."
+    ],
+    "delivered": [
+      "An upscale dark design in deep green with gold buttons and condensed uppercase headlines.",
+      "An announcement bar that promotes monthly memberships on every visit.",
+      "A gold Book Free Session call to action in the navigation at all times.",
+      "Membership sign-up and explore memberships buttons side by side in the hero.",
+      "A feature strip covering TrackMan, all-season play, flexible memberships and PGA instruction.",
+      "A mobile layout with a hamburger menu and stacked calls to action."
+    ],
+    "result": [
+      "The lounge now presents like an exclusive club, and the free session button gives first-time visitors an easy first step toward a membership."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "bloom-toddler-classes",
+    "name": "Bloom Toddler Classes",
+    "location": "Toddler activity classes, United Kingdom",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Multi-award winning toddler class franchise",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "franchise pages"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Bloom Toddler Classes",
+    "image": "/images/projects/bloom-toddler-classes.webp",
+    "brief": [
+      "Bloom Toddler Classes runs structured music, movement and play sessions for children from walking age to four years, delivered by local franchisees across the UK.",
+      "The website has two jobs at once. Parents need to find and book a class nearby, and prospective franchisees need a path to join the network."
+    ],
+    "delivered": [
+      "A cheerful brand design in cobalt blue and lime green with rounded typography.",
+      "A hero that serves both audiences with Find a UK Toddler Class and Join Our Franchise calls to action.",
+      "Award badges and a multi-award winning announcement bar for instant credibility.",
+      "Class pages organised by age, from walking age to four years.",
+      "A franchise section, FAQ and blog to answer operator questions.",
+      "A language selector and a green Book a Class button in the navigation."
+    ],
+    "result": [
+      "Parents reach a local class in a few clicks while future franchisees get a dedicated recruitment path, on one bright, joyful site."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "the-points-law-firm",
+    "name": "The Points Law Firm",
+    "location": "Law firm, Texas and Louisiana",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Criminal defense, tax and injury law firm",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "case review flow"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "The Points Law Firm",
+    "image": "/images/projects/the-points-law-firm.webp",
+    "brief": [
+      "The Points Law Firm provides strategic representation in criminal defense, tax litigation and personal injury for clients in Texas and Louisiana.",
+      "The firm needed an authoritative first impression, and a free case review had to be the primary conversion path from every page."
+    ],
+    "delivered": [
+      "A classic law office design in dark brown and gold with small caps serif typography.",
+      "A Get a Free Case Review call to action in the navigation and the hero.",
+      "A practice areas drop-down covering criminal defense, tax litigation and personal injury.",
+      "A stats band covering three practice areas, two licensed states and ten plus legal associations.",
+      "Reviews and attorney pages that build trust before the first call.",
+      "A mobile layout with a hamburger menu and the same review call to action."
+    ],
+    "result": [
+      "The site reads as established and disciplined, matching the firm tagline, We fight at every step, and the review button is never more than one click away."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "houstora-home-essentials",
+    "name": "Houstora",
+    "location": "Home goods and decor, online store",
+    "platform": "Shopify",
+    "value": null,
+    "client": "Home goods and decor brand",
+    "services": [
+      "Shopify store design",
+      "theme build",
+      "copy"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Houstora",
+    "image": "/images/projects/houstora-home-essentials.webp",
+    "brief": [
+      "Houstora sells considered home goods and decor, positioned around thoughtful living rather than discounting.",
+      "The store needed to feel like a premium home brand from the first scroll, with a calm palette and conversion details that never feel aggressive."
+    ],
+    "delivered": [
+      "A quiet luxury design in warm neutrals with a serif wordmark and lifestyle photography.",
+      "An announcement bar that leads with secure checkout and friendly customer care.",
+      "A hero with Shop Now and Explore Collections calls to action.",
+      "A moving trust ticker covering premium materials, lasting performance and modern design.",
+      "A shop drop-down with search, account and cart icons in the header.",
+      "A mobile storefront that keeps the full shopping experience."
+    ],
+    "result": [
+      "A boutique storefront where the brand feels premium before the first product page, and every purchase detail is reassuring."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "ccp-stays",
+    "name": "CCP Stays",
+    "location": "Short let property management, United Kingdom",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Short let management company for UK landlords",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "lead capture"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "CCP Stays",
+    "image": "/images/projects/ccp-stays.webp",
+    "brief": [
+      "CCP Stays manages short term rentals for UK landlords, from guest communication and pricing to cleaning, maintenance and day to day operations.",
+      "The site had to look like a premium operator and turn landlord interest into valuation requests."
+    ],
+    "delivered": [
+      "A dark charcoal and gold design with London townhouse photography.",
+      "A Get Your Free Rental Estimate call to action in the hero.",
+      "A lead capture form that collects name, email and property postcode.",
+      "A services explainer covering pricing, cleaning, maintenance and guest communication.",
+      "A Book Now pill button in the navigation.",
+      "A headline that highlights high performing rental in gold."
+    ],
+    "result": [
+      "Landlords meet a polished operator, and the estimate form gives the team qualified leads to call back."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "clean-coaching-mama",
+    "name": "Clean Coaching Mama",
+    "location": "Health coaching for moms and families",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Certified health coach and pediatric feeding therapist",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "lead magnet"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Clean Coaching Mama",
+    "image": "/images/projects/clean-coaching-mama.webp",
+    "brief": [
+      "Clean Coaching Mama is a certified health coach who helps busy moms and families build realistic wellness habits without extremes.",
+      "The design needed to feel warm and family-first while the credentials did the convincing, and the free meals guide had to lead the conversion."
+    ],
+    "delivered": [
+      "A warm natural design in dusty rose, sage green and cream.",
+      "A Get the Meals Guide button in the navigation and the hero.",
+      "A credentials strip covering Dr. Sears certification, pediatric therapy and real-life parenting.",
+      "A Work With Me call to action beside the lead magnet.",
+      "Coaching, resources and contact pages in one calm navigation.",
+      "Lifestyle photography of real family kitchens rather than stock wellness imagery."
+    ],
+    "result": [
+      "Visitors meet a credible, approachable coach, and the meals guide gives every visitor a reason to leave their email."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "sentori-smart-ring",
+    "name": "Sentori",
+    "location": "AI smart ring, online store",
+    "platform": "Shopify",
+    "value": null,
+    "client": "Wearable technology brand",
+    "services": [
+      "Shopify store design",
+      "theme build",
+      "product page"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Sentori",
+    "image": "/images/projects/sentori-smart-ring.webp",
+    "brief": [
+      "Sentori makes an AI smart ring that combines voice recording, everyday wellness tracking and hands-free phone controls in one minimalist ring.",
+      "With one product, the store had to work like a launch page. Every element sells a single object with total clarity."
+    ],
+    "delivered": [
+      "A monochrome black and white design with a single hero product shot.",
+      "A free United States shipping announcement bar across the top.",
+      "A focused navigation with features, size guide, FAQ and support.",
+      "Shop Sentori and See What It Does calls to action side by side.",
+      "A trust row covering free shipping, tracked delivery and secure checkout.",
+      "A persistent cart and Shop the Ring button in the header."
+    ],
+    "result": [
+      "A single product store with the focus of a flagship launch page, where the ring, the benefits and the checkout are all visible without scrolling twice."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "cole-law",
+    "name": "Cole Law",
+    "location": "Estate planning and mediation, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Law and conflict resolution practice",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "consultation booking"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Cole Law",
+    "image": "/images/projects/cole-law.webp",
+    "brief": [
+      "Cole Law helps individuals, families and landowners protect assets and plan legacies with thoughtful legal guidance.",
+      "The practice needed to feel personal and calm rather than corporate, while booking a consultation stayed one click away."
+    ],
+    "delivered": [
+      "An editorial cream and navy design with an orange serif accent.",
+      "A Book a Consultation pill button in the navigation.",
+      "A hero that introduces the attorney with a Meet Your Lawyer call to action.",
+      "A navy section that explains the firm's thoughtful approach.",
+      "Practice area pages for estate planning and conflict resolution.",
+      "A matching mobile layout with a hamburger menu."
+    ],
+    "result": [
+      "The site photographs like an established practice while staying approachable, and the consultation button is the natural next step on every page."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "student-housing-institute",
+    "name": "Student Housing Institute",
+    "location": "Real estate investor education, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Student housing investor education program",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "program pages"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Student Housing Institute",
+    "image": "/images/projects/student-housing-institute.webp",
+    "brief": [
+      "The Student Housing Institute helps investors and operators build wealth through student housing, with practical education, mentorship and community.",
+      "The brand had to feel premium and academic at once, and program exploration had to lead every visit."
+    ],
+    "delivered": [
+      "A dark and gold design with serif headlines and college town photography.",
+      "An Explore Programs gold call to action in the navigation and the hero.",
+      "A four pillar card strip covering investor education, mentorship, deal introduction and community.",
+      "A Why Student Housing section that makes the investment case.",
+      "An Our Mission section with a serif editorial layout.",
+      "A mobile layout with stacked calls to action and pillar cards."
+    ],
+    "result": [
+      "Investors meet an education brand that looks as serious as the asset class it teaches, and every path leads toward a program."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "master-of-hypnosis",
+    "name": "Master of Hypnosis",
+    "location": "Hypnotherapy practice, Neu Wulmstorf, Germany",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Hypnotherapy practice of Reinhard Hüttmann",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "treatment pages"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Master of Hypnosis",
+    "image": "/images/projects/master-of-hypnosis.webp",
+    "brief": [
+      "Master of Hypnosis is the practice of Reinhard Hüttmann, who has guided people through hypnosis for over thirty years from Neu Wulmstorf near Hamburg.",
+      "The site had to feel calm and discreet, and booking an appointment had to be obvious without being pushy."
+    ],
+    "delivered": [
+      "A serene design in mauve, cream and plum over sunset photography.",
+      "A Make an Appointment button in the navigation and the hero.",
+      "Treatment and price pages that explain each session clearly.",
+      "A trust strip covering thirty years of experience, discretion and ongoing training.",
+      "An about section that introduces the therapist with empathy.",
+      "A responsive German language layout for desktop and phone."
+    ],
+    "result": [
+      "New clients arrive feeling reassured before the first session, and appointments are one click from anywhere."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "aurevo-aerial-services",
+    "name": "Aurevo",
+    "location": "Aerial imaging coordination, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Drone and aerial imaging coordination service",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "quote flow"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Aurevo",
+    "image": "/images/projects/aurevo-aerial-services.webp",
+    "brief": [
+      "Aurevo coordinates local drone pilots, capture plans and quality reviews so organizations get consistent aerial imaging nationwide.",
+      "A distributed service needed a corporate front that feels like one company, with quoting at the center."
+    ],
+    "delivered": [
+      "A corporate navy and teal design over full-bleed aerial photography.",
+      "A Request a Quote call to action beside the pilot network link.",
+      "A preferred pilot network page that explains the vetted model.",
+      "A feature strip covering one point of contact, quality review and nationwide capacity.",
+      "A services section for each imaging use case.",
+      "A Book Now button in the navigation for immediate scheduling."
+    ],
+    "result": [
+      "Clients see a single accountable partner rather than a loose network, and quote requests arrive pre-qualified."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "standard-mechanical-insulation",
+    "name": "Standard Mechanical Insulation",
+    "location": "Commercial insulation contractor, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Commercial and industrial insulation contractor",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "bid requests"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Standard Mechanical Insulation",
+    "image": "/images/projects/standard-mechanical-insulation.webp",
+    "brief": [
+      "Standard Mechanical Insulation provides commercial and industrial mechanical insulation across the Midwest, with qualified crews and responsive estimating.",
+      "A trade contractor needed the polish of a national firm, and bid requests had to be effortless for project managers."
+    ],
+    "delivered": [
+      "An industrial design in red and navy over steel piping photography.",
+      "A Request a Bid red call to action in the navigation and the hero.",
+      "A feature row covering experienced crews, safety and responsive estimating.",
+      "Navigation for services, markets, projects, careers and safety.",
+      "A commercial and industrial services section with clear scope.",
+      "A hero overlay that keeps the contractor value proposition first."
+    ],
+    "result": [
+      "General contractors meet a credible partner at first glance, and the bid button shortens the sales cycle."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "sage-summit-photography",
+    "name": "Sage & Summit Photography",
+    "location": "Martial arts photography, Utah, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Traveling media day photography studio",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "inquiry flow"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Sage & Summit Photography",
+    "image": "/images/projects/sage-summit-photography.webp",
+    "brief": [
+      "Sage and Summit Photography runs media days for martial arts schools, traveling to gyms across Utah and surrounding states.",
+      "The brand needed a cinematic portfolio that sells schools on hosting a media day, with a free custom poster as the hook."
+    ],
+    "delivered": [
+      "A dark cinematic design with sage green accents and a torii gate hero.",
+      "An Inquire About a Media Day call to action in the hero.",
+      "A moving banner that promotes the free custom poster for hosting schools.",
+      "A How Media Day Works section that removes friction for new hosts.",
+      "Portfolio galleries by sport in the Our Work section.",
+      "An about section that positions the studio with schools."
+    ],
+    "result": [
+      "Schools book media days from a portfolio that already shows their students' potential, and the free poster offer starts every conversation."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "the-good-old-days",
+    "name": "The Good Old Days",
+    "location": "In home care, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "In home care service with medical professionals",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "visit requests"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "The Good Old Days",
+    "image": "/images/projects/the-good-old-days.webp",
+    "brief": [
+      "The Good Old Days brings medical professionals into the home to keep aging loved ones mentally and physically stimulated.",
+      "Families making care decisions needed warmth and credibility in equal measure, with a free visit as the first step."
+    ],
+    "delivered": [
+      "A warm teal and mustard design over caregiver photography.",
+      "A Learn About Our Free Visit call to action in the hero.",
+      "A Request Proposal button beside the free visit offer.",
+      "A stats strip that quantifies session length and outcomes.",
+      "Services and about sections that explain the care model.",
+      "A Book Now button in the navigation."
+    ],
+    "result": [
+      "Families meet a warm, credible care team online, and the free visit offer makes the first step feel safe."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "private-chef-miami",
+    "name": "Chef Collin",
+    "location": "Private chef, Miami, Florida",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Private chef service in Miami",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "availability flow"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Chef Collin",
+    "image": "/images/projects/private-chef-miami.webp",
+    "brief": [
+      "Chef Collin is a private chef in Miami serving dinners from 200 dollars per guest, with seasonal bookings around events like Art Basel week.",
+      "The brand had to feel like a fine dining restaurant, and checking availability had to be effortless for high intent visitors."
+    ],
+    "delivered": [
+      "A dark and gold design over candlelit fine dining photography.",
+      "An announcement bar that promotes seasonal bookings and December dinners.",
+      "A Check Availability call to action in the navigation and the hero.",
+      "Menus, pricing, reviews and areas served in the main navigation.",
+      "A services grid with the chef's signature dishes.",
+      "A 4.8 Google rating displayed in the hero for instant trust."
+    ],
+    "result": [
+      "Guests book private dinners the way they book restaurants, with pricing, menus and availability all visible up front."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "blend-burn",
+    "name": "Blend & Burn",
+    "location": "Megaformer Pilates studio, The Hague, Netherlands",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Red light Pilates studio with a coffee corner",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "class bookings"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Blend & Burn",
+    "image": "/images/projects/blend-burn.webp",
+    "brief": [
+      "Blend and Burn is a ladies only Megaformer Pilates studio in The Hague that pairs red light and near-infrared therapy with a coffee corner.",
+      "The studio needed a ritual-like brand that sells memberships, not single classes, while keeping class booking effortless."
+    ],
+    "delivered": [
+      "A moody deep red design with cream serif headlines.",
+      "A first month free promo bar for twelve month memberships.",
+      "A Book a Class button and a three classes for forty euro offer side by side.",
+      "A moving class marquee that names every signature class.",
+      "Packages, memberships and location pages in one navigation.",
+      "A hero that shows the red-lit studio and Megaformer machines."
+    ],
+    "result": [
+      "The studio reads as a wellness ritual rather than a gym class, and the membership offer anchors every visit."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "common-ground-public-affairs",
+    "name": "Common Ground Public Affairs",
+    "location": "Government relations, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Public affairs and government relations group",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "session scheduling"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Common Ground Public Affairs",
+    "image": "/images/projects/common-ground-public-affairs.webp",
+    "brief": [
+      "Common Ground Public Affairs helps organizations navigate public policy and build relationships across tech, business, government and community.",
+      "An advisory firm in a trust-driven industry needed authority and restraint, with strategy sessions as the offer."
+    ],
+    "delivered": [
+      "A navy and gold design over capitol photography.",
+      "A Schedule a Strategy Session gold call to action in the navigation and the hero.",
+      "Services and industries sections that scope the practice.",
+      "A headline that positions the firm as more than lobbying.",
+      "A blog for policy commentary and ongoing authority.",
+      "A mobile layout with a hamburger menu and the same session button."
+    ],
+    "result": [
+      "The group opens every conversation with credibility, and strategy session requests arrive from a position of authority."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "solopreneur-tools",
+    "name": "Solopreneur",
+    "location": "AI tools for one person businesses",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "AI tools education brand for solo founders",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "content hub"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Solopreneur",
+    "image": "/images/projects/solopreneur-tools.webp",
+    "brief": [
+      "Solopreneur, founded by Kevin Fernando, helps one person businesses pick the right AI and business tools and actually put them to work.",
+      "A personal brand needed the polish of a media company, with tutorials and tool roundups as the engine."
+    ],
+    "delivered": [
+      "A high contrast dark design with yellow highlighted headlines.",
+      "A Best Tools call to action beside a tutorials link in the hero.",
+      "A benefit strip covering revenue, time and cost outcomes.",
+      "A credentials bar with fifteen plus years building businesses and ten plus years in SaaS marketing.",
+      "Learn, partnerships and services sections in one navigation.",
+      "Founder photography that keeps the brand personal."
+    ],
+    "result": [
+      "Solo founders land on a credible authority brand, and the tutorials and tool guides turn readers into clients."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "apex-luxury-car-rental",
+    "name": "Apex Luxury Rentals",
+    "location": "Exotic car rental, Mississippi, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Exotic and luxury car rental service",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "booking flow"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Apex Luxury Rentals",
+    "image": "/images/projects/apex-luxury-car-rental.webp",
+    "brief": [
+      "Apex rents exotic and luxury vehicles in Mississippi, from Escalade V and G-Wagon to Range Rover Sport and Panamera, delivered to the door, hotel or airport.",
+      "The brand had to feel like a private club, and renting had to be as easy as calling or tapping."
+    ],
+    "delivered": [
+      "A dark luxury automotive design in charcoal and gold.",
+      "A Rent Now gold button in the navigation and a Call Now button in the hero.",
+      "A fleet page with the Escalade V, G-Wagon, Range Rover Sport and Panamera.",
+      "A feature row covering same day availability, door and airport delivery, and chauffeur service.",
+      "Membership pages for repeat clients under the Apex Club.",
+      "Chauffeur options presented beside self-drive booking."
+    ],
+    "result": [
+      "The rental feels like a membership experience, and same day availability is the first thing every visitor reads."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "relivora",
+    "name": "Relivora",
+    "location": "Smart massage devices, online store",
+    "platform": "Shopify",
+    "value": null,
+    "client": "Smart wellness device brand",
+    "services": [
+      "Shopify store design",
+      "theme build",
+      "conversion copy"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Relivora",
+    "image": "/images/projects/relivora.webp",
+    "brief": [
+      "Relivora sells smart massage devices designed to deliver comfort exactly where the body needs it, including a shoulder-worn massage harness.",
+      "A Dutch language wellness store needed a calm, trustworthy brand and a checkout path reinforced by guarantees rather than discounts."
+    ],
+    "delivered": [
+      "A calm wellness design in white and charcoal with green review accents.",
+      "A trust bar covering a ninety day satisfaction guarantee and free tracked shipping.",
+      "A lifestyle hero that shows the device in a relaxed home setting.",
+      "Order tracking built into the main navigation for post-purchase confidence.",
+      "An assortment section that explains each device by body area.",
+      "A Dutch language storefront for desktop and mobile."
+    ],
+    "result": [
+      "Shoppers meet a trustworthy wellness brand in their own language, and the guarantees answer every hesitation before checkout."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "senzime-smart-air",
+    "name": "Senzi.me",
+    "location": "AI air quality monitor, United States",
+    "platform": "Shopify",
+    "value": null,
+    "client": "Smart home air monitoring brand",
+    "services": [
+      "Shopify store design",
+      "theme build",
+      "product page"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "senzi.me",
+    "image": "/images/projects/senzime-smart-air.webp",
+    "brief": [
+      "Senzi.me makes Pathogenix.ai, a plug-in monitor that tracks indoor air conditions, records trends and sends alerts to a smartphone.",
+      "A new device category needed plain-language education and a warm, familiar shopping experience that still feels like modern home tech."
+    ],
+    "delivered": [
+      "A warm orange and white design over natural home photography.",
+      "A three item announcement bar covering the money back guarantee, trust and free US shipping.",
+      "A hero that explains the monitor in one sentence with a Shop the Monitor button.",
+      "A live product shot showing real readings from the device display.",
+      "A 4.9 out of 5 rating block for instant social proof.",
+      "A clear navigation with Shop Now, About, Contact and FAQ."
+    ],
+    "result": [
+      "First-time buyers understand a new product category in seconds, and the guarantee strip removes the risk of trying it."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "maison-gia",
+    "name": "Maison Gia",
+    "location": "Perfume boutique, Qatar",
+    "platform": "Shopify",
+    "value": null,
+    "client": "Luxury eau de parfum house",
+    "services": [
+      "Shopify store design",
+      "theme build",
+      "brand styling"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "Maison Gia",
+    "image": "/images/projects/maison-gia.webp",
+    "brief": [
+      "Maison Gia is an eau de parfum house presenting its collection as three fragrance lines, photographed with gold caps and minimal staging.",
+      "A perfume brand needed gallery-like presentation and quiet luxury, with the collection one click from the hero."
+    ],
+    "delivered": [
+      "A minimal luxury design in white, soft blue and gold.",
+      "A centered serif and script wordmark with a hamburger menu.",
+      "An announcement bar offering free shipping across Qatar.",
+      "A hero with a Discover Our Collection call to action.",
+      "Product photography staged with travertine, candles and flowers.",
+      "A mobile storefront that keeps the boutique feel."
+    ],
+    "result": [
+      "The store reads like a boutique shelf rather than a product grid, and every scroll keeps the collection in reach."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "pikacrafts3d",
+    "name": "PikaCrafts3D",
+    "location": "3D printed collectibles, online store",
+    "platform": "Shopify",
+    "value": null,
+    "client": "3D printed collectibles maker",
+    "services": [
+      "Shopify store design",
+      "theme build",
+      "shop structure"
+    ],
+    "liveUrl": "../index.html#contact",
+    "domain": "PikaCrafts3D",
+    "image": "/images/projects/pikacrafts3d.webp",
+    "brief": [
+      "PikaCrafts3D sells 3D printed, Pokemon inspired Pokéball collectibles made for display, gifting and collecting.",
+      "A hobby brand needed the energy of a fan shop with the structure of a real store, including a wholesale path for retailers."
+    ],
+    "delivered": [
+      "A bright yellow and white design with a mascot logo.",
+      "An announcement bar promoting new Pokéball designs.",
+      "A feature strip covering premium 3D printing, one hundred plus designs and display readiness.",
+      "A shop drop-down with search, account and cart in the header.",
+      "A For Retailers section that opens a wholesale channel.",
+      "FAQ and contact pages that answer collector questions."
+    ],
+    "result": [
+      "Collectors browse a fan shop that feels official, and retailers find a dedicated wholesale path."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "mental-healthy-fit",
+    "name": "Mental Healthy F.i.T.",
+    "location": "Mental health nonprofit, United States",
+    "platform": "Squarespace",
+    "value": null,
+    "client": "Mental health awareness nonprofit",
+    "services": [
+      "Design",
+      "Squarespace build",
+      "online donations"
+    ],
+    "liveUrl": "https://bobcat-herring-8wmh.squarespace.com/",
+    "domain": "bobcat-herring-8wmh.squarespace.com",
+    "image": "/images/projects/mental-healthy-fit.webp",
+    "brief": [
+      "A nonprofit raising mental health awareness needed one place for its programs, short films, events and donations.",
+      "After launch, the client came back to us for three more websites."
+    ],
+    "delivered": [
+      "A bright, friendly design for a sensitive subject.",
+      "Squarespace build with programs, short films and events.",
+      "Online donations set up so supporters can give in a few taps.",
+      "Three more websites for the same client after launch."
+    ],
+    "result": [
+      "The nonprofit now has a single home for its programs, films, events and donations, and trusted us with three more sites."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "my-yard-vault",
+    "name": "My Yard Vault",
+    "location": "Steel storage units, Albuquerque, New Mexico",
+    "platform": "WordPress, WooCommerce",
+    "value": null,
+    "client": "Steel storage unit seller in Albuquerque",
+    "services": [
+      "WooCommerce build",
+      "quote flow",
+      "local SEO pages"
+    ],
+    "liveUrl": "https://myyardvault.com/",
+    "domain": "myyardvault.com",
+    "image": "/images/projects/my-yard-vault.webp",
+    "brief": [
+      "Steel storage units are a big purchase, so the website has to take buyers from first look to a custom quote.",
+      "It needed product pages, pricing, local service-area pages and photos of 100+ installs."
+    ],
+    "delivered": [
+      "WooCommerce build with product pages and pricing.",
+      "A quote flow for custom orders.",
+      "Local service-area pages for search.",
+      "An install gallery with photos of 100+ units."
+    ],
+    "result": [
+      "Buyers can compare units, see real installs and request a custom quote without leaving the site."
+    ],
+    "featured": false
+  },
+  {
+    "slug": "jumpsocks-portal",
+    "name": "JumpSocks Portal",
+    "location": "Grip sock B2B portal, Netherlands",
+    "platform": "Custom",
+    "value": null,
+    "client": "Dutch grip-sock maker supplying trampoline parks",
+    "services": [
+      "Custom web app",
+      "client dashboard",
+      "admin dashboard"
+    ],
+    "liveUrl": "https://jumpsocks-portal.onrender.com/",
+    "domain": "jumpsocks-portal.onrender.com",
+    "image": "/images/projects/jumpsocks-portal.webp",
+    "brief": [
+      "Each trampoline park needed to log in, see its own sock designs and stock levels, and reorder in seconds.",
+      "The JumpSocks team needed to manage orders, stock and clients from one dashboard."
+    ],
+    "delivered": [
+      "A custom-coded web application.",
+      "A client dashboard for each park: designs, stock and reorders.",
+      "An admin dashboard for orders, stock and clients."
+    ],
+    "result": [
+      "Parks reorder on their own in seconds, and the JumpSocks team runs orders, stock and clients from one place."
+    ],
+    "featured": false
+  }
+]

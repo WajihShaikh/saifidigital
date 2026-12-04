@@ -1,0 +1,84 @@
+{
+  "slug": "the-good-old-days",
+  "headline": "A warm, credible in-home care site that starts with a free visit",
+  "intro": "The Good Old Days brings medical professionals into the home to keep aging loved ones mentally and physically active. We built a warm Squarespace site that earns families' trust and makes a free visit the first step.",
+  "sector": "In-home care",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "1",
+      "label": "free visit offer as the first step"
+    },
+    {
+      "value": "3",
+      "label": "ways to start: free visit, proposal and Book Now"
+    },
+    {
+      "value": "Squarespace",
+      "label": "platform for the design and build"
+    }
+  ],
+  "overview": [
+    "The Good Old Days is an in-home care service in the United States. It sends medical professionals to visit aging adults at home, with sessions designed to keep them mentally and physically stimulated. The people who find the site are usually adult children or spouses making a care decision for someone they love.",
+    "We designed and built the site on Squarespace with services and about sections that explain the care model, a stats strip on sessions and outcomes, and three ways to get started: a free visit, a proposal request and a Book Now button in the navigation."
+  ],
+  "challenge": [
+    "Choosing care for a parent is emotional and high stakes. Families want to feel that the people coming into the home are kind, and they also want proof of professional skill. A site that is only warm feels lightweight, and one that is only clinical feels cold. This one needed both qualities in equal measure.",
+    "Families also hesitate to commit before they have met anyone. Asking them to sign up for a package on their first visit to the site would push many away. The site needed a low-risk first step that lets a family see the service in person before making a bigger decision."
+  ],
+  "approach": [
+    {
+      "title": "Pair warmth with clarity",
+      "body": "A teal and mustard palette over real caregiver photography feels friendly while keeping the layout clean and professional."
+    },
+    {
+      "title": "Make the free visit the headline",
+      "body": "Learn About Our Free Visit leads the hero, giving families a safe first step."
+    },
+    {
+      "title": "Offer a route for planners",
+      "body": "A Request Proposal button sits beside the free visit for families who want details in writing."
+    },
+    {
+      "title": "Back the care with numbers",
+      "body": "A stats strip quantifies session length and outcomes using the service's own figures."
+    },
+    {
+      "title": "Keep booking in reach",
+      "body": "A Book Now button stays in the navigation for families who are ready to schedule."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Hero with the free visit offer",
+      "body": "The first screen shows caregivers with older adults in a warm teal and mustard design. Learn About Our Free Visit leads, with Request Proposal beside it and Book Now in the navigation."
+    },
+    {
+      "title": "Strip of care statistics",
+      "body": "A strip of figures quantifies session length and outcomes. It gives families concrete facts to weigh alongside the photography."
+    },
+    {
+      "title": "Services and the care model",
+      "body": "The services section explains what a visit includes and how sessions keep loved ones active in mind and body. Families can see how the care model works before they call."
+    },
+    {
+      "title": "About the care team",
+      "body": "An about section introduces the medical professionals behind the service. It closes the gap between a website and the people who will be in the home."
+    }
+  ],
+  "built": [
+    "Teal and mustard design",
+    "Real caregiver photography throughout",
+    "Learn About Our Free Visit hero button",
+    "Request Proposal call to action",
+    "Book Now button in the navigation",
+    "Stats strip on sessions and outcomes",
+    "Services section on the care model",
+    "About section on the care team"
+  ],
+  "result": [
+    "Families meet a warm, credible care team online, and the free visit makes the first step feel safe. Instead of being asked to commit to a plan, they are invited to see the service in their own home first, with no obligation.",
+    "Families who want more detail can request a proposal, and those who are ready can book from the navigation at any time. The site serves each stage of a care decision without rushing anyone through it, which matters when the decision is about a parent."
+  ]
+}

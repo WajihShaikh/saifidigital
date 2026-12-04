@@ -1,0 +1,82 @@
+{
+  "slug": "senzime-smart-air",
+  "headline": "A Shopify store that explains a new kind of home air monitor in one sentence",
+  "intro": "Senzi.me makes Pathogenix.ai, a plug-in monitor that tracks indoor air conditions and sends alerts to a smartphone. We designed and built a Shopify store that teaches a new product category in plain language and feels warm and familiar to shop.",
+  "sector": "Smart home",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "3",
+      "label": "trust points in the announcement bar"
+    },
+    {
+      "value": "4",
+      "label": "links in the main navigation"
+    },
+    {
+      "value": "Shopify",
+      "label": "platform for the store and theme"
+    }
+  ],
+  "overview": [
+    "Senzi.me is a smart home brand selling Pathogenix.ai, a monitor that plugs into a wall outlet, tracks indoor air conditions, records trends and alerts the owner by smartphone. It is sold direct to consumers in the United States, and most buyers have never owned anything like it.",
+    "We designed the Shopify store, built the theme and created the product page. The design uses warm orange and white over natural home photography, so the device feels like part of a home rather than a piece of lab equipment."
+  ],
+  "challenge": [
+    "Indoor air monitoring is a new category for most shoppers. People do not know what the device measures, why it matters or how it fits into their routine. Technical spec lists would confuse them, and a cold, gadget-style store would make the product feel complicated.",
+    "Buyers trying something unfamiliar also need reassurance about risk. The store had to show trust signals, shipping terms and a guarantee early, so that curiosity did not stall at the add to cart step. Social proof had to appear before the shopper started to doubt."
+  ],
+  "approach": [
+    {
+      "title": "Explain it in one sentence",
+      "body": "The hero describes what the monitor does in a single plain sentence, followed by a Shop the Monitor button."
+    },
+    {
+      "title": "Show the real device",
+      "body": "A live product shot shows actual readings on the display, so shoppers see what they will get."
+    },
+    {
+      "title": "Remove risk up front",
+      "body": "A three-item announcement bar covers the money back guarantee, trust and free US shipping on every page."
+    },
+    {
+      "title": "Keep navigation short",
+      "body": "The menu offers Shop Now, About, Contact and FAQ, so answers are easy to find."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Announcement bar and navigation",
+      "body": "The page opens with a bar covering the money back guarantee, trust and free US shipping. A short navigation offers Shop Now, About, Contact and FAQ."
+    },
+    {
+      "title": "One-sentence hero and shop button",
+      "body": "Warm orange and white sit over natural home photography. One sentence explains what the monitor does, with a Shop the Monitor button below."
+    },
+    {
+      "title": "Live product shot",
+      "body": "A close view of the device shows real readings on its display. It turns an abstract idea into a product shoppers can picture on their wall."
+    },
+    {
+      "title": "Rating block for social proof",
+      "body": "A 4.9 out of 5 rating block gives instant social proof. It reassures first-time buyers that others have tried the product."
+    }
+  ],
+  "built": [
+    "Shopify store design and theme build",
+    "Warm orange and white palette",
+    "Natural home photography",
+    "Three-item announcement bar",
+    "One-sentence product hero",
+    "Shop the Monitor call to action",
+    "Live product shot with device readings",
+    "Rating block for social proof",
+    "Product page for Pathogenix.ai",
+    "FAQ page for new buyers"
+  ],
+  "result": [
+    "First-time buyers understand a new product category in seconds. The one-sentence hero and the live product shot explain the monitor before any technical detail, and the FAQ handles the follow-up questions. The warm design keeps the experience familiar, so a new device does not feel like a technical project.",
+    "The guarantee strip removes the risk of trying something new. Shoppers see the money back guarantee and free US shipping on every page, which keeps a cautious buyer moving from interest to checkout. The rating block near the top adds the reassurance of other customers before the product page."
+  ]
+}

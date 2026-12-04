@@ -1,0 +1,47 @@
+{
+  "slug": "standard-mechanical-insulation",
+  "headline": "A bid-ready website for a Midwest commercial insulation contractor",
+  "intro": "Standard Mechanical Insulation installs commercial and industrial mechanical insulation across the Midwest. We built a Squarespace site with the polish of a national firm, where project managers can request a bid from the first screen.",
+  "sector": "Commercial contracting",
+  "market": "US Midwest",
+  "status": "Delivered",
+  "highlights": [
+    { "value": "2", "label": "Request a Bid buttons above the fold" },
+    { "value": "5", "label": "navigation sections, from services to safety" },
+    { "value": "3", "label": "feature points: crews, safety, estimating" }
+  ],
+  "overview": [
+    "Standard Mechanical Insulation is a specialty trade contractor serving commercial and industrial projects across the Midwest. Its customers are general contractors, mechanical contractors and project managers. They pick subcontractors on reliability, safety record and how quickly an estimate comes back. They often check a contractor's website before inviting them to bid.",
+    "We designed an industrial site on Squarespace in red and navy over steel piping photography. The navigation covers services, markets, projects, careers and safety. A red Request a Bid button appears in the header and the hero. A feature row and a services section explain the company's scope in plain terms."
+  ],
+  "challenge": [
+    "Trade contractors often have websites that undersell the work. A dated page with a phone number and a few photos makes a capable company look small. Standard Mechanical Insulation needed to look like a partner that can handle large commercial and industrial jobs.",
+    "The audience is busy. Project managers do not want to read about the company's history before they can ask for a price. The site had to state what the contractor does and where, prove it is safe and responsive, and get the bid request in front of the visitor straight away."
+  ],
+  "approach": [
+    { "title": "Bid request twice above the fold", "body": "We placed a red Request a Bid button in both the navigation and the hero. The main action is the first thing a project manager sees." },
+    { "title": "Industrial imagery with an overlay", "body": "Steel piping photography sets the trade context. A navy overlay keeps the value proposition readable on top." },
+    { "title": "Answer the buyer's checklist", "body": "A feature row covers experienced crews, safety and responsive estimating. Those are the points a GC checks first." },
+    { "title": "Navigation built for vetting", "body": "Services, markets, projects, careers and safety each get their own section. Buyers and job seekers find what they need fast." }
+  ],
+  "tour": [
+    { "title": "Header with Request a Bid", "body": "The navigation lists services, markets, projects, careers and safety. A red Request a Bid button closes the bar." },
+    { "title": "Steel piping hero", "body": "The hero sets the contractor's value proposition over industrial piping photography. A second Request a Bid button sits directly under the headline." },
+    { "title": "Crews, safety and estimating", "body": "A three point feature row covers experienced crews, a safety-first culture and responsive estimating. It answers the first questions a general contractor asks." },
+    { "title": "Commercial and industrial services", "body": "This section outlines the insulation scope for commercial and industrial work. Each service is described in clear, practical language." }
+  ],
+  "built": [
+    "Red and navy industrial Squarespace design",
+    "Request a Bid button in the header",
+    "Hero bid button over piping photography",
+    "Three point feature row",
+    "Commercial and industrial services section",
+    "Markets and projects pages",
+    "Careers page for crew hiring",
+    "Dedicated safety page"
+  ],
+  "result": [
+    "General contractors now meet a credible partner at first glance. The industrial photography, clean layout and clear scope give a regional trade contractor the presence of a larger firm, which matters when competing for commercial and industrial work.",
+    "The bid button shortens the path from interest to estimate. A project manager can confirm the services, check the safety commitment and request a bid within one screen. The careers and safety pages also give the company a place to support hiring and prequalification."
+  ]
+}

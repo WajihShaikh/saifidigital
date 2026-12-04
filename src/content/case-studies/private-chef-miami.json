@@ -1,0 +1,86 @@
+{
+  "slug": "private-chef-miami",
+  "headline": "A fine dining website for a Miami private chef that makes booking simple",
+  "intro": "Chef Collin is a private chef in Miami serving dinners from $200 per guest, with seasonal demand around events like Art Basel week. We designed and built a Squarespace site that feels like a fine dining restaurant and puts availability, menus and pricing up front.",
+  "sector": "Private chef",
+  "market": "United States",
+  "status": "Delivered",
+  "highlights": [
+    {
+      "value": "$200",
+      "label": "per guest starting price, shown up front"
+    },
+    {
+      "value": "4",
+      "label": "key navigation items: menus, pricing, reviews and areas served"
+    },
+    {
+      "value": "4.8",
+      "label": "Google rating displayed in the hero"
+    }
+  ],
+  "overview": [
+    "Chef Collin is a private chef based in Miami, cooking private dinners from $200 per guest. Bookings follow the city's event calendar, including Art Basel week in December. Visitors are often planning a special evening or hosting guests from out of town, and they arrive ready to book if the details are clear.",
+    "We designed and built the site on Squarespace in a dark and gold palette over candlelit fine dining photography. The navigation covers menus, pricing, reviews and areas served, and a Check Availability call to action appears in both the header and the hero. An announcement bar promotes seasonal bookings and December dinners."
+  ],
+  "challenge": [
+    "A private chef competes with the city's best restaurants as much as with other chefs. If the site looks like a casual catering page, it undercuts the price and the experience. The brand needed to feel like fine dining from the first screen, so that $200 per guest reads as fair rather than surprising.",
+    "The visitors are also high intent. Someone planning a dinner during a busy week wants to know quickly whether the chef is free, what the menu looks like and what it costs. Any extra step, such as an enquiry form with no context, risks losing them to another option. Checking availability had to be effortless."
+  ],
+  "approach": [
+    {
+      "title": "Presentation like a restaurant",
+      "body": "Dark backgrounds, gold accents and candlelit photography set the mood of a fine dining room. The site looks like the experience it sells."
+    },
+    {
+      "title": "Availability as the main action",
+      "body": "Check Availability sits in the navigation and the hero. Visitors can act the moment they decide."
+    },
+    {
+      "title": "Prices and menus in plain view",
+      "body": "Menus and pricing have their own navigation items. Guests know the cost before they ask."
+    },
+    {
+      "title": "Trust in the first screen",
+      "body": "The 4.8 Google rating appears in the hero. Reviews and areas served follow in the navigation."
+    },
+    {
+      "title": "Prompts for peak seasons",
+      "body": "An announcement bar promotes seasonal bookings and December dinners. Peak weeks get attention without a redesign."
+    }
+  ],
+  "tour": [
+    {
+      "title": "Seasonal bar and candlelit hero",
+      "body": "An announcement bar about seasonal bookings and December dinners sits above a candlelit hero. The hero carries the 4.8 Google rating and a Check Availability button."
+    },
+    {
+      "title": "Services and signature dishes",
+      "body": "A services grid presents the chef's offer through signature dishes. Each tile gives guests a sense of the cooking before they open a menu."
+    },
+    {
+      "title": "Menus and pricing",
+      "body": "Menus and pricing follow, with dinners starting from $200 per guest. Guests can judge fit and budget without sending a single message."
+    },
+    {
+      "title": "Reviews and areas served",
+      "body": "Reviews add proof from past guests, and areas served confirms where the chef will cook. The Check Availability button stays in reach at every point."
+    }
+  ],
+  "built": [
+    "Dark and gold fine dining design",
+    "Candlelit food photography",
+    "Seasonal announcement bar",
+    "Check Availability button in the navigation",
+    "Check Availability call to action in the hero",
+    "Google rating shown in the hero",
+    "Services grid with signature dishes",
+    "Menus and pricing pages",
+    "Reviews page with guest feedback",
+    "Areas served page"
+  ],
+  "result": [
+    "Guests now book private dinners the way they book restaurants. Pricing, menus and availability are all visible up front, so a visitor can decide in one session whether Chef Collin fits the evening they have in mind. The fine dining presentation supports the price point rather than working against it.",
+    "The seasonal bar gives the chef a simple lever for peak weeks. Around events like Art Basel, the site can promote December dinners without any change to the layout. Because Check Availability is fixed in the header and hero, every seasonal message points to the same booking step."
+  ]
+}
