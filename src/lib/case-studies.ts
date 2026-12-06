@@ -1,6 +1,7 @@
 import type { Project } from "./projects";
 import { caseStudyFiles } from "@/content/case-studies";
 import mediaJson from "@/content/media.json";
+import pagesJson from "@/content/pages.json";
 
 /** Long-form case study copy, one JSON file per project in src/content/case-studies. */
 export type CaseStudyContent = {
@@ -28,6 +29,21 @@ export type CaseStudyMedia = {
 };
 
 const media: Record<string, CaseStudyMedia> = mediaJson;
+
+/** One page of a live client site, captured section by section (src/content/pages.json, files in public/images/pages). */
+export type SitePage = {
+  key: string;
+  name: string;
+  url: string;
+  shots: { src: string; w: number; h: number }[];
+  mobile: string | null;
+};
+
+const sitePages = pagesJson as Record<string, SitePage[]>;
+
+export function getSitePages(slug: string): SitePage[] {
+  return (sitePages[slug] ?? []).filter((p) => p.shots.length > 0);
+}
 
 export function getMedia(slug: string): CaseStudyMedia {
   return media[slug] ?? {};

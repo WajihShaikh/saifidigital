@@ -1,0 +1,2406 @@
+{
+  "ribbit-detailing": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://ribbitdetailing.com/",
+      "shots": [
+        {
+          "src": "/images/pages/ribbit-detailing/home-1.webp",
+          "w": 1440,
+          "h": 898
+        },
+        {
+          "src": "/images/pages/ribbit-detailing/home-2.webp",
+          "w": 1440,
+          "h": 732
+        },
+        {
+          "src": "/images/pages/ribbit-detailing/home-3.webp",
+          "w": 1440,
+          "h": 747
+        },
+        {
+          "src": "/images/pages/ribbit-detailing/home-4.webp",
+          "w": 1440,
+          "h": 569
+        }
+      ],
+      "mobile": "/images/pages/ribbit-detailing/home-m.webp"
+    },
+    {
+      "key": "100",
+      "name": "Pricing",
+      "url": "https://ribbitdetailing.com/pricing/",
+      "shots": [
+        {
+          "src": "/images/pages/ribbit-detailing/100-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/ribbit-detailing/100-2.webp",
+          "w": 1440,
+          "h": 1400
+        },
+        {
+          "src": "/images/pages/ribbit-detailing/100-3.webp",
+          "w": 1440,
+          "h": 664
+        },
+        {
+          "src": "/images/pages/ribbit-detailing/100-4.webp",
+          "w": 1440,
+          "h": 834
+        }
+      ],
+      "mobile": "/images/pages/ribbit-detailing/100-m.webp"
+    }
+  ],
+  "overture-kt": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://overturekt.com/",
+      "shots": [
+        {
+          "src": "/images/pages/overture-kt/home-1.webp",
+          "w": 1440,
+          "h": 914
+        },
+        {
+          "src": "/images/pages/overture-kt/home-2.webp",
+          "w": 1440,
+          "h": 869
+        },
+        {
+          "src": "/images/pages/overture-kt/home-3.webp",
+          "w": 1440,
+          "h": 978
+        }
+      ],
+      "mobile": null
+    },
+    {
+      "key": "government",
+      "name": "Government",
+      "url": "https://overturekt.com/government/",
+      "shots": [
+        {
+          "src": "/images/pages/overture-kt/government-1.webp",
+          "w": 1440,
+          "h": 812
+        },
+        {
+          "src": "/images/pages/overture-kt/government-2.webp",
+          "w": 1440,
+          "h": 819
+        },
+        {
+          "src": "/images/pages/overture-kt/government-3.webp",
+          "w": 1440,
+          "h": 782
+        }
+      ],
+      "mobile": null
+    },
+    {
+      "key": "our-approach",
+      "name": "Our approach",
+      "url": "https://overturekt.com/engagement/",
+      "shots": [
+        {
+          "src": "/images/pages/overture-kt/our-approach-1.webp",
+          "w": 1440,
+          "h": 800
+        },
+        {
+          "src": "/images/pages/overture-kt/our-approach-2.webp",
+          "w": 1440,
+          "h": 687
+        },
+        {
+          "src": "/images/pages/overture-kt/our-approach-3.webp",
+          "w": 1440,
+          "h": 1093
+        }
+      ],
+      "mobile": null
+    },
+    {
+      "key": "start-a-conversation",
+      "name": "Start a conversation",
+      "url": "https://overturekt.com/contact/",
+      "shots": [
+        {
+          "src": "/images/pages/overture-kt/start-a-conversation-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/overture-kt/start-a-conversation-3.webp",
+          "w": 1440,
+          "h": 427
+        }
+      ],
+      "mobile": null
+    }
+  ],
+  "b2b-frakt": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://b2bfrakt.no/",
+      "shots": [
+        {
+          "src": "/images/pages/b2b-frakt/home-1.webp",
+          "w": 1440,
+          "h": 752
+        },
+        {
+          "src": "/images/pages/b2b-frakt/home-2.webp",
+          "w": 1440,
+          "h": 1339
+        },
+        {
+          "src": "/images/pages/b2b-frakt/home-3.webp",
+          "w": 1440,
+          "h": 925
+        },
+        {
+          "src": "/images/pages/b2b-frakt/home-4.webp",
+          "w": 1440,
+          "h": 891
+        }
+      ],
+      "mobile": null
+    },
+    {
+      "key": "f-tilbud",
+      "name": "Få tilbud",
+      "url": "https://b2bfrakt.no/kontakt/",
+      "shots": [
+        {
+          "src": "/images/pages/b2b-frakt/f-tilbud-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/b2b-frakt/f-tilbud-2.webp",
+          "w": 1440,
+          "h": 565
+        },
+        {
+          "src": "/images/pages/b2b-frakt/f-tilbud-4.webp",
+          "w": 1440,
+          "h": 611
+        }
+      ],
+      "mobile": null
+    }
+  ],
+  "opportunity-placements": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.opportunityplacements.com/",
+      "shots": [
+        {
+          "src": "/images/pages/opportunity-placements/home-1.webp",
+          "w": 1440,
+          "h": 949
+        },
+        {
+          "src": "/images/pages/opportunity-placements/home-2.webp",
+          "w": 1440,
+          "h": 1125
+        },
+        {
+          "src": "/images/pages/opportunity-placements/home-3.webp",
+          "w": 1440,
+          "h": 937
+        },
+        {
+          "src": "/images/pages/opportunity-placements/home-4.webp",
+          "w": 1440,
+          "h": 803
+        }
+      ],
+      "mobile": "/images/pages/opportunity-placements/home-m.webp"
+    },
+    {
+      "key": "job-seeker",
+      "name": "Job Seeker",
+      "url": "https://www.opportunityplacements.com/job-seeker",
+      "shots": [
+        {
+          "src": "/images/pages/opportunity-placements/job-seeker-1.webp",
+          "w": 1440,
+          "h": 895
+        },
+        {
+          "src": "/images/pages/opportunity-placements/job-seeker-2.webp",
+          "w": 1440,
+          "h": 1110
+        },
+        {
+          "src": "/images/pages/opportunity-placements/job-seeker-3.webp",
+          "w": 1440,
+          "h": 933
+        }
+      ],
+      "mobile": "/images/pages/opportunity-placements/job-seeker-m.webp"
+    },
+    {
+      "key": "employers",
+      "name": "Employers",
+      "url": "https://www.opportunityplacements.com/employers",
+      "shots": [
+        {
+          "src": "/images/pages/opportunity-placements/employers-1.webp",
+          "w": 1440,
+          "h": 815
+        },
+        {
+          "src": "/images/pages/opportunity-placements/employers-2.webp",
+          "w": 1440,
+          "h": 1201
+        },
+        {
+          "src": "/images/pages/opportunity-placements/employers-3.webp",
+          "w": 1440,
+          "h": 899
+        }
+      ],
+      "mobile": "/images/pages/opportunity-placements/employers-m.webp"
+    },
+    {
+      "key": "industries-services",
+      "name": "Industries & Services",
+      "url": "https://www.opportunityplacements.com/industries-services",
+      "shots": [
+        {
+          "src": "/images/pages/opportunity-placements/industries-services-1.webp",
+          "w": 1440,
+          "h": 736
+        },
+        {
+          "src": "/images/pages/opportunity-placements/industries-services-2.webp",
+          "w": 1440,
+          "h": 824
+        },
+        {
+          "src": "/images/pages/opportunity-placements/industries-services-3.webp",
+          "w": 1440,
+          "h": 761
+        },
+        {
+          "src": "/images/pages/opportunity-placements/industries-services-4.webp",
+          "w": 1440,
+          "h": 863
+        }
+      ],
+      "mobile": "/images/pages/opportunity-placements/industries-services-m.webp"
+    },
+    {
+      "key": "about-us",
+      "name": "About Us",
+      "url": "https://www.opportunityplacements.com/about-us",
+      "shots": [
+        {
+          "src": "/images/pages/opportunity-placements/about-us-1.webp",
+          "w": 1440,
+          "h": 736
+        },
+        {
+          "src": "/images/pages/opportunity-placements/about-us-2.webp",
+          "w": 1440,
+          "h": 744
+        },
+        {
+          "src": "/images/pages/opportunity-placements/about-us-3.webp",
+          "w": 1440,
+          "h": 1063
+        },
+        {
+          "src": "/images/pages/opportunity-placements/about-us-4.webp",
+          "w": 1440,
+          "h": 889
+        }
+      ],
+      "mobile": "/images/pages/opportunity-placements/about-us-m.webp"
+    },
+    {
+      "key": "why-choose-us",
+      "name": "Why Choose Us",
+      "url": "https://www.opportunityplacements.com/why-choose-us",
+      "shots": [
+        {
+          "src": "/images/pages/opportunity-placements/why-choose-us-1.webp",
+          "w": 1440,
+          "h": 949
+        },
+        {
+          "src": "/images/pages/opportunity-placements/why-choose-us-2.webp",
+          "w": 1440,
+          "h": 870
+        },
+        {
+          "src": "/images/pages/opportunity-placements/why-choose-us-3.webp",
+          "w": 1440,
+          "h": 796
+        }
+      ],
+      "mobile": "/images/pages/opportunity-placements/why-choose-us-m.webp"
+    }
+  ],
+  "hawlader-law": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.hawladerlaw.com/",
+      "shots": [
+        {
+          "src": "/images/pages/hawlader-law/home-1.webp",
+          "w": 1440,
+          "h": 752
+        },
+        {
+          "src": "/images/pages/hawlader-law/home-2.webp",
+          "w": 1440,
+          "h": 720
+        },
+        {
+          "src": "/images/pages/hawlader-law/home-3.webp",
+          "w": 1440,
+          "h": 681
+        },
+        {
+          "src": "/images/pages/hawlader-law/home-4.webp",
+          "w": 1440,
+          "h": 1400
+        }
+      ],
+      "mobile": "/images/pages/hawlader-law/home-m.webp"
+    },
+    {
+      "key": "results",
+      "name": "Results",
+      "url": "https://www.hawladerlaw.com/results",
+      "shots": [
+        {
+          "src": "/images/pages/hawlader-law/results-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/hawlader-law/results-2.webp",
+          "w": 1440,
+          "h": 1216
+        },
+        {
+          "src": "/images/pages/hawlader-law/results-3.webp",
+          "w": 1440,
+          "h": 663
+        }
+      ],
+      "mobile": "/images/pages/hawlader-law/results-m.webp"
+    },
+    {
+      "key": "the-firm",
+      "name": "The Firm",
+      "url": "https://www.hawladerlaw.com/the-firm",
+      "shots": [
+        {
+          "src": "/images/pages/hawlader-law/the-firm-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/hawlader-law/the-firm-2.webp",
+          "w": 1440,
+          "h": 784
+        },
+        {
+          "src": "/images/pages/hawlader-law/the-firm-3.webp",
+          "w": 1440,
+          "h": 678
+        },
+        {
+          "src": "/images/pages/hawlader-law/the-firm-4.webp",
+          "w": 1440,
+          "h": 545
+        }
+      ],
+      "mobile": "/images/pages/hawlader-law/the-firm-m.webp"
+    },
+    {
+      "key": "team",
+      "name": "Team",
+      "url": "https://www.hawladerlaw.com/team",
+      "shots": [
+        {
+          "src": "/images/pages/hawlader-law/team-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/hawlader-law/team-2.webp",
+          "w": 1440,
+          "h": 810
+        },
+        {
+          "src": "/images/pages/hawlader-law/team-3.webp",
+          "w": 1440,
+          "h": 1124
+        }
+      ],
+      "mobile": "/images/pages/hawlader-law/team-m.webp"
+    },
+    {
+      "key": "resources",
+      "name": "Resources",
+      "url": "https://www.hawladerlaw.com/blog",
+      "shots": [
+        {
+          "src": "/images/pages/hawlader-law/resources-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/hawlader-law/resources-2.webp",
+          "w": 1440,
+          "h": 1116
+        }
+      ],
+      "mobile": "/images/pages/hawlader-law/resources-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://www.hawladerlaw.com/contact",
+      "shots": [
+        {
+          "src": "/images/pages/hawlader-law/contact-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/hawlader-law/contact-2.webp",
+          "w": 1440,
+          "h": 366
+        },
+        {
+          "src": "/images/pages/hawlader-law/contact-3.webp",
+          "w": 1440,
+          "h": 451
+        }
+      ],
+      "mobile": "/images/pages/hawlader-law/contact-m.webp"
+    }
+  ],
+  "keg-construction": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.kegconstruction.llc/",
+      "shots": [
+        {
+          "src": "/images/pages/keg-construction/home-1.webp",
+          "w": 1440,
+          "h": 976
+        },
+        {
+          "src": "/images/pages/keg-construction/home-2.webp",
+          "w": 1440,
+          "h": 988
+        },
+        {
+          "src": "/images/pages/keg-construction/home-3.webp",
+          "w": 1440,
+          "h": 774
+        },
+        {
+          "src": "/images/pages/keg-construction/home-4.webp",
+          "w": 1440,
+          "h": 1192
+        }
+      ],
+      "mobile": "/images/pages/keg-construction/home-m.webp"
+    },
+    {
+      "key": "about-us",
+      "name": "About Us",
+      "url": "https://www.kegconstruction.llc/about-us",
+      "shots": [
+        {
+          "src": "/images/pages/keg-construction/about-us-1.webp",
+          "w": 1440,
+          "h": 732
+        },
+        {
+          "src": "/images/pages/keg-construction/about-us-2.webp",
+          "w": 1440,
+          "h": 583
+        },
+        {
+          "src": "/images/pages/keg-construction/about-us-3.webp",
+          "w": 1440,
+          "h": 872
+        },
+        {
+          "src": "/images/pages/keg-construction/about-us-4.webp",
+          "w": 1440,
+          "h": 706
+        }
+      ],
+      "mobile": "/images/pages/keg-construction/about-us-m.webp"
+    },
+    {
+      "key": "epoxy-garage-floors",
+      "name": "Epoxy & Garage Floors",
+      "url": "https://www.kegconstruction.llc/epoxy-garage-floors",
+      "shots": [
+        {
+          "src": "/images/pages/keg-construction/epoxy-garage-floors-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/keg-construction/epoxy-garage-floors-2.webp",
+          "w": 1440,
+          "h": 684
+        },
+        {
+          "src": "/images/pages/keg-construction/epoxy-garage-floors-3.webp",
+          "w": 1440,
+          "h": 609
+        },
+        {
+          "src": "/images/pages/keg-construction/epoxy-garage-floors-4.webp",
+          "w": 1440,
+          "h": 699
+        }
+      ],
+      "mobile": "/images/pages/keg-construction/epoxy-garage-floors-m.webp"
+    },
+    {
+      "key": "remodeling",
+      "name": "Remodeling",
+      "url": "https://www.kegconstruction.llc/remodelings",
+      "shots": [
+        {
+          "src": "/images/pages/keg-construction/remodeling-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/keg-construction/remodeling-2.webp",
+          "w": 1440,
+          "h": 752
+        },
+        {
+          "src": "/images/pages/keg-construction/remodeling-4.webp",
+          "w": 1440,
+          "h": 699
+        }
+      ],
+      "mobile": "/images/pages/keg-construction/remodeling-m.webp"
+    },
+    {
+      "key": "accent-walls",
+      "name": "Accent Walls",
+      "url": "https://www.kegconstruction.llc/accent-walls",
+      "shots": [
+        {
+          "src": "/images/pages/keg-construction/accent-walls-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/keg-construction/accent-walls-4.webp",
+          "w": 1440,
+          "h": 699
+        }
+      ],
+      "mobile": "/images/pages/keg-construction/accent-walls-m.webp"
+    },
+    {
+      "key": "request-a-free-quote",
+      "name": "Request A Free Quote",
+      "url": "https://www.kegconstruction.llc/contact",
+      "shots": [
+        {
+          "src": "/images/pages/keg-construction/request-a-free-quote-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/keg-construction/request-a-free-quote-m.webp"
+    }
+  ],
+  "back-nine-retreat": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.thebacknineretreat.com/",
+      "shots": [
+        {
+          "src": "/images/pages/back-nine-retreat/home-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/back-nine-retreat/home-2.webp",
+          "w": 1440,
+          "h": 751
+        },
+        {
+          "src": "/images/pages/back-nine-retreat/home-3.webp",
+          "w": 1440,
+          "h": 751
+        },
+        {
+          "src": "/images/pages/back-nine-retreat/home-4.webp",
+          "w": 1440,
+          "h": 728
+        }
+      ],
+      "mobile": "/images/pages/back-nine-retreat/home-m.webp"
+    },
+    {
+      "key": "about",
+      "name": "About",
+      "url": "https://www.thebacknineretreat.com/about",
+      "shots": [
+        {
+          "src": "/images/pages/back-nine-retreat/about-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/back-nine-retreat/about-2.webp",
+          "w": 1440,
+          "h": 715
+        },
+        {
+          "src": "/images/pages/back-nine-retreat/about-3.webp",
+          "w": 1440,
+          "h": 791
+        }
+      ],
+      "mobile": "/images/pages/back-nine-retreat/about-m.webp"
+    },
+    {
+      "key": "the-retreat",
+      "name": "The Retreat",
+      "url": "https://www.thebacknineretreat.com/the-retreat",
+      "shots": [
+        {
+          "src": "/images/pages/back-nine-retreat/the-retreat-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/back-nine-retreat/the-retreat-2.webp",
+          "w": 1440,
+          "h": 1272
+        }
+      ],
+      "mobile": "/images/pages/back-nine-retreat/the-retreat-m.webp"
+    },
+    {
+      "key": "reviews",
+      "name": "Reviews",
+      "url": "https://www.thebacknineretreat.com/reviews",
+      "shots": [
+        {
+          "src": "/images/pages/back-nine-retreat/reviews-1.webp",
+          "w": 1440,
+          "h": 700
+        }
+      ],
+      "mobile": "/images/pages/back-nine-retreat/reviews-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://www.thebacknineretreat.com/contact",
+      "shots": [
+        {
+          "src": "/images/pages/back-nine-retreat/contact-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/back-nine-retreat/contact-m.webp"
+    }
+  ],
+  "crossfit-strength-base": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.crossfit-sb.co.uk/",
+      "shots": [
+        {
+          "src": "/images/pages/crossfit-strength-base/home-1.webp",
+          "w": 1440,
+          "h": 878
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/home-2.webp",
+          "w": 1440,
+          "h": 919
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/home-3.webp",
+          "w": 1440,
+          "h": 626
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/home-4.webp",
+          "w": 1440,
+          "h": 416
+        }
+      ],
+      "mobile": "/images/pages/crossfit-strength-base/home-m.webp"
+    },
+    {
+      "key": "classes",
+      "name": "Classes",
+      "url": "https://www.crossfit-sb.co.uk/classes",
+      "shots": [
+        {
+          "src": "/images/pages/crossfit-strength-base/classes-1.webp",
+          "w": 1440,
+          "h": 717
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/classes-2.webp",
+          "w": 1440,
+          "h": 671
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/classes-3.webp",
+          "w": 1440,
+          "h": 643
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/classes-4.webp",
+          "w": 1440,
+          "h": 643
+        }
+      ],
+      "mobile": "/images/pages/crossfit-strength-base/classes-m.webp"
+    },
+    {
+      "key": "membership",
+      "name": "Membership",
+      "url": "https://www.crossfit-sb.co.uk/membership",
+      "shots": [
+        {
+          "src": "/images/pages/crossfit-strength-base/membership-1.webp",
+          "w": 1440,
+          "h": 757
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/membership-2.webp",
+          "w": 1440,
+          "h": 599
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/membership-3.webp",
+          "w": 1440,
+          "h": 983
+        }
+      ],
+      "mobile": "/images/pages/crossfit-strength-base/membership-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://www.crossfit-sb.co.uk/contact",
+      "shots": [
+        {
+          "src": "/images/pages/crossfit-strength-base/contact-1.webp",
+          "w": 1440,
+          "h": 968
+        }
+      ],
+      "mobile": "/images/pages/crossfit-strength-base/contact-m.webp"
+    },
+    {
+      "key": "what-s-on",
+      "name": "What's On",
+      "url": "https://www.crossfit-sb.co.uk/what-on",
+      "shots": [
+        {
+          "src": "/images/pages/crossfit-strength-base/what-s-on-1.webp",
+          "w": 1440,
+          "h": 717
+        },
+        {
+          "src": "/images/pages/crossfit-strength-base/what-s-on-2.webp",
+          "w": 1440,
+          "h": 955
+        }
+      ],
+      "mobile": "/images/pages/crossfit-strength-base/what-s-on-m.webp"
+    }
+  ],
+  "bloomcare-cleaning": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://vibraphone-frog-3cct.squarespace.com/",
+      "shots": [
+        {
+          "src": "/images/pages/bloomcare-cleaning/home-1.webp",
+          "w": 1440,
+          "h": 771
+        },
+        {
+          "src": "/images/pages/bloomcare-cleaning/home-2.webp",
+          "w": 1440,
+          "h": 897
+        },
+        {
+          "src": "/images/pages/bloomcare-cleaning/home-3.webp",
+          "w": 1440,
+          "h": 1240
+        },
+        {
+          "src": "/images/pages/bloomcare-cleaning/home-4.webp",
+          "w": 1440,
+          "h": 783
+        }
+      ],
+      "mobile": "/images/pages/bloomcare-cleaning/home-m.webp"
+    }
+  ],
+  "tabi-noosa": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.tabinoosa.com.au/",
+      "shots": [
+        {
+          "src": "/images/pages/tabi-noosa/home-1.webp",
+          "w": 1440,
+          "h": 906
+        },
+        {
+          "src": "/images/pages/tabi-noosa/home-2.webp",
+          "w": 1440,
+          "h": 787
+        },
+        {
+          "src": "/images/pages/tabi-noosa/home-3.webp",
+          "w": 1440,
+          "h": 737
+        },
+        {
+          "src": "/images/pages/tabi-noosa/home-4.webp",
+          "w": 1440,
+          "h": 580
+        }
+      ],
+      "mobile": "/images/pages/tabi-noosa/home-m.webp"
+    },
+    {
+      "key": "about-us",
+      "name": "About Us",
+      "url": "https://www.tabinoosa.com.au/about-us",
+      "shots": [
+        {
+          "src": "/images/pages/tabi-noosa/about-us-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/tabi-noosa/about-us-2.webp",
+          "w": 1440,
+          "h": 649
+        },
+        {
+          "src": "/images/pages/tabi-noosa/about-us-3.webp",
+          "w": 1440,
+          "h": 531
+        },
+        {
+          "src": "/images/pages/tabi-noosa/about-us-4.webp",
+          "w": 1440,
+          "h": 1120
+        }
+      ],
+      "mobile": "/images/pages/tabi-noosa/about-us-m.webp"
+    },
+    {
+      "key": "services",
+      "name": "Services",
+      "url": "https://www.tabinoosa.com.au/services",
+      "shots": [
+        {
+          "src": "/images/pages/tabi-noosa/services-1.webp",
+          "w": 1440,
+          "h": 784
+        },
+        {
+          "src": "/images/pages/tabi-noosa/services-2.webp",
+          "w": 1440,
+          "h": 759
+        },
+        {
+          "src": "/images/pages/tabi-noosa/services-3.webp",
+          "w": 1440,
+          "h": 758
+        },
+        {
+          "src": "/images/pages/tabi-noosa/services-4.webp",
+          "w": 1440,
+          "h": 942
+        }
+      ],
+      "mobile": "/images/pages/tabi-noosa/services-m.webp"
+    },
+    {
+      "key": "transfers",
+      "name": "Transfers",
+      "url": "https://www.tabinoosa.com.au/transfer",
+      "shots": [
+        {
+          "src": "/images/pages/tabi-noosa/transfers-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/tabi-noosa/transfers-2.webp",
+          "w": 1440,
+          "h": 365
+        },
+        {
+          "src": "/images/pages/tabi-noosa/transfers-3.webp",
+          "w": 1440,
+          "h": 649
+        }
+      ],
+      "mobile": "/images/pages/tabi-noosa/transfers-m.webp"
+    },
+    {
+      "key": "gallery",
+      "name": "Gallery",
+      "url": "https://www.tabinoosa.com.au/gallery",
+      "shots": [
+        {
+          "src": "/images/pages/tabi-noosa/gallery-1.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "mobile": "/images/pages/tabi-noosa/gallery-m.webp"
+    },
+    {
+      "key": "revenue-audit",
+      "name": "Revenue Audit",
+      "url": "https://www.tabinoosa.com.au/revenue-audit",
+      "shots": [
+        {
+          "src": "/images/pages/tabi-noosa/revenue-audit-1.webp",
+          "w": 1440,
+          "h": 744
+        },
+        {
+          "src": "/images/pages/tabi-noosa/revenue-audit-2.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "mobile": "/images/pages/tabi-noosa/revenue-audit-m.webp"
+    }
+  ],
+  "bellum-creations": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://bellumcreations.com/",
+      "shots": [
+        {
+          "src": "/images/pages/bellum-creations/home-1.webp",
+          "w": 1440,
+          "h": 981
+        },
+        {
+          "src": "/images/pages/bellum-creations/home-2.webp",
+          "w": 1440,
+          "h": 1056
+        },
+        {
+          "src": "/images/pages/bellum-creations/home-3.webp",
+          "w": 1440,
+          "h": 881
+        },
+        {
+          "src": "/images/pages/bellum-creations/home-4.webp",
+          "w": 1440,
+          "h": 652
+        }
+      ],
+      "mobile": null
+    },
+    {
+      "key": "our-story",
+      "name": "Our story",
+      "url": "https://bellumcreations.com/about/",
+      "shots": [
+        {
+          "src": "/images/pages/bellum-creations/our-story-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/bellum-creations/our-story-2.webp",
+          "w": 1440,
+          "h": 800
+        },
+        {
+          "src": "/images/pages/bellum-creations/our-story-3.webp",
+          "w": 1440,
+          "h": 966
+        }
+      ],
+      "mobile": null
+    },
+    {
+      "key": "faq",
+      "name": "FAQ",
+      "url": "https://bellumcreations.com/faq/",
+      "shots": [
+        {
+          "src": "/images/pages/bellum-creations/faq-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": null
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://bellumcreations.com/contact/",
+      "shots": [
+        {
+          "src": "/images/pages/bellum-creations/contact-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": null
+    }
+  ],
+  "squiggle-elf": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.squiggleelf.com/",
+      "shots": [
+        {
+          "src": "/images/pages/squiggle-elf/home-1.webp",
+          "w": 1440,
+          "h": 802
+        },
+        {
+          "src": "/images/pages/squiggle-elf/home-2.webp",
+          "w": 1440,
+          "h": 803
+        },
+        {
+          "src": "/images/pages/squiggle-elf/home-3.webp",
+          "w": 1440,
+          "h": 885
+        },
+        {
+          "src": "/images/pages/squiggle-elf/home-4.webp",
+          "w": 1440,
+          "h": 641
+        }
+      ],
+      "mobile": "/images/pages/squiggle-elf/home-m.webp"
+    },
+    {
+      "key": "shop",
+      "name": "Shop",
+      "url": "https://www.squiggleelf.com/shop/p/the-squiggle-elf",
+      "shots": [
+        {
+          "src": "/images/pages/squiggle-elf/shop-1.webp",
+          "w": 1440,
+          "h": 1000
+        },
+        {
+          "src": "/images/pages/squiggle-elf/shop-2.webp",
+          "w": 1440,
+          "h": 722
+        },
+        {
+          "src": "/images/pages/squiggle-elf/shop-3.webp",
+          "w": 1440,
+          "h": 763
+        },
+        {
+          "src": "/images/pages/squiggle-elf/shop-4.webp",
+          "w": 1440,
+          "h": 803
+        }
+      ],
+      "mobile": "/images/pages/squiggle-elf/shop-m.webp"
+    },
+    {
+      "key": "about",
+      "name": "About",
+      "url": "https://www.squiggleelf.com/about",
+      "shots": [
+        {
+          "src": "/images/pages/squiggle-elf/about-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/squiggle-elf/about-3.webp",
+          "w": 1440,
+          "h": 926
+        },
+        {
+          "src": "/images/pages/squiggle-elf/about-4.webp",
+          "w": 1440,
+          "h": 803
+        }
+      ],
+      "mobile": "/images/pages/squiggle-elf/about-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://www.squiggleelf.com/contact",
+      "shots": [
+        {
+          "src": "/images/pages/squiggle-elf/contact-1.webp",
+          "w": 1440,
+          "h": 1000
+        },
+        {
+          "src": "/images/pages/squiggle-elf/contact-2.webp",
+          "w": 1440,
+          "h": 549
+        }
+      ],
+      "mobile": "/images/pages/squiggle-elf/contact-m.webp"
+    }
+  ],
+  "curious-minds": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.curiousmindsexplorerspublishing.com/",
+      "shots": [
+        {
+          "src": "/images/pages/curious-minds/home-1.webp",
+          "w": 1440,
+          "h": 989
+        },
+        {
+          "src": "/images/pages/curious-minds/home-2.webp",
+          "w": 1440,
+          "h": 866
+        },
+        {
+          "src": "/images/pages/curious-minds/home-3.webp",
+          "w": 1440,
+          "h": 1213
+        },
+        {
+          "src": "/images/pages/curious-minds/home-4.webp",
+          "w": 1440,
+          "h": 1400
+        }
+      ],
+      "mobile": "/images/pages/curious-minds/home-m.webp"
+    },
+    {
+      "key": "about-us",
+      "name": "About Us",
+      "url": "https://www.curiousmindsexplorerspublishing.com/about-1",
+      "shots": [
+        {
+          "src": "/images/pages/curious-minds/about-us-1.webp",
+          "w": 1440,
+          "h": 846
+        },
+        {
+          "src": "/images/pages/curious-minds/about-us-2.webp",
+          "w": 1440,
+          "h": 837
+        },
+        {
+          "src": "/images/pages/curious-minds/about-us-3.webp",
+          "w": 1440,
+          "h": 584
+        },
+        {
+          "src": "/images/pages/curious-minds/about-us-4.webp",
+          "w": 1440,
+          "h": 1376
+        }
+      ],
+      "mobile": "/images/pages/curious-minds/about-us-m.webp"
+    },
+    {
+      "key": "our-books",
+      "name": "Our Books",
+      "url": "https://www.curiousmindsexplorerspublishing.com/our-books-1",
+      "shots": [
+        {
+          "src": "/images/pages/curious-minds/our-books-1.webp",
+          "w": 1440,
+          "h": 845
+        },
+        {
+          "src": "/images/pages/curious-minds/our-books-2.webp",
+          "w": 1440,
+          "h": 979
+        },
+        {
+          "src": "/images/pages/curious-minds/our-books-3.webp",
+          "w": 1440,
+          "h": 900
+        },
+        {
+          "src": "/images/pages/curious-minds/our-books-4.webp",
+          "w": 1440,
+          "h": 1076
+        }
+      ],
+      "mobile": "/images/pages/curious-minds/our-books-m.webp"
+    },
+    {
+      "key": "explore-learn",
+      "name": "Explore & Learn",
+      "url": "https://www.curiousmindsexplorerspublishing.com/explore-learn",
+      "shots": [
+        {
+          "src": "/images/pages/curious-minds/explore-learn-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/curious-minds/explore-learn-3.webp",
+          "w": 1440,
+          "h": 1173
+        },
+        {
+          "src": "/images/pages/curious-minds/explore-learn-4.webp",
+          "w": 1440,
+          "h": 1015
+        }
+      ],
+      "mobile": "/images/pages/curious-minds/explore-learn-m.webp"
+    },
+    {
+      "key": "contact-us",
+      "name": "Contact Us",
+      "url": "https://www.curiousmindsexplorerspublishing.com/contact",
+      "shots": [
+        {
+          "src": "/images/pages/curious-minds/contact-us-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/curious-minds/contact-us-m.webp"
+    }
+  ],
+  "olivet-consulting-group": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://ocgcaribbean.com/",
+      "shots": [
+        {
+          "src": "/images/pages/olivet-consulting-group/home-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/home-2.webp",
+          "w": 1440,
+          "h": 1399
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/home-3.webp",
+          "w": 1440,
+          "h": 430
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/home-4.webp",
+          "w": 1440,
+          "h": 1105
+        }
+      ],
+      "mobile": "/images/pages/olivet-consulting-group/home-m.webp"
+    },
+    {
+      "key": "about-us",
+      "name": "About Us",
+      "url": "https://ocgcaribbean.com/about/",
+      "shots": [
+        {
+          "src": "/images/pages/olivet-consulting-group/about-us-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/about-us-2.webp",
+          "w": 1440,
+          "h": 703
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/about-us-3.webp",
+          "w": 1440,
+          "h": 1121
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/about-us-4.webp",
+          "w": 1440,
+          "h": 568
+        }
+      ],
+      "mobile": "/images/pages/olivet-consulting-group/about-us-m.webp"
+    },
+    {
+      "key": "services",
+      "name": "Services",
+      "url": "https://ocgcaribbean.com/services/",
+      "shots": [
+        {
+          "src": "/images/pages/olivet-consulting-group/services-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/services-2.webp",
+          "w": 1440,
+          "h": 612
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/services-3.webp",
+          "w": 1440,
+          "h": 782
+        }
+      ],
+      "mobile": "/images/pages/olivet-consulting-group/services-m.webp"
+    },
+    {
+      "key": "careers",
+      "name": "Careers",
+      "url": "https://ocgcaribbean.com/careers/",
+      "shots": [
+        {
+          "src": "/images/pages/olivet-consulting-group/careers-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/careers-2.webp",
+          "w": 1440,
+          "h": 809
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/careers-3.webp",
+          "w": 1440,
+          "h": 873
+        }
+      ],
+      "mobile": "/images/pages/olivet-consulting-group/careers-m.webp"
+    },
+    {
+      "key": "blog",
+      "name": "Blog",
+      "url": "https://ocgcaribbean.com/blog/",
+      "shots": [
+        {
+          "src": "/images/pages/olivet-consulting-group/blog-1.webp",
+          "w": 1440,
+          "h": 700
+        }
+      ],
+      "mobile": "/images/pages/olivet-consulting-group/blog-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://ocgcaribbean.com/contact/",
+      "shots": [
+        {
+          "src": "/images/pages/olivet-consulting-group/contact-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/olivet-consulting-group/contact-2.webp",
+          "w": 1440,
+          "h": 975
+        }
+      ],
+      "mobile": "/images/pages/olivet-consulting-group/contact-m.webp"
+    }
+  ],
+  "ismanjon-cafe": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.ismanjoncafe.com/",
+      "shots": [
+        {
+          "src": "/images/pages/ismanjon-cafe/home-1.webp",
+          "w": 1440,
+          "h": 967
+        },
+        {
+          "src": "/images/pages/ismanjon-cafe/home-3.webp",
+          "w": 1440,
+          "h": 976
+        },
+        {
+          "src": "/images/pages/ismanjon-cafe/home-4.webp",
+          "w": 1440,
+          "h": 621
+        }
+      ],
+      "mobile": "/images/pages/ismanjon-cafe/home-m.webp"
+    },
+    {
+      "key": "about",
+      "name": "About",
+      "url": "https://www.ismanjoncafe.com/about",
+      "shots": [
+        {
+          "src": "/images/pages/ismanjon-cafe/about-1.webp",
+          "w": 1440,
+          "h": 700
+        }
+      ],
+      "mobile": "/images/pages/ismanjon-cafe/about-m.webp"
+    },
+    {
+      "key": "gallery",
+      "name": "Gallery",
+      "url": "https://www.ismanjoncafe.com/gallery",
+      "shots": [
+        {
+          "src": "/images/pages/ismanjon-cafe/gallery-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/ismanjon-cafe/gallery-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://www.ismanjoncafe.com/contact",
+      "shots": [
+        {
+          "src": "/images/pages/ismanjon-cafe/contact-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/ismanjon-cafe/contact-m.webp"
+    }
+  ],
+  "luminaminds": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.luminaminds.com/",
+      "shots": [
+        {
+          "src": "/images/pages/luminaminds/home-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/luminaminds/home-2.webp",
+          "w": 1440,
+          "h": 718
+        },
+        {
+          "src": "/images/pages/luminaminds/home-3.webp",
+          "w": 1440,
+          "h": 1370
+        },
+        {
+          "src": "/images/pages/luminaminds/home-4.webp",
+          "w": 1440,
+          "h": 897
+        }
+      ],
+      "mobile": "/images/pages/luminaminds/home-m.webp"
+    },
+    {
+      "key": "about-heide",
+      "name": "About Heide",
+      "url": "https://www.luminaminds.com/about",
+      "shots": [
+        {
+          "src": "/images/pages/luminaminds/about-heide-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/luminaminds/about-heide-2.webp",
+          "w": 1440,
+          "h": 344
+        },
+        {
+          "src": "/images/pages/luminaminds/about-heide-3.webp",
+          "w": 1440,
+          "h": 739
+        },
+        {
+          "src": "/images/pages/luminaminds/about-heide-4.webp",
+          "w": 1440,
+          "h": 818
+        }
+      ],
+      "mobile": "/images/pages/luminaminds/about-heide-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://www.luminaminds.com/contact",
+      "shots": [
+        {
+          "src": "/images/pages/luminaminds/contact-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/luminaminds/contact-m.webp"
+    },
+    {
+      "key": "faq",
+      "name": "FAQ",
+      "url": "https://www.luminaminds.com/faq",
+      "shots": [
+        {
+          "src": "/images/pages/luminaminds/faq-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/luminaminds/faq-2.webp",
+          "w": 1440,
+          "h": 722
+        },
+        {
+          "src": "/images/pages/luminaminds/faq-3.webp",
+          "w": 1440,
+          "h": 901
+        },
+        {
+          "src": "/images/pages/luminaminds/faq-4.webp",
+          "w": 1440,
+          "h": 463
+        }
+      ],
+      "mobile": "/images/pages/luminaminds/faq-m.webp"
+    }
+  ],
+  "sanjeevan-sandhu": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.sanjeevssandhu.com/",
+      "shots": [
+        {
+          "src": "/images/pages/sanjeevan-sandhu/home-1.webp",
+          "w": 1440,
+          "h": 790
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/home-2.webp",
+          "w": 1440,
+          "h": 431
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/home-3.webp",
+          "w": 1440,
+          "h": 649
+        }
+      ],
+      "mobile": "/images/pages/sanjeevan-sandhu/home-m.webp"
+    },
+    {
+      "key": "about-me",
+      "name": "About Me",
+      "url": "https://www.sanjeevssandhu.com/about-me",
+      "shots": [
+        {
+          "src": "/images/pages/sanjeevan-sandhu/about-me-1.webp",
+          "w": 1440,
+          "h": 790
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/about-me-2.webp",
+          "w": 1440,
+          "h": 581
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/about-me-3.webp",
+          "w": 1440,
+          "h": 699
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/about-me-4.webp",
+          "w": 1440,
+          "h": 1094
+        }
+      ],
+      "mobile": "/images/pages/sanjeevan-sandhu/about-me-m.webp"
+    },
+    {
+      "key": "coaching",
+      "name": "Coaching",
+      "url": "https://www.sanjeevssandhu.com/coaching",
+      "shots": [
+        {
+          "src": "/images/pages/sanjeevan-sandhu/coaching-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/coaching-2.webp",
+          "w": 1440,
+          "h": 581
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/coaching-3.webp",
+          "w": 1440,
+          "h": 1055
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/coaching-4.webp",
+          "w": 1440,
+          "h": 739
+        }
+      ],
+      "mobile": "/images/pages/sanjeevan-sandhu/coaching-m.webp"
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "url": "https://www.sanjeevssandhu.com/sport",
+      "shots": [
+        {
+          "src": "/images/pages/sanjeevan-sandhu/sport-1.webp",
+          "w": 1440,
+          "h": 770
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/sport-2.webp",
+          "w": 1440,
+          "h": 542
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/sport-3.webp",
+          "w": 1440,
+          "h": 778
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/sport-4.webp",
+          "w": 1440,
+          "h": 649
+        }
+      ],
+      "mobile": "/images/pages/sanjeevan-sandhu/sport-m.webp"
+    },
+    {
+      "key": "workshops-speaking",
+      "name": "Workshops & Speaking",
+      "url": "https://www.sanjeevssandhu.com/workshops-speaking",
+      "shots": [
+        {
+          "src": "/images/pages/sanjeevan-sandhu/workshops-speaking-1.webp",
+          "w": 1440,
+          "h": 770
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/workshops-speaking-2.webp",
+          "w": 1440,
+          "h": 312
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/workshops-speaking-3.webp",
+          "w": 1440,
+          "h": 1173
+        },
+        {
+          "src": "/images/pages/sanjeevan-sandhu/workshops-speaking-4.webp",
+          "w": 1440,
+          "h": 1126
+        }
+      ],
+      "mobile": "/images/pages/sanjeevan-sandhu/workshops-speaking-m.webp"
+    },
+    {
+      "key": "blog",
+      "name": "Blog",
+      "url": "https://www.sanjeevssandhu.com/blog",
+      "shots": [
+        {
+          "src": "/images/pages/sanjeevan-sandhu/blog-1.webp",
+          "w": 1440,
+          "h": 700
+        }
+      ],
+      "mobile": "/images/pages/sanjeevan-sandhu/blog-m.webp"
+    }
+  ],
+  "finding-ways": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://octopus-grey-5bpp.squarespace.com/",
+      "shots": [
+        {
+          "src": "/images/pages/finding-ways/home-1.webp",
+          "w": 1440,
+          "h": 941
+        },
+        {
+          "src": "/images/pages/finding-ways/home-2.webp",
+          "w": 1440,
+          "h": 443
+        },
+        {
+          "src": "/images/pages/finding-ways/home-3.webp",
+          "w": 1440,
+          "h": 911
+        },
+        {
+          "src": "/images/pages/finding-ways/home-4.webp",
+          "w": 1440,
+          "h": 951
+        }
+      ],
+      "mobile": "/images/pages/finding-ways/home-m.webp"
+    },
+    {
+      "key": "about",
+      "name": "About",
+      "url": "https://octopus-grey-5bpp.squarespace.com/about",
+      "shots": [
+        {
+          "src": "/images/pages/finding-ways/about-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/finding-ways/about-2.webp",
+          "w": 1440,
+          "h": 715
+        },
+        {
+          "src": "/images/pages/finding-ways/about-3.webp",
+          "w": 1440,
+          "h": 753
+        }
+      ],
+      "mobile": "/images/pages/finding-ways/about-m.webp"
+    },
+    {
+      "key": "work",
+      "name": "Work",
+      "url": "https://octopus-grey-5bpp.squarespace.com/work-1",
+      "shots": [
+        {
+          "src": "/images/pages/finding-ways/work-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/finding-ways/work-2.webp",
+          "w": 1440,
+          "h": 1121
+        }
+      ],
+      "mobile": "/images/pages/finding-ways/work-m.webp"
+    },
+    {
+      "key": "speaking",
+      "name": "Speaking",
+      "url": "https://octopus-grey-5bpp.squarespace.com/speaking",
+      "shots": [
+        {
+          "src": "/images/pages/finding-ways/speaking-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/finding-ways/speaking-2.webp",
+          "w": 1440,
+          "h": 753
+        },
+        {
+          "src": "/images/pages/finding-ways/speaking-4.webp",
+          "w": 1440,
+          "h": 550
+        }
+      ],
+      "mobile": "/images/pages/finding-ways/speaking-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://octopus-grey-5bpp.squarespace.com/contact",
+      "shots": [
+        {
+          "src": "/images/pages/finding-ways/contact-1.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "mobile": "/images/pages/finding-ways/contact-m.webp"
+    }
+  ],
+  "emotion-iq": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.emotioniq.org/",
+      "shots": [
+        {
+          "src": "/images/pages/emotion-iq/home-1.webp",
+          "w": 1440,
+          "h": 956
+        },
+        {
+          "src": "/images/pages/emotion-iq/home-2.webp",
+          "w": 1440,
+          "h": 724
+        },
+        {
+          "src": "/images/pages/emotion-iq/home-3.webp",
+          "w": 1440,
+          "h": 990
+        },
+        {
+          "src": "/images/pages/emotion-iq/home-4.webp",
+          "w": 1440,
+          "h": 936
+        }
+      ],
+      "mobile": "/images/pages/emotion-iq/home-m.webp"
+    },
+    {
+      "key": "education",
+      "name": "Education",
+      "url": "https://www.emotioniq.org/education",
+      "shots": [
+        {
+          "src": "/images/pages/emotion-iq/education-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/emotion-iq/education-2.webp",
+          "w": 1440,
+          "h": 607
+        },
+        {
+          "src": "/images/pages/emotion-iq/education-3.webp",
+          "w": 1440,
+          "h": 704
+        },
+        {
+          "src": "/images/pages/emotion-iq/education-4.webp",
+          "w": 1440,
+          "h": 732
+        }
+      ],
+      "mobile": "/images/pages/emotion-iq/education-m.webp"
+    },
+    {
+      "key": "affordable-housing",
+      "name": "Affordable Housing",
+      "url": "https://www.emotioniq.org/affordable-housing",
+      "shots": [
+        {
+          "src": "/images/pages/emotion-iq/affordable-housing-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/emotion-iq/affordable-housing-2.webp",
+          "w": 1440,
+          "h": 761
+        },
+        {
+          "src": "/images/pages/emotion-iq/affordable-housing-3.webp",
+          "w": 1440,
+          "h": 344
+        },
+        {
+          "src": "/images/pages/emotion-iq/affordable-housing-4.webp",
+          "w": 1440,
+          "h": 506
+        }
+      ],
+      "mobile": "/images/pages/emotion-iq/affordable-housing-m.webp"
+    },
+    {
+      "key": "elderly-care",
+      "name": "Elderly Care",
+      "url": "https://www.emotioniq.org/elderly-care",
+      "shots": [
+        {
+          "src": "/images/pages/emotion-iq/elderly-care-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/emotion-iq/elderly-care-2.webp",
+          "w": 1440,
+          "h": 562
+        },
+        {
+          "src": "/images/pages/emotion-iq/elderly-care-3.webp",
+          "w": 1440,
+          "h": 900
+        },
+        {
+          "src": "/images/pages/emotion-iq/elderly-care-4.webp",
+          "w": 1440,
+          "h": 552
+        }
+      ],
+      "mobile": "/images/pages/emotion-iq/elderly-care-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://www.emotioniq.org/contact",
+      "shots": [
+        {
+          "src": "/images/pages/emotion-iq/contact-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/emotion-iq/contact-m.webp"
+    },
+    {
+      "key": "donate-now",
+      "name": "Donate Now",
+      "url": "https://www.emotioniq.org/donate-1",
+      "shots": [
+        {
+          "src": "/images/pages/emotion-iq/donate-now-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/emotion-iq/donate-now-m.webp"
+    }
+  ],
+  "renew-point": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://www.renewpoint.co/",
+      "shots": [
+        {
+          "src": "/images/pages/renew-point/home-1.webp",
+          "w": 1440,
+          "h": 967
+        },
+        {
+          "src": "/images/pages/renew-point/home-2.webp",
+          "w": 1440,
+          "h": 972
+        },
+        {
+          "src": "/images/pages/renew-point/home-3.webp",
+          "w": 1440,
+          "h": 1133
+        },
+        {
+          "src": "/images/pages/renew-point/home-4.webp",
+          "w": 1440,
+          "h": 685
+        }
+      ],
+      "mobile": "/images/pages/renew-point/home-m.webp"
+    },
+    {
+      "key": "about",
+      "name": "About",
+      "url": "https://www.renewpoint.co/about",
+      "shots": [
+        {
+          "src": "/images/pages/renew-point/about-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/renew-point/about-2.webp",
+          "w": 1440,
+          "h": 823
+        },
+        {
+          "src": "/images/pages/renew-point/about-3.webp",
+          "w": 1440,
+          "h": 709
+        },
+        {
+          "src": "/images/pages/renew-point/about-4.webp",
+          "w": 1440,
+          "h": 576
+        }
+      ],
+      "mobile": "/images/pages/renew-point/about-m.webp"
+    },
+    {
+      "key": "awake",
+      "name": "AWAKE",
+      "url": "https://www.renewpoint.co/awake",
+      "shots": [
+        {
+          "src": "/images/pages/renew-point/awake-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/renew-point/awake-2.webp",
+          "w": 1440,
+          "h": 756
+        },
+        {
+          "src": "/images/pages/renew-point/awake-3.webp",
+          "w": 1440,
+          "h": 423
+        }
+      ],
+      "mobile": "/images/pages/renew-point/awake-m.webp"
+    },
+    {
+      "key": "services",
+      "name": "Services",
+      "url": "https://www.renewpoint.co/services",
+      "shots": [
+        {
+          "src": "/images/pages/renew-point/services-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/renew-point/services-2.webp",
+          "w": 1440,
+          "h": 647
+        },
+        {
+          "src": "/images/pages/renew-point/services-3.webp",
+          "w": 1440,
+          "h": 682
+        }
+      ],
+      "mobile": "/images/pages/renew-point/services-m.webp"
+    },
+    {
+      "key": "men-s-reset",
+      "name": "Men's Reset",
+      "url": "https://www.renewpoint.co/mens-reset-1",
+      "shots": [
+        {
+          "src": "/images/pages/renew-point/men-s-reset-1.webp",
+          "w": 1440,
+          "h": 756
+        },
+        {
+          "src": "/images/pages/renew-point/men-s-reset-2.webp",
+          "w": 1440,
+          "h": 660
+        },
+        {
+          "src": "/images/pages/renew-point/men-s-reset-3.webp",
+          "w": 1440,
+          "h": 397
+        },
+        {
+          "src": "/images/pages/renew-point/men-s-reset-4.webp",
+          "w": 1440,
+          "h": 596
+        }
+      ],
+      "mobile": "/images/pages/renew-point/men-s-reset-m.webp"
+    },
+    {
+      "key": "contact",
+      "name": "Contact",
+      "url": "https://www.renewpoint.co/contact",
+      "shots": [
+        {
+          "src": "/images/pages/renew-point/contact-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/renew-point/contact-m.webp"
+    }
+  ],
+  "mental-healthy-fit": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://bobcat-herring-8wmh.squarespace.com/",
+      "shots": [
+        {
+          "src": "/images/pages/mental-healthy-fit/home-1.webp",
+          "w": 1440,
+          "h": 844
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/home-2.webp",
+          "w": 1440,
+          "h": 1271
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/home-3.webp",
+          "w": 1440,
+          "h": 698
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/home-4.webp",
+          "w": 1440,
+          "h": 855
+        }
+      ],
+      "mobile": "/images/pages/mental-healthy-fit/home-m.webp"
+    },
+    {
+      "key": "programs-workshops",
+      "name": "Programs & Workshops",
+      "url": "https://bobcat-herring-8wmh.squarespace.com/program",
+      "shots": [
+        {
+          "src": "/images/pages/mental-healthy-fit/programs-workshops-1.webp",
+          "w": 1440,
+          "h": 1000
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/programs-workshops-2.webp",
+          "w": 1440,
+          "h": 844
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/programs-workshops-3.webp",
+          "w": 1440,
+          "h": 790
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/programs-workshops-4.webp",
+          "w": 1440,
+          "h": 741
+        }
+      ],
+      "mobile": "/images/pages/mental-healthy-fit/programs-workshops-m.webp"
+    },
+    {
+      "key": "feel-reels",
+      "name": "Feel Reels",
+      "url": "https://bobcat-herring-8wmh.squarespace.com/feel-reel",
+      "shots": [
+        {
+          "src": "/images/pages/mental-healthy-fit/feel-reels-1.webp",
+          "w": 1440,
+          "h": 1000
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/feel-reels-2.webp",
+          "w": 1440,
+          "h": 669
+        }
+      ],
+      "mobile": "/images/pages/mental-healthy-fit/feel-reels-m.webp"
+    },
+    {
+      "key": "about-us",
+      "name": "About Us",
+      "url": "https://bobcat-herring-8wmh.squarespace.com/about-us-1",
+      "shots": [
+        {
+          "src": "/images/pages/mental-healthy-fit/about-us-1.webp",
+          "w": 1440,
+          "h": 1000
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/about-us-2.webp",
+          "w": 1440,
+          "h": 734
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/about-us-3.webp",
+          "w": 1440,
+          "h": 659
+        },
+        {
+          "src": "/images/pages/mental-healthy-fit/about-us-4.webp",
+          "w": 1440,
+          "h": 469
+        }
+      ],
+      "mobile": "/images/pages/mental-healthy-fit/about-us-m.webp"
+    },
+    {
+      "key": "contact-us",
+      "name": "Contact Us",
+      "url": "https://bobcat-herring-8wmh.squarespace.com/contact-us",
+      "shots": [
+        {
+          "src": "/images/pages/mental-healthy-fit/contact-us-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/mental-healthy-fit/contact-us-m.webp"
+    },
+    {
+      "key": "events",
+      "name": "Events",
+      "url": "https://bobcat-herring-8wmh.squarespace.com/events",
+      "shots": [
+        {
+          "src": "/images/pages/mental-healthy-fit/events-1.webp",
+          "w": 1440,
+          "h": 1000
+        }
+      ],
+      "mobile": "/images/pages/mental-healthy-fit/events-m.webp"
+    }
+  ],
+  "my-yard-vault": [
+    {
+      "key": "home",
+      "name": "Home",
+      "url": "https://myyardvault.com/",
+      "shots": [
+        {
+          "src": "/images/pages/my-yard-vault/home-1.webp",
+          "w": 1440,
+          "h": 720
+        },
+        {
+          "src": "/images/pages/my-yard-vault/home-2.webp",
+          "w": 1440,
+          "h": 998
+        },
+        {
+          "src": "/images/pages/my-yard-vault/home-3.webp",
+          "w": 1440,
+          "h": 1400
+        },
+        {
+          "src": "/images/pages/my-yard-vault/home-4.webp",
+          "w": 1440,
+          "h": 1175
+        }
+      ],
+      "mobile": "/images/pages/my-yard-vault/home-m.webp"
+    },
+    {
+      "key": "why-myv",
+      "name": "Why MYV",
+      "url": "https://myyardvault.com/why-myv/",
+      "shots": [
+        {
+          "src": "/images/pages/my-yard-vault/why-myv-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/my-yard-vault/why-myv-2.webp",
+          "w": 1440,
+          "h": 778
+        }
+      ],
+      "mobile": "/images/pages/my-yard-vault/why-myv-m.webp"
+    },
+    {
+      "key": "products",
+      "name": "Products",
+      "url": "https://myyardvault.com/products/",
+      "shots": [
+        {
+          "src": "/images/pages/my-yard-vault/products-1.webp",
+          "w": 1440,
+          "h": 700
+        }
+      ],
+      "mobile": "/images/pages/my-yard-vault/products-m.webp"
+    },
+    {
+      "key": "how-it-works",
+      "name": "How It Works",
+      "url": "https://myyardvault.com/how-it-works/",
+      "shots": [
+        {
+          "src": "/images/pages/my-yard-vault/how-it-works-1.webp",
+          "w": 1440,
+          "h": 700
+        },
+        {
+          "src": "/images/pages/my-yard-vault/how-it-works-2.webp",
+          "w": 1440,
+          "h": 1212
+        },
+        {
+          "src": "/images/pages/my-yard-vault/how-it-works-3.webp",
+          "w": 1440,
+          "h": 1255
+        }
+      ],
+      "mobile": "/images/pages/my-yard-vault/how-it-works-m.webp"
+    },
+    {
+      "key": "gallery",
+      "name": "Gallery",
+      "url": "https://myyardvault.com/gallery/",
+      "shots": [
+        {
+          "src": "/images/pages/my-yard-vault/gallery-1.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "mobile": "/images/pages/my-yard-vault/gallery-m.webp"
+    },
+    {
+      "key": "pricing",
+      "name": "Pricing",
+      "url": "https://myyardvault.com/pricing/",
+      "shots": [
+        {
+          "src": "/images/pages/my-yard-vault/pricing-1.webp",
+          "w": 1440,
+          "h": 1000
+        },
+        {
+          "src": "/images/pages/my-yard-vault/pricing-2.webp",
+          "w": 1440,
+          "h": 673
+        }
+      ],
+      "mobile": "/images/pages/my-yard-vault/pricing-m.webp"
+    }
+  ]
+}

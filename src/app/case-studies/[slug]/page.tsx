@@ -16,7 +16,8 @@ import { BrowserFrame } from "@/components/projects/browser-frame";
 import { PhoneFrame, ScrollingBrowser } from "@/components/projects/devices";
 import { CaseStudyShowcase, ScreenshotPan } from "@/components/case-studies/showcase";
 import { getAdjacentProjects, getProject, getRelatedProjects, projectHost, projects } from "@/lib/projects";
-import { getCaseStudy, getMedia } from "@/lib/case-studies";
+import { getCaseStudy, getMedia, getSitePages } from "@/lib/case-studies";
+import { PageGallery } from "@/components/case-studies/page-gallery";
 import { services } from "@/content/services";
 
 export function generateStaticParams() {
@@ -42,6 +43,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
 
   const cs = getCaseStudy(project);
   const media = getMedia(slug);
+  const sitePages = getSitePages(slug);
   const { next } = getAdjacentProjects(slug);
   const related = getRelatedProjects(project);
   const service = services.find((s) => s.platforms.includes(project.platform));
@@ -54,7 +56,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
     { id: "challenge", label: "Challenge" },
     { id: "approach", label: "Approach" },
     { id: "tour", label: "Tour" },
-    ...(media.desktopFull || media.mobileFull || media.mobile ? [{ id: "screens", label: "Screens" }] : []),
+    ...(sitePages.length ? [{ id: "pages", label: "Pages" }] : media.desktopFull || media.mobileFull || media.mobile ? [{ id: "screens", label: "Screens" }] : []),
     { id: "built", label: "Built" },
     { id: "result", label: "Result" },
   ];
@@ -341,8 +343,21 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
         </div>
       </section>
 
+      {/* ───────── Page by page ───────── */}
+      {sitePages.length > 0 && (
+        <section id="pages" className="container-x scroll-mt-24 py-24 sm:py-32">
+          <SectionHeading
+            eyebrow="05 · Page by page"
+            title={[`${sitePages.length} pages,`, { em: "section by section." }]}
+            description={`Real screenshots of the live ${project.name} site. Pick a page to see its key sections on desktop and the same page on a phone.`}
+            className="mb-12"
+          />
+          <PageGallery pages={sitePages} name={project.name} host={host} />
+        </section>
+      )}
+
       {/* ───────── Every screen ───────── */}
-      {(media.desktopFull || media.mobileFull || media.mobile) && (
+      {sitePages.length === 0 && (media.desktopFull || media.mobileFull || media.mobile) && (
         <section id="screens" className="container-x scroll-mt-24 py-24 sm:py-32">
           <SectionHeading
             eyebrow="05 · Live on every screen"

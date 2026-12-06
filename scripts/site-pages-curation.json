@@ -1,0 +1,124 @@
+{
+  "ribbit-detailing": {
+    "rename": {
+      "100": "Pricing"
+    }
+  },
+  "overture-kt": {
+    "dropPages": [
+      "company"
+    ],
+    "dropShots": [
+      "home-4",
+      "government-4",
+      "our-approach-4",
+      "start-a-conversation-2",
+      "start-a-conversation-4"
+    ],
+    "noMobile": true
+  },
+  "b2b-frakt": {
+    "dropShots": [
+      "f-tilbud-3"
+    ],
+    "noMobile": true
+  },
+  "opportunity-placements": {
+    "dropShots": [
+      "why-choose-us-4"
+    ]
+  },
+  "hawlader-law": {
+    "dropShots": [
+      "results-4",
+      "team-4",
+      "resources-3"
+    ]
+  },
+  "patriot-painting": {
+    "skip": true
+  },
+  "keg-construction": {
+    "dropShots": [
+      "remodeling-3",
+      "accent-walls-2",
+      "accent-walls-3"
+    ]
+  },
+  "back-nine-retreat": {
+    "dropShots": [
+      "about-4",
+      "the-retreat-3",
+      "contact-2"
+    ]
+  },
+  "crossfit-strength-base": {
+    "dropShots": [
+      "membership-4",
+      "contact-2"
+    ]
+  },
+  "bloomcare-cleaning": {
+    "dropPages": [
+      "get-a-free-quote"
+    ]
+  },
+  "bellum-creations": {
+    "dropPages": [
+      "shop"
+    ],
+    "noMobile": true
+  },
+  "squiggle-elf": {
+    "dropShots": [
+      "about-2"
+    ]
+  },
+  "curious-minds": {
+    "dropShots": [
+      "explore-learn-2"
+    ]
+  },
+  "olivet-consulting-group": {
+    "dropShots": [
+      "services-4",
+      "careers-4",
+      "blog-2",
+      "blog-3",
+      "contact-3",
+      "contact-4"
+    ]
+  },
+  "ismanjon-cafe": {
+    "dropShots": [
+      "home-2",
+      "about-2",
+      "about-3",
+      "about-4",
+      "contact-2"
+    ]
+  },
+  "sanjeevan-sandhu": {
+    "dropShots": [
+      "home-4"
+    ]
+  },
+  "finding-ways": {
+    "dropShots": [
+      "work-3",
+      "work-4",
+      "speaking-3"
+    ]
+  },
+  "jumpsocks-portal": {
+    "skip": true
+  },
+  "my-yard-vault": {
+    "dropShots": [
+      "why-myv-3",
+      "how-it-works-4",
+      "pricing-3",
+      "pricing-4"
+    ]
+  }
+}

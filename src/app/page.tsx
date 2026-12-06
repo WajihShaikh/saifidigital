@@ -1,20 +1,18 @@
 import { Hero } from "@/components/home/hero";
 import { PlatformStrip } from "@/components/home/platform-strip";
-import { Stats } from "@/components/home/stats";
+import { AboutIntro } from "@/components/home/about-intro";
 import { ServicesList } from "@/components/home/services-list";
-import { WorkGallery } from "@/components/home/work-gallery";
+import { WhyUs } from "@/components/home/why-us";
 import { ProcessSteps } from "@/components/home/process-steps";
-import { StackedCaseStudies } from "@/components/case-studies/stacked-case-studies";
-import { CredentialsGrid } from "@/components/shared/credentials-grid";
+import { SelectedWork } from "@/components/home/selected-work";
+import { Testimonials } from "@/components/home/testimonials";
+import { HomeFaq } from "@/components/home/home-faq";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { CtaLink } from "@/components/shared/cta-link";
 import { CtaBanner } from "@/components/shared/cta-banner";
-import { featuredProjects, projects } from "@/lib/projects";
 import { PackageCard } from "@/components/packages/package-card";
 import { getPackage } from "@/content/packages";
-import { getCaseStudy } from "@/lib/case-studies";
 
-const stacked = featuredProjects.slice(0, 4);
 const homePackages = ["website", "store-20", "care"].map((s) => getPackage(s)!).filter(Boolean);
 
 export default function HomePage() {
@@ -22,44 +20,20 @@ export default function HomePage() {
     <>
       <Hero />
       <PlatformStrip />
-      <Stats />
-
-      <section className="container-x pb-16">
-        <SectionHeading
-          eyebrow="Selected case studies"
-          title={["Selected work,", { em: "built to be seen." }]}
-          description="A few of the projects we are proudest of. Open any of them for the full case study, with desktop and mobile views."
-          action={
-            <CtaLink href="/case-studies" variant="outline">
-              All case studies
-            </CtaLink>
-          }
-        />
-        <div className="mt-12">
-          <StackedCaseStudies items={stacked} highlights={Object.fromEntries(stacked.map((p) => [p.slug, getCaseStudy(p).highlights]))} />
-        </div>
-      </section>
+      <AboutIntro />
 
       <section className="container-x py-24 sm:py-32">
         <SectionHeading
           eyebrow="Services"
-          title={["One team for", { em: "every platform."}]}
+          title={["One team for", { em: "every platform." }]}
           description="We pick the platform that fits the business, not the one we happen to know. Then we build it properly."
+          action={<CtaLink href="/services" variant="outline">All services</CtaLink>}
           className="mb-14"
         />
         <ServicesList />
       </section>
 
-      <section className="overflow-hidden py-24 sm:py-32">
-        <div className="container-x mb-14">
-          <SectionHeading
-            eyebrow="Portfolio"
-            title={[`${projects.length} websites,`, { em: "and counting." }]}
-            action={<CtaLink href="/work">Browse all work</CtaLink>}
-          />
-        </div>
-        <WorkGallery />
-      </section>
+      <WhyUs />
 
       <section className="container-x py-24 sm:py-32">
         <SectionHeading
@@ -70,6 +44,9 @@ export default function HomePage() {
         />
         <ProcessSteps />
       </section>
+
+      <SelectedWork />
+      <Testimonials />
 
       <section className="container-x py-24 sm:py-32">
         <SectionHeading
@@ -86,16 +63,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="container-x py-24 sm:py-32">
-        <SectionHeading
-          eyebrow="Credentials"
-          title={["Proof,", { em: "not promises." }]}
-          description="Anyone can claim quality. Every number below can be verified on our public profiles."
-          className="mb-14"
-        />
-        <CredentialsGrid />
-      </section>
-
+      <HomeFaq />
       <CtaBanner />
     </>
   );
