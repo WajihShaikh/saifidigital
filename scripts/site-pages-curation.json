@@ -1,124 +1,399 @@
 {
-  "ribbit-detailing": {
-    "rename": {
-      "100": "Pricing"
-    }
-  },
   "overture-kt": {
     "dropPages": [
       "company"
     ],
-    "dropShots": [
-      "home-4",
-      "government-4",
-      "our-approach-4",
-      "start-a-conversation-2",
-      "start-a-conversation-4"
-    ],
-    "noMobile": true
-  },
-  "b2b-frakt": {
-    "dropShots": [
-      "f-tilbud-3"
-    ],
-    "noMobile": true
-  },
-  "opportunity-placements": {
-    "dropShots": [
-      "why-choose-us-4"
-    ]
-  },
-  "hawlader-law": {
-    "dropShots": [
-      "results-4",
-      "team-4",
-      "resources-3"
-    ]
-  },
-  "patriot-painting": {
-    "skip": true
-  },
-  "keg-construction": {
-    "dropShots": [
-      "remodeling-3",
-      "accent-walls-2",
-      "accent-walls-3"
-    ]
-  },
-  "back-nine-retreat": {
-    "dropShots": [
-      "about-4",
-      "the-retreat-3",
-      "contact-2"
-    ]
-  },
-  "crossfit-strength-base": {
-    "dropShots": [
-      "membership-4",
-      "contact-2"
-    ]
+    "rename": {
+      "03cybersecurity": "Cybersecurity"
+    },
+    "notes": {
+      "government-2": {
+        "title": "Two engagement routes",
+        "note": "A two-tab panel splits the offer for prime contractors and agency buyers, each with its own capability list and a teaming enquiry button."
+      },
+      "government-4": {
+        "title": "Capability list",
+        "note": "Three technical disciplines set out as a clean linked list, each row leading to its own capability page."
+      },
+      "our-approach-4": {
+        "title": "Contracting reference",
+        "note": "A compact reference block with the codes and contract details procurement teams look for, so they don't have to ask."
+      },
+      "03cybersecurity-3": {
+        "title": "Security services",
+        "note": "Four security services in a two-by-two grid, each with a short summary and a checklist of what is delivered."
+      },
+      "start-a-conversation-3": {
+        "title": "What happens next",
+        "note": "What happens after an enquiry, set out in three short stages so visitors know what to expect."
+      }
+    }
   },
   "bloomcare-cleaning": {
     "dropPages": [
       "get-a-free-quote"
-    ]
-  },
-  "bellum-creations": {
-    "dropPages": [
-      "shop"
     ],
-    "noMobile": true
+    "dropShots": [
+      "home-3"
+    ],
+    "notes": {
+      "airbnb-str-turnover-2": {
+        "title": "What's included",
+        "note": "The turnover service explained next to a checklist of what every clean includes, from linen changes to photo reports for hosts."
+      },
+      "all-services-3": {
+        "title": "Service detail",
+        "note": "The Airbnb turnover service shown with a photo, a checklist of what each clean covers and a Learn more button."
+      }
+    }
+  },
+  "curious-minds": {
+    "dropPages": [
+      "learn-more"
+    ]
   },
   "squiggle-elf": {
     "dropShots": [
-      "about-2"
-    ]
-  },
-  "curious-minds": {
-    "dropShots": [
-      "explore-learn-2"
+      "shop-4"
     ]
   },
   "olivet-consulting-group": {
     "dropShots": [
-      "services-4",
-      "careers-4",
-      "blog-2",
-      "blog-3",
-      "contact-3",
-      "contact-4"
+      "blog-4"
+    ],
+    "notes": {
+      "about-us-2": {
+        "title": "Vision and mission",
+        "note": "Vision and mission set side by side, with a numbered list of the commitments behind them."
+      }
+    }
+  },
+  "alicia-davis-hr": {
+    "dropPages": [
+      "blog"
     ]
   },
-  "ismanjon-cafe": {
+  "stock-pitch-lab": {
+    "dropPages": [
+      "schedule-a-call"
+    ],
+    "notes": {
+      "coaching-programs-2": {
+        "title": "How it works",
+        "note": "The coaching process in three steps on a dark panel, ending with a client quote and a button to book the free diagnostic."
+      }
+    }
+  },
+  "houstora-home-essentials": {
+    "rename": {
+      "secure-checkout-friendly-custo": "Contact"
+    }
+  },
+  "bloom-toddler-classes": {
     "dropShots": [
       "home-2",
-      "about-2",
-      "about-3",
+      "classes-3",
+      "faq-2",
+      "faq-3",
+      "faq-4"
+    ],
+    "notes": {
+      "find-a-class-3": {
+        "title": "Call to action",
+        "note": "Turns a missing location into a lead, pointing parents to the franchise page so they can bring Bloom to their area."
+      }
+    }
+  },
+  "student-housing-institute": {
+    "dropShots": [
       "about-4",
-      "contact-2"
-    ]
+      "programs-3"
+    ],
+    "notes": {
+      "about-2": {
+        "title": "Expertise",
+        "note": "A short team statement followed by a grid of the skills behind the business, from market analysis to property disposition."
+      }
+    }
   },
-  "sanjeevan-sandhu": {
+  "master-of-hypnosis": {
     "dropShots": [
-      "home-4"
+      "behandlungen-4"
     ]
   },
-  "finding-ways": {
+  "sage-summit-photography": {
+    "dropPages": [
+      "about-us"
+    ]
+  },
+  "private-chef-miami": {
     "dropShots": [
-      "work-3",
-      "work-4",
-      "speaking-3"
+      "kitchen-picks-3",
+      "kitchen-picks-4",
+      "menus-3",
+      "about-3"
+    ],
+    "notes": {
+      "menus-2": {
+        "title": "Sample menus",
+        "note": "Sample menus in tabs by number of courses, so clients can picture their dinner before asking for a quote."
+      },
+      "pricing-3": {
+        "title": "What's included",
+        "note": "A plain checklist of what the per-guest price covers, from menu planning to clean-up, so there are no surprises."
+      }
+    }
+  },
+  "common-ground-public-affairs": {
+    "dropShots": [
+      "industries-3"
+    ],
+    "notes": {
+      "industries-2": {
+        "title": "Industry cards",
+        "note": "Each industry gets its own card with a short summary and a list of how the firm helps, so visitors find their sector fast."
+      }
+    }
+  },
+  "relivora": {
+    "dropPages": [
+      "volg-je-bestelling",
+      "inloggen",
+      "contact"
     ]
   },
-  "jumpsocks-portal": {
-    "skip": true
+  "senzime-smart-air": {
+    "dropPages": [
+      "log-in",
+      "faq"
+    ],
+    "dropShots": [
+      "home-2"
+    ],
+    "notes": {
+      "shop-now-2": {
+        "title": "How it works",
+        "note": "Setting up the monitor shown in three simple steps, so buyers know it works out of the box."
+      }
+    }
+  },
+  "solopreneur-tools": {
+    "dropShots": [
+      "best-tools-2",
+      "best-tools-3",
+      "best-tools-4"
+    ],
+    "notes": {
+      "services-3": {
+        "title": "Service feature",
+        "note": "A bold blue band introduces the AI team service, with a side card on how Solopreneur's own AI team runs the business."
+      },
+      "about-2": {
+        "title": "Mission",
+        "note": "The mission in a short centred statement, explaining why Solopreneur was built and who it is for."
+      },
+      "about-3": {
+        "title": "Experience",
+        "note": "Four areas of experience, each with an icon and a short paragraph, showing the background behind the advice."
+      }
+    }
+  },
+  "mental-healthy-fit": {
+    "dropShots": [
+      "home-2"
+    ]
   },
   "my-yard-vault": {
+    "dropPages": [
+      "gallery"
+    ],
     "dropShots": [
-      "why-myv-3",
-      "how-it-works-4",
+      "pricing-2",
       "pricing-3",
       "pricing-4"
     ]
+  },
+  "bellum-creations": {
+    "dropPages": [
+      "shop",
+      "faq",
+      "0"
+    ],
+    "notes": {
+      "our-story-1": {
+        "title": "Header and the maker’s story",
+        "note": "A starry page header that leads straight into Dani’s own story, with her photo, a few warm paragraphs and a pull quote in her words."
+      }
+    }
+  },
+  "hawlader-law": {
+    "rename": {
+      "team": "Team",
+      "resources": "Resources"
+    },
+    "notes": {
+      "the-firm-2": {
+        "title": "Service areas",
+        "note": "The boroughs and states the firm covers, shown as a grid beside a consultation button, so visitors see straight away that it serves their area."
+      },
+      "resources-3": {
+        "title": "Newsletter signup",
+        "note": "A one-field newsletter signup, so readers can keep up with their rights without coming back to check."
+      },
+      "home-2": {
+        "title": "Practice areas",
+        "note": "Personal injury and employment set side by side, each with the cases it covers, under a ticker of real recoveries."
+      }
+    }
+  },
+  "tabi-noosa": {
+    "dropShots": [
+      "transfers-3"
+    ],
+    "notes": {
+      "about-us-2": {
+        "title": "Story and imagery",
+        "note": "The management approach in a few short paragraphs, with layered property photos and a link to the owner services."
+      }
+    }
+  },
+  "back-nine-retreat": {
+    "notes": {
+      "the-retreat-3": {
+        "title": "Amenities checklist",
+        "note": "Every amenity grouped by category in one tidy checklist, so guests can confirm what is included before they book."
+      },
+      "reviews-3": {
+        "title": "Guest reviews",
+        "note": "Guest reviews in a card grid with names, dates and star ratings, plus a link to the full list on Airbnb."
+      }
+    }
+  },
+  "opportunity-placements": {
+    "notes": {
+      "why-choose-us-3": {
+        "title": "Side-by-side comparison",
+        "note": "Traditional agencies and Opportunity Placements compared side by side, so the difference is clear in one look."
+      }
+    }
+  },
+  "ribbit-detailing": {
+    "notes": {
+      "pricing-2": {
+        "title": "What's included",
+        "note": "Interior and exterior detailing explained as two checklists, with Book and Quote buttons right underneath."
+      },
+      "home-2": {
+        "title": "How it works",
+        "note": "Booking explained as a swipeable set of step cards, from getting started to tracking the detailer on the way."
+      },
+      "home-4": {
+        "title": "Reviews and social proof",
+        "note": "A Google rating badge beside a carousel of real 5-star reviews, building trust right before visitors book."
+      },
+      "faqs-3": {
+        "title": "Next steps",
+        "note": "After the FAQs, three clear next steps (compare services, check coverage, book online) so answers turn into bookings."
+      },
+      "dallas-4": {
+        "title": "How it works",
+        "note": "Booking in Dallas explained in three numbered steps, from entering the address to confirming the date."
+      }
+    },
+    "dropShots": [
+      "gift-cards-2"
+    ]
+  },
+  "emotion-iq": {
+    "notes": {
+      "affordable-housing-4": {
+        "title": "Building standards",
+        "note": "A statement on sustainable building followed by the three standards every project meets, set on a bold purple band."
+      }
+    }
+  },
+  "renew-point": {
+    "notes": {
+      "awake-3": {
+        "title": "Framework timeline",
+        "note": "The AWAKE framework laid out as a timeline, each letter given its own block and a one-line meaning."
+      },
+      "men-s-reset-3": {
+        "title": "Programme tiers",
+        "note": "Two programme tiers shown side by side, with the recommended one highlighted and a clear join button on each."
+      }
+    }
+  },
+  "chicago-golf-lounge": {
+    "notes": {
+      "explore-monthly-memberships-2": {
+        "title": "Business packages",
+        "note": "Advertising and business-play packages introduced on a dark band, aimed at companies that want brand exposure at the lounge."
+      }
+    }
+  },
+  "ccp-stays": {
+    "notes": {
+      "about-us-2": {
+        "title": "Our story",
+        "note": "The founding story in a few short paragraphs, explaining why CCP Stays was set up and how it works for owners."
+      },
+      "service-brochure-2": {
+        "title": "Reviews and social proof",
+        "note": "Three owner testimonials with star ratings, placed in the brochure to show the service from the client’s side."
+      }
+    }
+  },
+  "apex-luxury-car-rental": {
+    "notes": {
+      "memberships-2": {
+        "title": "Membership tiers",
+        "note": "Silver and Gold memberships side by side, with the popular tier highlighted and an apply button on each."
+      }
+    }
+  },
+  "crossfit-strength-base": {
+    "notes": {
+      "home-2": {
+        "title": "Story and imagery",
+        "note": "A short intro to the gym with two highlight cards, a photo of real members and a button to meet the new gym."
+      }
+    }
+  },
+  "sanjeevan-sandhu": {
+    "notes": {
+      "home-3": {
+        "title": "Photo carousel",
+        "note": "A photo carousel of the teams and players Sanjeevan works with, showing the work in real settings."
+      }
+    }
+  },
+  "the-points-law-firm": {
+    "notes": {
+      "home-2": {
+        "title": "Story and imagery",
+        "note": "The firm’s approach in a short block of text with layered courtroom photos and a free case review button."
+      },
+      "criminal-defense-2": {
+        "title": "Story and imagery",
+        "note": "The criminal defence approach explained beside a strong image, with a free case review button to act on it."
+      }
+    }
+  },
+  "standard-mechanical-insulation": {
+    "notes": {
+      "home-2": {
+        "title": "Service carousel",
+        "note": "Insulation services in a sliding carousel, each with a photo, a short summary and its own button, under a strip of three key promises."
+      }
+    }
+  },
+  "finding-ways": {
+    "notes": {
+      "home-4": {
+        "title": "Reviews and social proof",
+        "note": "Audience feedback from Brian’s keynotes in quote cards, showing the impact of his talks in other people’s words."
+      }
+    }
   }
 }

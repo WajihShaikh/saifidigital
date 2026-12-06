@@ -62,38 +62,50 @@ export function PageGallery({ pages, name, host }: { pages: SitePage[]; name: st
           transition={{ duration: 0.5, ease: EASE }}
           className="mt-8 grid gap-8 lg:grid-cols-[1fr_300px] lg:gap-10"
         >
-          {/* Desktop: the page's sections, stacked in one browser window */}
+          {/* Desktop: each section of the page, with what we built in it */}
           <div className="min-w-0">
             <p className="mb-3 flex items-center gap-2 text-xs text-muted-foreground">
-              <Monitor className="size-4" /> Desktop · {page.shots.length} sections
+              <Monitor className="size-4" /> Desktop · {page.shots.length} {page.shots.length === 1 ? "section" : "sections"}
             </p>
-            <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#141416] shadow-[0_50px_120px_-40px_rgba(0,0,0,0.9)]">
-              <div className="flex h-9 items-center gap-3 border-b border-white/[0.06] px-3.5">
-                <span className="flex gap-1.5">
-                  <i className="size-2.5 rounded-full bg-[#ff5f57]/70" />
-                  <i className="size-2.5 rounded-full bg-[#febc2e]/70" />
-                  <i className="size-2.5 rounded-full bg-[#28c840]/70" />
-                </span>
-                <span className="mx-auto flex h-5 max-w-[70%] items-center truncate rounded-md bg-white/[0.05] px-3 font-mono text-[10px] text-muted-foreground">
-                  {path}
-                </span>
-                <span className="w-[42px]" />
-              </div>
-              <div className="flex flex-col">
-                {page.shots.map((s, i) => (
-                  <div key={s.src} className="relative">
-                    <Image
-                      src={s.src}
-                      alt={`${name}, ${page.name} page, section ${i + 1}`}
-                      width={s.w}
-                      height={s.h}
-                      sizes="(min-width: 1024px) 60vw, 100vw"
-                      className="block h-auto w-full"
-                    />
-                    {i > 0 && <span aria-hidden className="absolute inset-x-0 top-0 h-px bg-black/20" />}
-                  </div>
-                ))}
-              </div>
+            <div className="flex flex-col gap-6 sm:gap-8">
+              {page.shots.map((s, i) => (
+                <figure
+                  key={s.src}
+                  id={`${page.key}-section-${i + 1}`}
+                  className="scroll-mt-28 overflow-hidden rounded-2xl border border-white/10 bg-[#141416] shadow-[0_50px_120px_-40px_rgba(0,0,0,0.9)]"
+                >
+                  {i === 0 && (
+                    <div className="flex h-9 items-center gap-3 border-b border-white/[0.06] px-3.5">
+                      <span className="flex gap-1.5">
+                        <i className="size-2.5 rounded-full bg-[#ff5f57]/70" />
+                        <i className="size-2.5 rounded-full bg-[#febc2e]/70" />
+                        <i className="size-2.5 rounded-full bg-[#28c840]/70" />
+                      </span>
+                      <span className="mx-auto flex h-5 max-w-[70%] items-center truncate rounded-md bg-white/[0.05] px-3 font-mono text-[10px] text-muted-foreground">
+                        {path}
+                      </span>
+                      <span className="w-[42px]" />
+                    </div>
+                  )}
+                  <Image
+                    src={s.src}
+                    alt={`${name}, ${page.name} page: ${s.title ?? `section ${i + 1}`}`}
+                    width={s.w}
+                    height={s.h}
+                    sizes="(min-width: 1024px) 60vw, 100vw"
+                    className="block h-auto w-full"
+                  />
+                  {(s.title || s.note) && (
+                    <figcaption className="flex gap-4 border-t border-white/[0.06] p-5 sm:gap-6 sm:p-6">
+                      <span className="font-mono text-xs leading-6 text-primary">{String(i + 1).padStart(2, "0")}</span>
+                      <span className="min-w-0">
+                        {s.title && <span className="block font-semibold">{s.title}</span>}
+                        {s.note && <span className="mt-1.5 block text-sm leading-relaxed text-muted-foreground">{s.note}</span>}
+                      </span>
+                    </figcaption>
+                  )}
+                </figure>
+              ))}
             </div>
           </div>
 
@@ -115,6 +127,21 @@ export function PageGallery({ pages, name, host }: { pages: SitePage[]; name: st
             <div className="mt-6 rounded-2xl border border-white/[0.07] bg-card p-5">
               <p className="text-[11px] tracking-[0.14em] text-muted-foreground uppercase">Page {String(active + 1).padStart(2, "0")} of {String(pages.length).padStart(2, "0")}</p>
               <p className="mt-2 text-lg font-semibold">{page.name}</p>
+              {page.shots.some((s) => s.title) && (
+                <ol className="mt-4 space-y-1 border-t border-white/[0.06] pt-4">
+                  {page.shots.map((s, i) => (
+                    <li key={s.src}>
+                      <a
+                        href={`#${page.key}-section-${i + 1}`}
+                        className="flex gap-3 rounded-lg py-1 text-sm text-foreground/75 transition-colors hover:text-foreground"
+                      >
+                        <span className="font-mono text-[11px] leading-5 text-primary">{String(i + 1).padStart(2, "0")}</span>
+                        {s.title ?? `Section ${i + 1}`}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              )}
               <a
                 href={page.url}
                 target="_blank"

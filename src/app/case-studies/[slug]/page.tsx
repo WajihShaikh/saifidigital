@@ -349,7 +349,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
           <SectionHeading
             eyebrow="05 · Page by page"
             title={[`${sitePages.length} pages,`, { em: "section by section." }]}
-            description={`Real screenshots of the live ${project.name} site. Pick a page to see its key sections on desktop and the same page on a phone.`}
+            description={`Real screenshots of the live ${project.name} site. Pick a page to see its key sections, what we built in each one, and the same page on a phone.`}
             className="mb-12"
           />
           <PageGallery pages={sitePages} name={project.name} host={host} />
