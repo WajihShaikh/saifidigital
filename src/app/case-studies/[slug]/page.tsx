@@ -44,6 +44,19 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
   const cs = getCaseStudy(project);
   const media = getMedia(slug);
   const sitePages = getSitePages(slug);
+  // Prefer the full-height home page phone capture from the page tour; it matches the frame exactly.
+  const heroPhone = sitePages[0]?.mobile ?? media.mobile;
+  // The tour walks through every section of the live home page, each a full screenshot with its own title
+  // and note. The older fixed-size tour captures are only used for a site with no page capture.
+  const homeShots = sitePages[0]?.shots ?? [];
+  const tour = homeShots.length
+    ? { steps: homeShots.map((sh, i) => ({ title: sh.title ?? `Section ${i + 1}`, body: sh.note ?? "", kind: sh.kind })), shots: homeShots.map(({ src, w, h }) => ({ src, w, h })) }
+    : media.tour?.length
+      ? { steps: cs.tour, shots: media.tour.map((src) => ({ src, w: 1280, h: 720 })) }
+      : { steps: cs.tour, shots: undefined };
+  const firstShot = sitePages[0]?.shots[0];
+  const heroShot = firstShot?.src ?? media.tour?.[0];
+  const heroSize = firstShot ? { w: firstShot.w, h: firstShot.h } : media.tour?.[0] ? { w: 1280, h: 720 } : undefined;
   const { next } = getAdjacentProjects(slug);
   const related = getRelatedProjects(project);
   const service = services.find((s) => s.platforms.includes(project.platform));
@@ -218,7 +231,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
               <dl className="mt-10 grid grid-cols-3 divide-x divide-white/[0.07] rounded-2xl border border-white/[0.07] bg-card">
                 {[
                   { label: "Deliverables", value: String(cs.built.length) },
-                  { label: "Key sections", value: String(cs.tour.length) },
+                  { label: "Key sections", value: String(tour.steps.length) },
                   { label: "Services", value: String(project.services.length) },
                 ].map((f) => (
                   <div key={f.label} className="p-5">
@@ -233,16 +246,16 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
           <Reveal delay={0.15} className="lg:sticky lg:top-28 lg:self-start lg:pt-24">
             <div className="relative pb-10 lg:pb-16">
               <div aria-hidden className="absolute inset-10 rounded-full bg-primary/15 blur-[90px]" />
-              {media.tour?.[0] ? (
-                <BrowserFrame src={media.tour[0]} alt={`${project.name} home page`} url={host} className="relative" />
+              {heroShot ? (
+                <BrowserFrame src={heroShot} size={heroSize} alt={`${project.name} home page`} url={host} className="relative" />
               ) : (
-                <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 shadow-[0_50px_120px_-40px_rgba(0,0,0,0.9)]">
+                <div className="relative aspect-[1672/941] overflow-hidden rounded-3xl border border-white/10 shadow-[0_50px_120px_-40px_rgba(0,0,0,0.9)]">
                   <Image src={project.image} alt={`${project.name} on desktop and mobile`} fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
                 </div>
               )}
-              {media.mobile && media.tour?.[0] && (
+              {heroPhone && heroShot && (
                 <div className="absolute -bottom-2 -left-4 hidden sm:block lg:-left-10">
-                  <PhoneFrame src={media.mobile} alt={`${project.name} on a phone`} className="w-[150px] rounded-[30px] p-[6px] [&>div]:rounded-[25px]" />
+                  <PhoneFrame src={heroPhone} alt={`${project.name} on a phone`} className="w-[150px] rounded-[30px] p-[6px] [&>div]:rounded-[25px]" />
                 </div>
               )}
               <div className="absolute right-4 -bottom-2 flex items-center gap-3 rounded-2xl border border-white/10 bg-[#141416]/90 px-4 py-3 shadow-2xl backdrop-blur lg:-right-6">
@@ -335,10 +348,10 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
           <SectionHeading
             eyebrow="04 · Inside the site"
             title={["A tour of", { em: "what we built." }]}
-            description={media.tour ? "Real screenshots of the live site, section by section." : "The key sections of the design, one at a time."}
+            description={tour.shots ? "Real screenshots of the live site, section by section." : "The key sections of the design, one at a time."}
           />
           <div className="mt-12 lg:mt-0">
-            <TourScroller steps={cs.tour} shots={media.tour} mockup={project.image} host={host} name={project.name} />
+            <TourScroller steps={tour.steps} shots={tour.shots} mockup={project.image} host={host} name={project.name} />
           </div>
         </div>
       </section>
@@ -348,8 +361,12 @@ export default async function CaseStudyPage({ params }: PageProps<"/case-studies
         <section id="pages" className="container-x scroll-mt-24 py-24 sm:py-32">
           <SectionHeading
             eyebrow="05 · Page by page"
-            title={[`${sitePages.length} pages,`, { em: "section by section." }]}
-            description={`Real screenshots of the live ${project.name} site. Pick a page to see its key sections, what we built in each one, and the same page on a phone.`}
+            title={[sitePages.length === 1 ? "One page," : `${sitePages.length} pages,`, { em: "section by section." }]}
+            description={
+              sitePages.length === 1
+                ? `Real screenshots of the live ${project.name} site: what we built on the page, and the same page on a phone.`
+                : `Real screenshots of the live ${project.name} site. Pick a page to see its key sections, what we built in each one, and the same page on a phone.`
+            }
             className="mb-12"
           />
           <PageGallery pages={sitePages} name={project.name} host={host} />

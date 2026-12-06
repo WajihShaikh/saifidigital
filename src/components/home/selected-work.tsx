@@ -32,7 +32,7 @@ export function SelectedWork() {
                 href={`/case-studies/${p.slug}`}
                 className="group block overflow-hidden rounded-[28px] border border-white/[0.08] bg-card transition-colors duration-500 hover:border-primary/40"
               >
-                <div className="relative aspect-[16/10] overflow-hidden bg-[#0e0e10]">
+                <div className="relative aspect-[1672/941] overflow-hidden bg-[#0e0e10]">
                   <Image
                     src={p.image}
                     alt={`${p.name} website`}

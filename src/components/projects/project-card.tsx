@@ -37,7 +37,7 @@ export function ProjectCard({ project, className, size = "default", priority }: 
       }}
     >
       <div className="relative overflow-hidden rounded-2xl border border-white/[0.07] bg-card ring-primary/60 transition-shadow group-focus-visible:ring-2">
-        <div className={cn("relative overflow-hidden", size === "large" ? "aspect-[16/10]" : "aspect-[1672/1050]")}>
+        <div className="relative aspect-[1672/941] overflow-hidden">
           <Image
             src={project.image}
             alt={`${project.name} website`}
@@ -68,7 +68,8 @@ export function ProjectCard({ project, className, size = "default", priority }: 
         </AnimatePresence>
       </div>
       <div className="mt-4 flex items-start justify-between gap-4 px-1">
-        <div className="min-w-0">
+        {/* w-0 + flex-1: the truncated summary never widens the card past its grid column */}
+        <div className="w-0 min-w-0 flex-1">
           <h3 className={cn("font-semibold tracking-tight", size === "large" ? "text-2xl" : "text-lg")}>{project.name}</h3>
           <p className="mt-1 truncate text-sm text-muted-foreground">{project.summary}</p>
         </div>

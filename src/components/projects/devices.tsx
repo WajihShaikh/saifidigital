@@ -76,7 +76,8 @@ export function PhoneFrame({ src, alt, scroll, className, priority }: PhoneProps
         {scroll ? (
           <AutoScroll src={src} alt={alt} sizes="300px" speed={60} />
         ) : (
-          <Image src={src} alt={alt} fill sizes="300px" priority={priority} className="object-cover object-top" />
+          // Full width, anchored to the top: a capture never loses its sides to the frame.
+          <Image src={src} alt={alt} width={390} height={844} sizes="300px" priority={priority} className="absolute inset-x-0 top-0 h-auto w-full" />
         )}
         <div className="pointer-events-none absolute top-2.5 left-1/2 h-[22px] w-[84px] -translate-x-1/2 rounded-full bg-black" />
       </div>

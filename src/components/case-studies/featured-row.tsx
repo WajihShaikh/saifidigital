@@ -18,9 +18,9 @@ export function FeaturedRow({ project, index }: { project: Project; index: numbe
 
   return (
     <Link ref={ref} href={`/case-studies/${project.slug}`} className="group grid items-center gap-10 py-16 lg:grid-cols-2 lg:gap-20 lg:py-24">
-      <motion.div style={{ clipPath: clip }} className={`relative aspect-[4/3] overflow-hidden bg-[#121214] ${flip ? "lg:order-2" : ""}`}>
+      <motion.div style={{ clipPath: clip }} className={`relative aspect-[16/11] overflow-hidden bg-[#121214] ${flip ? "lg:order-2" : ""}`}>
         <div className="absolute inset-0 bg-[radial-gradient(70%_70%_at_50%_30%,rgba(245,184,0,0.2),transparent)]" />
-        <motion.div style={{ y }} className="absolute inset-x-[7%] top-[10%] bottom-[-10%] overflow-hidden rounded-t-xl border border-white/10 shadow-2xl">
+        <motion.div style={{ y }} className="absolute inset-x-[6%] top-[12%] aspect-[1672/941] overflow-hidden rounded-xl border border-white/10 shadow-2xl">
           <Image
             src={project.image}
             alt={`${project.name} website`}

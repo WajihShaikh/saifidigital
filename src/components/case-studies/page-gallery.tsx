@@ -99,6 +99,9 @@ export function PageGallery({ pages, name, host }: { pages: SitePage[]; name: st
                     <figcaption className="flex gap-4 border-t border-white/[0.06] p-5 sm:gap-6 sm:p-6">
                       <span className="font-mono text-xs leading-6 text-primary">{String(i + 1).padStart(2, "0")}</span>
                       <span className="min-w-0">
+                        {s.kind && s.kind !== s.title && (
+                          <span className="mb-1 block text-[11px] tracking-[0.14em] text-muted-foreground uppercase">{s.kind}</span>
+                        )}
                         {s.title && <span className="block font-semibold">{s.title}</span>}
                         {s.note && <span className="mt-1.5 block text-sm leading-relaxed text-muted-foreground">{s.note}</span>}
                       </span>

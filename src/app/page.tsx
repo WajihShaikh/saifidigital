@@ -6,6 +6,7 @@ import { WhyUs } from "@/components/home/why-us";
 import { ProcessSteps } from "@/components/home/process-steps";
 import { SelectedWork } from "@/components/home/selected-work";
 import { Testimonials } from "@/components/home/testimonials";
+import { CompanyProof } from "@/components/home/company-proof";
 import { HomeFaq } from "@/components/home/home-faq";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { CtaLink } from "@/components/shared/cta-link";
@@ -46,6 +47,7 @@ export default function HomePage() {
       </section>
 
       <SelectedWork />
+      <CompanyProof />
       <Testimonials />
 
       <section className="container-x py-24 sm:py-32">

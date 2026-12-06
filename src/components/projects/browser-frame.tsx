@@ -9,10 +9,12 @@ type BrowserFrameProps = {
   imageClassName?: string;
   priority?: boolean;
   sizes?: string;
+  /** The screenshot's own size. When given, it is shown whole at its own shape instead of in a fixed window. */
+  size?: { w: number; h: number };
 };
 
 /** A minimal browser window used to present website screenshots. */
-export function BrowserFrame({ src, alt, url, className, imageClassName, priority, sizes = "(min-width: 1024px) 60vw, 100vw" }: BrowserFrameProps) {
+export function BrowserFrame({ src, alt, url, className, imageClassName, priority, sizes = "(min-width: 1024px) 60vw, 100vw", size }: BrowserFrameProps) {
   return (
     <div
       className={cn(
@@ -31,9 +33,13 @@ export function BrowserFrame({ src, alt, url, className, imageClassName, priorit
         </span>
         <span className="w-[42px]" />
       </div>
-      <div className="relative aspect-[1672/941] overflow-hidden">
-        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className={cn("object-cover object-top", imageClassName)} />
-      </div>
+      {size ? (
+        <Image src={src} alt={alt} width={size.w} height={size.h} sizes={sizes} priority={priority} className={cn("block h-auto w-full", imageClassName)} />
+      ) : (
+        <div className="relative aspect-[1672/941] overflow-hidden">
+          <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className={cn("object-cover object-top", imageClassName)} />
+        </div>
+      )}
     </div>
   );
 }

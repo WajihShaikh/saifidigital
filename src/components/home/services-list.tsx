@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 
 const rows = services.map((s) => {
   const list = projects.filter((p) => (s.platforms as string[]).includes(p.platform));
-  return { ...s, brand: platformBrand(s.platforms[0])!, showcase: list[0], count: list.length };
+  return { ...s, brand: platformBrand(s.platforms[0])!, showcase: list[0], more: list.slice(1, 4), count: list.length };
 });
 
 /** Service rows on the left, a live preview of matching work on the right. */
@@ -91,36 +91,59 @@ export function ServicesList() {
 
       <div className="relative hidden lg:block">
         <div className="sticky top-32">
-          <div className="relative aspect-[4/3.4] overflow-hidden rounded-[28px] border border-white/[0.08] bg-[#0f0f11]">
-            <AnimatePresence mode="popLayout" initial={false}>
-              <motion.div
-                key={current.slug}
-                initial={{ opacity: 0, scale: 1.04 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.98 }}
-                transition={{ duration: 0.7, ease: EASE }}
-                className="absolute inset-0"
-              >
-                <div
-                  className="absolute inset-0"
-                  style={{ background: `radial-gradient(70% 60% at 70% 20%, ${brandColor(current.brand)}33, transparent 70%)` }}
-                />
-                {current.showcase && (
-                  <Image src={current.showcase.image} alt={`${current.showcase.name} website`} fill sizes="45vw" className="object-cover" />
-                )}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0f0f11] via-[#0f0f11]/20 to-transparent" />
-              </motion.div>
-            </AnimatePresence>
-            <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-7">
-              <div>
-                <p className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">Recent {current.platforms.join(" / ")} work</p>
-                <p className="mt-1 text-xl font-semibold">{current.showcase?.name}</p>
-              </div>
-              <span className="rounded-full border border-white/15 bg-black/40 px-4 py-2 text-sm backdrop-blur">
-                <span className="font-semibold text-primary">{current.count}</span> case studies
-              </span>
-            </div>
-          </div>
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.div
+              key={current.slug}
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.45, ease: EASE }}
+            >
+              {current.showcase && (
+                <Link
+                  href={`/case-studies/${current.showcase.slug}`}
+                  className="group block overflow-hidden rounded-[28px] border border-white/[0.08] bg-[#0f0f11] transition-colors duration-500 hover:border-primary/40"
+                >
+                  <div className="relative aspect-[1672/941] overflow-hidden">
+                    <div
+                      className="absolute inset-0"
+                      style={{ background: `radial-gradient(70% 60% at 70% 20%, ${brandColor(current.brand)}33, transparent 70%)` }}
+                    />
+                    <Image
+                      src={current.showcase.image}
+                      alt={`${current.showcase.name} website`}
+                      fill
+                      sizes="45vw"
+                      className="object-cover transition-transform duration-[1.4s] ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="flex items-center justify-between gap-4 px-6 py-5">
+                    <div className="min-w-0">
+                      <p className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">Recent {current.platforms.join(" / ")} work</p>
+                      <p className="mt-1 truncate text-lg font-semibold">{current.showcase.name}</p>
+                    </div>
+                    <span className="shrink-0 rounded-full border border-white/15 px-4 py-2 text-sm">
+                      <span className="font-semibold text-primary">{current.count}</span> case studies
+                    </span>
+                  </div>
+                </Link>
+              )}
+              {current.more.length > 0 && (
+                <ul className="mt-4 grid grid-cols-3 gap-3">
+                  {current.more.map((p) => (
+                    <li key={p.slug}>
+                      <Link href={`/case-studies/${p.slug}`} className="group block">
+                        <span className="relative block aspect-[1672/941] overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0f0f11] transition-colors duration-500 group-hover:border-primary/40">
+                          <Image src={p.image} alt={`${p.name} website`} fill sizes="15vw" className="object-cover" />
+                        </span>
+                        <span className="mt-2 block truncate text-sm text-foreground/75 transition-colors group-hover:text-foreground">{p.name}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </motion.div>
+          </AnimatePresence>
         </div>
       </div>
     </div>

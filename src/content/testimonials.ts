@@ -6,7 +6,7 @@ export type Testimonial = {
   country: string;
   platform: string;
   duration: string;
-  /** Short line shown in the featured slot. */
+  /** A short line from the quote itself, shown large in the carousel. */
   highlight?: string;
 };
 
@@ -37,6 +37,7 @@ export const testimonials: Testimonial[] = [
     country: "United States",
     platform: "Squarespace",
     duration: "13 days",
+    highlight: "Abdul truly brought that vision to life.",
     quote:
       "Abdul has been absolutely incredible to work with! As the owner of Kidz Play STL, a luxury children’s event and experience company, I had a very specific vision for my new website. I wanted something sophisticated, modern, elevated, and unlike anything else in my industry, and Abdul truly brought that vision to life. … his attention to detail, patience, and professionalism have been exceptional.",
   },
@@ -45,6 +46,7 @@ export const testimonials: Testimonial[] = [
     country: "United States",
     platform: "Squarespace",
     duration: "3 weeks",
+    highlight: "Abdul exceeded my expectations.",
     quote:
       "Working with Abdul was an extremely positive experience. I had a website and I wanted to improve the quality, professionalism and overall tone of the site. Abdul exceeded my expectations. He took the website and made it a quality that I am proud to share with my clients and potential clients. … He is prompt and made delivery when he said he would. 10/10.",
   },
@@ -53,6 +55,7 @@ export const testimonials: Testimonial[] = [
     country: "Australia",
     platform: "Squarespace",
     duration: "2 weeks",
+    highlight: "We will use Abdul again and will be referring him to our other businesses.",
     quote:
       "We used Abdul to re model our website, he was exceptionally professional and met our companies requirements. He has a great understanding of what our company was looking for in a website and he captured the feel we where after. We will use Abdul again and will be referring him to our other businesses who need professional work completed.",
   },
@@ -61,6 +64,7 @@ export const testimonials: Testimonial[] = [
     country: "France",
     platform: "Squarespace",
     duration: "6 weeks",
+    highlight: "It stands out from the generic template where you just replace pictures and text.",
     quote:
       "I used to build my own website but I really needed a professional look this time. And this is exactly what I got. my project was complex but everything had been tailored to my brand identity. It stands out from the generic template where you just replace pictures and text. … He went above and beyond to satisfy my requests …",
   },

@@ -22,7 +22,7 @@ export function HeroCollage() {
               <i className="size-1.5 rounded-full bg-white/20" />
               <i className="size-1.5 rounded-full bg-white/20" />
             </div>
-            <div className="relative aspect-[16/10]">
+            <div className="relative aspect-[1672/941]">
               <Image src={p.image} alt="" fill sizes="300px" className="object-cover object-top" />
             </div>
           </div>

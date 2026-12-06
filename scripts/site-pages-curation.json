@@ -34,28 +34,39 @@
       "get-a-free-quote"
     ],
     "dropShots": [
-      "home-3"
+      "home-4"
     ],
     "notes": {
       "airbnb-str-turnover-2": {
-        "title": "What's included",
         "note": "The turnover service explained next to a checklist of what every clean includes, from linen changes to photo reports for hosts."
       },
       "all-services-3": {
-        "title": "Service detail",
         "note": "The Airbnb turnover service shown with a photo, a checklist of what each clean covers and a Learn more button."
+      },
+      "home-6": {
+        "title": "Clean homes. Cleaner conscience"
       }
     }
   },
   "curious-minds": {
     "dropPages": [
       "learn-more"
-    ]
+    ],
+    "dropShots": [
+      "home-3",
+      "home-4",
+      "home-6",
+      "home-7"
+    ],
+    "notes": {
+      "home-5": {
+        "title": "Our books",
+        "note": "The book range as a row of cover cards on the brand blue, each with its age band, a one-line hook and Buy now and Learn more buttons."
+      }
+    }
   },
   "squiggle-elf": {
-    "dropShots": [
-      "shop-4"
-    ]
+    "dropShots": []
   },
   "olivet-consulting-group": {
     "dropShots": [
@@ -71,6 +82,12 @@
   "alicia-davis-hr": {
     "dropPages": [
       "blog"
+    ],
+    "dropShots": [
+      "blog-2",
+      "blog-3",
+      "blog-4",
+      "blog-5"
     ]
   },
   "stock-pitch-lab": {
@@ -79,28 +96,51 @@
     ],
     "notes": {
       "coaching-programs-2": {
-        "title": "How it works",
         "note": "The coaching process in three steps on a dark panel, ending with a client quote and a button to book the free diagnostic."
+      },
+      "coaching-programs-4": {
+        "title": "Five principles behind the method",
+        "note": "The thinking behind the coaching set out as five numbered principles, each tied to how portfolio managers actually judge a pitch."
+      },
+      "coaching-programs-8": {
+        "title": "What clients say",
+        "note": "Quotes from analysts who landed roles after the coaching, set as large pull quotes so the results speak for themselves."
+      },
+      "schedule-a-call-1": {
+        "title": "Book a diagnostic call",
+        "note": "An embedded calendar for the free 30-minute call, so visitors can pick a time without leaving the site."
       }
     }
   },
   "houstora-home-essentials": {
     "rename": {
       "secure-checkout-friendly-custo": "Contact"
-    }
+    },
+    "notes": {}
   },
   "bloom-toddler-classes": {
     "dropShots": [
-      "home-2",
-      "classes-3",
+      "home-3",
+      "classes-4",
       "faq-2",
+      "faq-8",
+      "faq-9",
+      "home-5",
+      "home-10",
+      "classes-3",
+      "classes-7",
       "faq-3",
-      "faq-4"
+      "faq-4",
+      "faq-5",
+      "faq-6",
+      "faq-7"
     ],
     "notes": {
       "find-a-class-3": {
-        "title": "Call to action",
         "note": "Turns a missing location into a lead, pointing parents to the franchise page so they can bring Bloom to their area."
+      },
+      "find-a-class-2": {
+        "title": "What families say about Bloom"
       }
     }
   },
@@ -118,20 +158,51 @@
   },
   "master-of-hypnosis": {
     "dropShots": [
-      "behandlungen-4"
-    ]
+      "ber-mich-6"
+    ],
+    "notes": {
+      "ber-mich-5": {
+        "title": "Training by academy",
+        "note": "Every qualification grouped by the academy that awarded it, in tidy cards with ticked course lists."
+      }
+    }
   },
   "sage-summit-photography": {
     "dropPages": [
       "about-us"
-    ]
+    ],
+    "dropShots": [
+      "about-us-1",
+      "about-us-2",
+      "our-work-2",
+      "our-work-3",
+      "our-work-4"
+    ],
+    "notes": {
+      "how-media-day-works-3": {
+        "title": "Four steps to a media day",
+        "note": "Booking, promotion, the shoot and the free school poster set out as four numbered cards, so school owners see the whole process at once."
+      },
+      "how-media-day-works-7": {
+        "title": "FAQ for students and parents"
+      }
+    }
   },
   "private-chef-miami": {
     "dropShots": [
-      "kitchen-picks-3",
-      "kitchen-picks-4",
+      "kitchen-picks-7",
+      "kitchen-picks-12",
       "menus-3",
-      "about-3"
+      "about-3",
+      "kitchen-picks-4",
+      "kitchen-picks-5",
+      "kitchen-picks-6",
+      "kitchen-picks-8",
+      "kitchen-picks-10",
+      "kitchen-picks-11",
+      "kitchen-picks-14",
+      "kitchen-picks-15",
+      "pricing-6"
     ],
     "notes": {
       "menus-2": {
@@ -139,19 +210,32 @@
         "note": "Sample menus in tabs by number of courses, so clients can picture their dinner before asking for a quote."
       },
       "pricing-3": {
-        "title": "What's included",
         "note": "A plain checklist of what the per-guest price covers, from menu planning to clean-up, so there are no surprises."
+      },
+      "home-4": {
+        "title": "Check availability",
+        "note": "A booking enquiry form over a full-bleed dinner photo, asking for the date, guests, service and budget up front so every quote starts informed."
+      },
+      "reviews-3": {
+        "title": "Client reviews",
+        "note": "A wall of real client reviews in an even grid, so visitors can skim dozens of experiences in seconds."
+      },
+      "about-2": {
+        "title": "In the kitchen",
+        "note": "A full-width photo of Chef Collin at work, giving the About page a real face before the details."
       }
     }
   },
   "common-ground-public-affairs": {
-    "dropShots": [
-      "industries-3"
-    ],
+    "dropShots": [],
     "notes": {
       "industries-2": {
         "title": "Industry cards",
         "note": "Each industry gets its own card with a short summary and a list of how the firm helps, so visitors find their sector fast."
+      },
+      "industries-3": {
+        "title": "Strategic support across key sectors, part 2",
+        "kind": "Service cards"
       }
     }
   },
@@ -160,7 +244,16 @@
       "volg-je-bestelling",
       "inloggen",
       "contact"
-    ]
+    ],
+    "dropShots": [
+      "inloggen-1",
+      "volg-je-bestelling-1"
+    ],
+    "notes": {
+      "home-2": {
+        "title": "Best sellers"
+      }
+    }
   },
   "senzime-smart-air": {
     "dropPages": [
@@ -168,23 +261,35 @@
       "faq"
     ],
     "dropShots": [
-      "home-2"
+      "home-7",
+      "log-in-1",
+      "home-4",
+      "shop-now-10",
+      "shop-now-11"
     ],
     "notes": {
-      "shop-now-2": {
-        "title": "How it works",
+      "shop-now-4": {
         "note": "Setting up the monitor shown in three simple steps, so buyers know it works out of the box."
+      },
+      "home-9": {
+        "title": "Made for every space"
       }
     }
   },
   "solopreneur-tools": {
     "dropShots": [
+      "best-tools-5",
+      "best-tools-7",
+      "best-tools-9",
+      "home-7",
       "best-tools-2",
       "best-tools-3",
-      "best-tools-4"
+      "best-tools-4",
+      "best-tools-6",
+      "best-tools-8"
     ],
     "notes": {
-      "services-3": {
+      "services-4": {
         "title": "Service feature",
         "note": "A bold blue band introduces the AI team service, with a side card on how Solopreneur's own AI team runs the business."
       },
@@ -195,23 +300,38 @@
       "about-3": {
         "title": "Experience",
         "note": "Four areas of experience, each with an icon and a short paragraph, showing the background behind the advice."
+      },
+      "partnerships-2": {
+        "title": "50+ brand partnerships"
       }
     }
   },
   "mental-healthy-fit": {
-    "dropShots": [
-      "home-2"
-    ]
+    "dropShots": []
   },
   "my-yard-vault": {
     "dropPages": [
       "gallery"
     ],
     "dropShots": [
-      "pricing-2",
-      "pricing-3",
-      "pricing-4"
-    ]
+      "home-9",
+      "gallery-1",
+      "gallery-2"
+    ],
+    "notes": {
+      "home-2": {
+        "title": "What our customers are saying"
+      },
+      "pricing-3": {
+        "title": "Installation"
+      },
+      "pricing-4": {
+        "title": "Site preparation"
+      },
+      "pricing-5": {
+        "title": "Delivery"
+      }
+    }
   },
   "bellum-creations": {
     "dropPages": [
@@ -224,7 +344,10 @@
         "title": "Header and the maker’s story",
         "note": "A starry page header that leads straight into Dani’s own story, with her photo, a few warm paragraphs and a pull quote in her words."
       }
-    }
+    },
+    "dropShots": [
+      "home-3"
+    ]
   },
   "hawlader-law": {
     "rename": {
@@ -232,7 +355,7 @@
       "resources": "Resources"
     },
     "notes": {
-      "the-firm-2": {
+      "the-firm-3": {
         "title": "Service areas",
         "note": "The boroughs and states the firm covers, shown as a grid beside a consultation button, so visitors see straight away that it serves their area."
       },
@@ -242,17 +365,20 @@
       },
       "home-2": {
         "title": "Practice areas",
-        "note": "Personal injury and employment set side by side, each with the cases it covers, under a ticker of real recoveries."
+        "note": "Personal injury and employment set side by side, each with the cases it covers, under a ticker of real recoveries.",
+        "kind": "Service cards"
+      },
+      "home-7": {
+        "kind": "Team"
       }
     }
   },
   "tabi-noosa": {
     "dropShots": [
-      "transfers-3"
+      "gallery-2"
     ],
     "notes": {
       "about-us-2": {
-        "title": "Story and imagery",
         "note": "The management approach in a few short paragraphs, with layered property photos and a link to the owner services."
       }
     }
@@ -263,9 +389,13 @@
         "title": "Amenities checklist",
         "note": "Every amenity grouped by category in one tidy checklist, so guests can confirm what is included before they book."
       },
-      "reviews-3": {
+      "reviews-2": {
         "title": "Guest reviews",
-        "note": "Guest reviews in a card grid with names, dates and star ratings, plus a link to the full list on Airbnb."
+        "note": "Six real Airbnb reviews in a calm card grid, each with the guest's town and stay date, and a link to all 40+ reviews."
+      },
+      "the-retreat-2": {
+        "title": "Room details",
+        "note": "A sliding gallery of every bedroom, each card with its beds, guests and bathroom, and a Check availability button underneath."
       }
     }
   },
@@ -279,25 +409,106 @@
   },
   "ribbit-detailing": {
     "notes": {
-      "pricing-2": {
-        "title": "What's included",
-        "note": "Interior and exterior detailing explained as two checklists, with Book and Quote buttons right underneath."
+      "pricing-3": {
+        "note": "Interior and exterior detailing explained as two checklists, with Book and Quote buttons right underneath.",
+        "title": "Detailing explained"
       },
-      "home-2": {
-        "title": "How it works",
-        "note": "Booking explained as a swipeable set of step cards, from getting started to tracking the detailer on the way."
+      "home-3": {
+        "note": "Booking explained as a swipeable set of step cards, from getting started to tracking the detailer on the way.",
+        "title": "How to book a detail"
       },
-      "home-4": {
-        "title": "Reviews and social proof",
-        "note": "A Google rating badge beside a carousel of real 5-star reviews, building trust right before visitors book."
+      "home-5": {
+        "note": "A Google rating badge beside a carousel of real 5-star reviews, building trust right before visitors book.",
+        "title": "5-star service"
       },
       "faqs-3": {
-        "title": "Next steps",
-        "note": "After the FAQs, three clear next steps (compare services, check coverage, book online) so answers turn into bookings."
+        "note": "After the FAQs, three clear next steps (compare services, check coverage, book online) so answers turn into bookings.",
+        "title": "Move from answers to the next step"
+      },
+      "dallas-5": {
+        "note": "Booking in Dallas explained in three numbered steps, from entering the address to confirming the date.",
+        "title": "From your address to a booking in three steps"
+      },
+      "home-1": {
+        "title": "We hop. You shine."
+      },
+      "home-2": {
+        "title": "Explore RIBBIT"
+      },
+      "home-4": {
+        "title": "Serving North Dallas"
+      },
+      "pricing-1": {
+        "title": "Pricing and plans"
+      },
+      "pricing-2": {
+        "title": "Auto detailing"
+      },
+      "pricing-4": {
+        "title": "Add-ons"
+      },
+      "pricing-5": {
+        "title": "RIBBIT Shield ceramic coating"
+      },
+      "pricing-6": {
+        "title": "RIBBIT Shade window tint"
+      },
+      "faqs-1": {
+        "title": "Clear answers before you book"
+      },
+      "faqs-2": {
+        "title": "Find what matters without scrolling"
+      },
+      "gift-cards-1": {
+        "title": "The detail, gifted"
+      },
+      "gift-cards-2": {
+        "title": "Choose the experience, make it personal"
+      },
+      "gift-cards-3": {
+        "title": "A premium gift in one simple click"
+      },
+      "locations-1": {
+        "title": "We come to you"
+      },
+      "locations-2": {
+        "title": "Premium mobile detailing across North Dallas"
+      },
+      "locations-3": {
+        "title": "Cities we serve"
+      },
+      "locations-4": {
+        "title": "Local convenience without compromising the finish"
+      },
+      "locations-5": {
+        "title": "Care in the place that works best for you"
+      },
+      "locations-6": {
+        "title": "The right care, delivered to the right place"
+      },
+      "locations-7": {
+        "title": "Choose the city, set the location"
+      },
+      "locations-8": {
+        "title": "Premium vehicle care is closer than you think"
+      },
+      "dallas-1": {
+        "title": "Premium mobile auto detailing in Dallas"
+      },
+      "dallas-2": {
+        "title": "Mobile detailing built around Dallas"
+      },
+      "dallas-3": {
+        "title": "The place your vehicle is parked becomes the service"
       },
       "dallas-4": {
-        "title": "How it works",
-        "note": "Booking in Dallas explained in three numbered steps, from entering the address to confirming the date."
+        "title": "Four ways to care for your vehicle"
+      },
+      "dallas-6": {
+        "title": "Choose the city, set the location"
+      },
+      "dallas-7": {
+        "title": "Your vehicle stays in Dallas. RIBBIT comes to it."
       }
     },
     "dropShots": [
@@ -309,28 +520,32 @@
       "affordable-housing-4": {
         "title": "Building standards",
         "note": "A statement on sustainable building followed by the three standards every project meets, set on a bold purple band."
+      },
+      "home-7": {
+        "title": "Preserving Dignity",
+        "note": "The elderly-care pillar as a full-width panel: a warm photo, one line on what the programme does and a button to learn more."
       }
     }
   },
   "renew-point": {
     "notes": {
-      "awake-3": {
+      "awake-4": {
         "title": "Framework timeline",
         "note": "The AWAKE framework laid out as a timeline, each letter given its own block and a one-line meaning."
       },
-      "men-s-reset-3": {
+      "men-s-reset-4": {
         "title": "Programme tiers",
         "note": "Two programme tiers shown side by side, with the recommended one highlighted and a clear join button on each."
       }
-    }
+    },
+    "dropShots": [
+      "home-6"
+    ]
   },
   "chicago-golf-lounge": {
-    "notes": {
-      "explore-monthly-memberships-2": {
-        "title": "Business packages",
-        "note": "Advertising and business-play packages introduced on a dark band, aimed at companies that want brand exposure at the lounge."
-      }
-    }
+    "dropShots": [
+      "explore-monthly-memberships-1"
+    ]
   },
   "ccp-stays": {
     "notes": {
@@ -338,8 +553,7 @@
         "title": "Our story",
         "note": "The founding story in a few short paragraphs, explaining why CCP Stays was set up and how it works for owners."
       },
-      "service-brochure-2": {
-        "title": "Reviews and social proof",
+      "service-brochure-7": {
         "note": "Three owner testimonials with star ratings, placed in the brochure to show the service from the client’s side."
       }
     }
@@ -349,34 +563,94 @@
       "memberships-2": {
         "title": "Membership tiers",
         "note": "Silver and Gold memberships side by side, with the popular tier highlighted and an apply button on each."
+      },
+      "home-4": {
+        "title": "Not your average rental company"
+      },
+      "our-fleet-2": {
+        "title": "The fleet"
       }
     }
   },
   "crossfit-strength-base": {
     "notes": {
       "home-2": {
-        "title": "Story and imagery",
         "note": "A short intro to the gym with two highlight cards, a photo of real members and a button to meet the new gym."
+      },
+      "classes-5": {
+        "title": "Build confidence. Build your lifts"
+      },
+      "contact-2": {
+        "title": "Visit us",
+        "note": "A free-trial prompt beside a live map of the gym, with Claim my free trial and Get directions buttons side by side."
+      },
+      "what-s-on-2": {
+        "title": "Gym announcements and events",
+        "note": "Upcoming socials and community events as dated cards, so members can see what is on at a glance."
       }
     }
   },
   "sanjeevan-sandhu": {
     "notes": {
-      "home-3": {
+      "home-4": {
         "title": "Photo carousel",
         "note": "A photo carousel of the teams and players Sanjeevan works with, showing the work in real settings."
+      },
+      "home-3": {
+        "title": "Hear from the players"
+      },
+      "home-5": {
+        "title": "How we can work together"
+      },
+      "home-8": {
+        "title": "Across sport, education and business",
+        "note": "A wall of the teams, schools and companies Sanj has worked with, so his range is clear before reading a word."
+      },
+      "about-me-2": {
+        "title": "My journey"
+      },
+      "coaching-5": {
+        "title": "Five areas we may explore"
+      },
+      "coaching-6": {
+        "title": "How it works"
+      },
+      "sport-3": {
+        "title": "Work across professional sport"
+      },
+      "workshops-speaking-2": {
+        "title": "Businesses and educational institutions",
+        "note": "Client logos above three headline figures on audiences, countries and sessions delivered."
+      },
+      "workshops-speaking-3": {
+        "title": "What stayed with the team"
+      },
+      "workshops-speaking-5": {
+        "title": "Workshops in action",
+        "note": "A short video and photos from a school workshop, so organisers can see what a session actually looks like."
+      },
+      "workshops-speaking-8": {
+        "title": "Ways to work together"
+      },
+      "workshops-speaking-9": {
+        "title": "Topics to start a conversation"
       }
-    }
+    },
+    "dropShots": [
+      "home-2",
+      "workshops-speaking-6"
+    ]
   },
   "the-points-law-firm": {
     "notes": {
       "home-2": {
-        "title": "Story and imagery",
         "note": "The firm’s approach in a short block of text with layered courtroom photos and a free case review button."
       },
       "criminal-defense-2": {
-        "title": "Story and imagery",
         "note": "The criminal defence approach explained beside a strong image, with a free case review button to act on it."
+      },
+      "home-3": {
+        "title": "Practice areas"
       }
     }
   },
@@ -390,9 +664,183 @@
   },
   "finding-ways": {
     "notes": {
-      "home-4": {
-        "title": "Reviews and social proof",
+      "home-6": {
         "note": "Audience feedback from Brian’s keynotes in quote cards, showing the impact of his talks in other people’s words."
+      }
+    },
+    "dropShots": [
+      "about-3"
+    ]
+  },
+  "jumpsocks-portal": {
+    "rename": {
+      "home": "Client login"
+    },
+    "notes": {
+      "home-1": {
+        "title": "Client portal login",
+        "note": "A split screen login for wholesale clients: the brand photo and what the portal does on the left, a clean sign-in card on the right. Everything past this screen is private to JumpSocks customers."
+      }
+    }
+  },
+  "keg-construction": {
+    "dropShots": [
+      "home-3",
+      "home-7",
+      "home-8",
+      "about-us-3"
+    ]
+  },
+  "ismanjon-cafe": {
+    "dropShots": [
+      "home-2",
+      "beverages-3",
+      "beverages-6",
+      "beverages-8"
+    ]
+  },
+  "luminaminds": {
+    "dropShots": [
+      "positive-parent-coaching-3"
+    ]
+  },
+  "clean-coaching-mama": {
+    "notes": {
+      "free-downloads-2": {
+        "title": "Free downloads",
+        "note": "Three free guides shown as cover cards, each with a Get now button, so visitors can grab what they need in one click."
+      }
+    }
+  },
+  "blend-burn": {
+    "notes": {
+      "home-9": {
+        "title": "Live class schedule",
+        "note": "The studio timetable embedded on the page, filterable by day, class and teacher, with spots left and a Book button on every class."
+      },
+      "packages-memberships-3": {
+        "title": "Monthly memberships",
+        "note": "Every membership as a card with its price and a Subscribe button, pulled live from the booking system so prices never go stale."
+      },
+      "packages-memberships-4": {
+        "title": "Class packs and single classes",
+        "note": "Class packs from a single session up to twenty classes, each with its price, validity and an Add to basket button."
+      },
+      "book-a-class-2": {
+        "title": "Live class schedule",
+        "note": "The full week of classes with live availability, so members can book a Megaformer without leaving the site."
+      }
+    }
+  },
+  "b2b-frakt": {
+    "notes": {
+      "home-1": {
+        "title": "Moving, freight and express delivery from Stavanger"
+      },
+      "home-2": {
+        "title": "Help for whatever needs to move"
+      },
+      "home-3": {
+        "title": "Not just a van and a driver"
+      },
+      "home-4": {
+        "title": "Faster when it matters"
+      },
+      "home-5": {
+        "title": "What customers say"
+      },
+      "home-6": {
+        "title": "One transport company, many kinds of jobs"
+      },
+      "home-7": {
+        "title": "Sola as the starting point"
+      },
+      "home-8": {
+        "title": "From single pieces of furniture to demanding items"
+      },
+      "home-9": {
+        "title": "Practical service that makes complex jobs simpler"
+      },
+      "home-10": {
+        "title": "Guides that answer real transport questions"
+      },
+      "home-11": {
+        "title": "Before you book transport"
+      },
+      "home-12": {
+        "title": "Tell us what moves from A to B"
+      },
+      "f-tilbud-1": {
+        "title": "Tell us what needs to move"
+      },
+      "f-tilbud-2": {
+        "title": "A clear quote, step by step"
+      },
+      "f-tilbud-3": {
+        "title": "Rather talk first?"
+      },
+      "f-tilbud-4": {
+        "title": "Sandnesvegen 6, Sola"
+      },
+      "f-tilbud-5": {
+        "title": "Common questions about quotes"
+      },
+      "om-oss-1": {
+        "title": "A transport company built around practical jobs"
+      },
+      "om-oss-2": {
+        "title": "Moving, transport and logistics in one place"
+      },
+      "om-oss-3": {
+        "title": "Built around practical transport"
+      },
+      "om-oss-4": {
+        "title": "How a working week looks"
+      },
+      "om-oss-5": {
+        "title": "Faster when it matters"
+      },
+      "om-oss-6": {
+        "title": "What customers notice"
+      },
+      "om-oss-7": {
+        "title": "Based in Sola, routes further out"
+      },
+      "om-oss-8": {
+        "title": "One transport partner, many kinds of jobs"
+      },
+      "om-oss-9": {
+        "title": "A simple way of working for every job"
+      },
+      "om-oss-10": {
+        "title": "You don't need to know which service to choose"
+      },
+      "om-oss-11": {
+        "title": "The details that decide each job"
+      },
+      "blogg-1": {
+        "title": "Guides and jobs from the road"
+      },
+      "blogg-2": {
+        "title": "Transport, moving and routes"
+      },
+      "blogg-3": {
+        "title": "More route guides"
+      },
+      "blogg-4": {
+        "title": "Freight to and from Tønsberg"
+      },
+      "blogg-5": {
+        "title": "Guides built around real transport needs"
+      },
+      "blogg-6": {
+        "title": "Each guide answers a concrete question"
+      },
+      "blogg-7": {
+        "title": "Guides for what you're about to send"
+      },
+      "blogg-8": {
+        "title": "Tell us what moves from A to B"
       }
     }
   }

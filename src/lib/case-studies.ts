@@ -36,7 +36,7 @@ export type SitePage = {
   name: string;
   url: string;
   /** title and note: what was built in that section */
-  shots: { src: string; w: number; h: number; title?: string; note?: string }[];
+  shots: { src: string; w: number; h: number; kind?: string; title?: string; note?: string }[];
   mobile: string | null;
 };
 

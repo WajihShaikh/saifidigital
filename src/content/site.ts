@@ -73,12 +73,12 @@ export const process = [
 ] as const;
 
 export const promises = [
-  { title: "You own everything", body: "Once paid in full, the site and its design are yours, on accounts in your name." },
-  { title: "A clear price first", body: "Scope, price and timeline in writing before any work starts." },
-  { title: "Fast replies", body: "We reply within 1 to 3 hours, every day." },
-  { title: "Revisions within scope", body: "As many as you need within the scope agreed at the start." },
-  { title: "30 days of support", body: "Any issue caused by our work is fixed at no charge for 30 days after delivery." },
-  { title: "Honest advice", body: "If another platform suits you better, or a feature is not worth the cost, we say so." },
+  { stat: "100%", statLabel: "yours once paid", title: "You own everything", body: "Once paid in full, the site and its design are yours, on accounts in your name." },
+  { stat: "Upfront", statLabel: "scope, price, timeline", title: "A clear price first", body: "Scope, price and timeline in writing before any work starts." },
+  { stat: "1–3 h", statLabel: "reply time, every day", title: "Fast replies", body: "We reply within 1 to 3 hours, every day." },
+  { stat: "No cap", statLabel: "on in-scope revisions", title: "Revisions within scope", body: "As many as you need within the scope agreed at the start." },
+  { stat: "30 days", statLabel: "of free fixes", title: "30 days of support", body: "Any issue caused by our work is fixed at no charge for 30 days after delivery." },
+  { stat: "No upsells", statLabel: "only what pays off", title: "Honest advice", body: "If another platform suits you better, or a feature is not worth the cost, we say so." },
 ] as const;
 
 export const buildStandard = [

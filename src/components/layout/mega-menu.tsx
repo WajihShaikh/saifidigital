@@ -174,7 +174,7 @@ function WorkMenu() {
         <div className="flex flex-col gap-2">
           <MenuLink
             href={`/case-studies/${lead.slug}`}
-            className="group/spot relative block aspect-[16/10] overflow-hidden rounded-2xl border border-white/[0.06] p-0 hover:bg-transparent"
+            className="group/spot relative block aspect-[1672/941] overflow-hidden rounded-2xl border border-white/[0.06] p-0 hover:bg-transparent"
           >
             <AnimatePresence initial={false}>
               <motion.div
@@ -199,7 +199,7 @@ function WorkMenu() {
           </MenuLink>
           <div className="grid grid-cols-2 gap-2">
             {preview.slice(1, 3).map((p) => (
-              <MenuLink key={p.slug} href={`/case-studies/${p.slug}`} className="group/mini relative block aspect-[16/10] overflow-hidden rounded-xl border border-white/[0.06] p-0 hover:bg-transparent">
+              <MenuLink key={p.slug} href={`/case-studies/${p.slug}`} className="group/mini relative block aspect-[1672/941] overflow-hidden rounded-xl border border-white/[0.06] p-0 hover:bg-transparent">
                 <Image src={p.image} alt="" fill sizes="190px" className="object-cover transition-transform duration-700 group-hover/mini:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0f0f11] to-transparent" />
                 <span className="absolute bottom-2 left-3 text-xs font-medium">{p.name}</span>
@@ -232,7 +232,7 @@ function CaseStudiesMenu() {
                 href={`/case-studies/${p.slug}`}
                 className="group/cs flex-col items-stretch gap-0 overflow-hidden rounded-2xl border border-white/[0.05] bg-white/[0.02] p-0 hover:border-white/[0.14] hover:bg-white/[0.03]"
               >
-                <div className="relative aspect-[4/3.3] overflow-hidden">
+                <div className="relative aspect-[1672/941] overflow-hidden">
                   <Image src={p.image} alt="" fill sizes="220px" className="object-cover transition-transform duration-700 group-hover/cs:scale-110" />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#121214] via-transparent to-transparent" />
                   <span className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-black/50 px-2.5 py-1 text-[10px] backdrop-blur">

@@ -13,7 +13,8 @@ export function CaseStudyShowcase({ project, mobile }: { project: Project; mobil
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const rotateX = useTransform(scrollYProgress, [0, 0.4], [14, 0]);
   const scale = useTransform(scrollYProgress, [0, 0.4], [0.92, 1]);
-  const imgY = useTransform(scrollYProgress, [0, 1], ["-4%", "4%"]);
+  // A gentle settle instead of an overscanned parallax, so the whole mockup stays in frame.
+  const imgScale = useTransform(scrollYProgress, [0, 0.5], [1.04, 1]);
   const phoneY = useTransform(scrollYProgress, [0, 1], [120, -120]);
 
   return (
@@ -25,8 +26,8 @@ export function CaseStudyShowcase({ project, mobile }: { project: Project; mobil
         style={{ rotateX, scale }}
         className="relative origin-top"
       >
-        <div className="relative aspect-[16/9] overflow-hidden rounded-[28px] border border-white/10 bg-[#121214] shadow-[0_60px_140px_-40px_rgba(0,0,0,0.9)]">
-          <motion.div style={{ y: imgY }} className="absolute -inset-y-[5%] inset-x-0">
+        <div className="relative aspect-[1672/941] overflow-hidden rounded-[28px] border border-white/10 bg-[#121214] shadow-[0_60px_140px_-40px_rgba(0,0,0,0.9)]">
+          <motion.div style={{ scale: imgScale }} className="absolute inset-0">
             <Image
               src={project.image}
               alt={`${project.name} website on desktop and mobile`}
@@ -55,36 +56,17 @@ export function CaseStudyShowcase({ project, mobile }: { project: Project; mobil
   );
 }
 
-/** Large zoomed detail of an image that pans sideways as you scroll. */
+/** The full project image as a wide visual break. It opens up as it scrolls in; it never pans or crops. */
 export function ScreenshotPan({ src, caption }: { src: string; caption: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  const x = useTransform(scrollYProgress, [0, 1], ["0%", "-30%"]);
-  const clip = useTransform(scrollYProgress, [0, 0.3], ["inset(10% 6% round 28px)", "inset(0% 0% round 28px)"]);
+  const clip = useTransform(scrollYProgress, [0, 0.3], ["inset(6% 4% round 28px)", "inset(0% 0% round 28px)"]);
 
   return (
-    <motion.div ref={ref} style={{ clipPath: clip }} className="relative h-[55vh] overflow-hidden bg-[#121214] sm:h-[75vh]">
-      <motion.div style={{ x }} className="absolute inset-y-0 left-0 w-[170%]">
-        <Image src={src} alt={caption} fill sizes="170vw" className="object-cover object-left-top" />
-      </motion.div>
+    <motion.div ref={ref} style={{ clipPath: clip }} className="relative aspect-[1672/941] overflow-hidden bg-[#121214]">
+      <Image src={src} alt={caption} fill sizes="(min-width: 1320px) 1280px, 100vw" className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
       <p className="absolute bottom-6 left-6 text-sm text-white/80 sm:bottom-10 sm:left-10">{caption}</p>
     </motion.div>
-  );
-}
-
-/** A zoomed crop of the mockup, used for the tour when no live captures exist. */
-export function MockupDetail({ src, alt, position }: { src: string; alt: string; position: string }) {
-  return (
-    <div className="group relative aspect-[16/10] overflow-hidden rounded-2xl border border-white/10 bg-[#121214]">
-      <Image
-        src={src}
-        alt={alt}
-        fill
-        sizes="(min-width: 1024px) 50vw, 100vw"
-        className="scale-[1.7] object-cover transition-transform duration-[1.6s] ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.85]"
-        style={{ objectPosition: position, transformOrigin: position }}
-      />
-    </div>
   );
 }

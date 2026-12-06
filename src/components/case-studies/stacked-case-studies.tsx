@@ -94,7 +94,7 @@ function StackCard({
           </div>
           <div className="relative min-h-[260px] overflow-hidden bg-[#0e0e10] lg:min-h-0">
             <div className="absolute inset-0 bg-[radial-gradient(60%_60%_at_70%_30%,rgba(245,184,0,0.18),transparent)]" />
-            <div className="absolute inset-x-6 top-8 bottom-0 overflow-hidden rounded-t-xl border border-b-0 border-white/10 shadow-2xl sm:inset-x-10 sm:top-12">
+            <div className="absolute inset-x-6 top-1/2 aspect-[1672/941] -translate-y-1/2 overflow-hidden rounded-xl border border-white/10 shadow-2xl sm:inset-x-10">
               <Image
                 src={project.image}
                 alt={`${project.name} website`}

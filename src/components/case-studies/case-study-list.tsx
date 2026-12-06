@@ -83,7 +83,7 @@ export function CaseStudyList({ items }: { items: Project[] }) {
               animate={{ opacity: 1, scale: 1, rotate: 0 }}
               exit={{ opacity: 0, scale: 0.9 }}
               transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-              className="relative aspect-[16/10] overflow-hidden rounded-xl border border-white/10 shadow-2xl"
+              className="relative aspect-[1672/941] overflow-hidden rounded-xl border border-white/10 shadow-2xl"
             >
               <Image src={hovered.image} alt="" fill sizes="340px" className="object-cover object-top" />
             </motion.div>

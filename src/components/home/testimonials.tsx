@@ -1,5 +1,6 @@
-import { ArrowUpRight, Quote, Star } from "lucide-react";
-import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
+import { ArrowUpRight, Star } from "lucide-react";
+import { Reveal } from "@/components/motion/reveal";
+import { TestimonialCarousel } from "@/components/home/testimonial-carousel";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { BrandLogo } from "@/components/brand/brand-logo";
 import { fiverrProfile, testimonials } from "@/content/testimonials";
@@ -14,9 +15,8 @@ function Stars({ className = "size-4" }: { className?: string }) {
   );
 }
 
-/** Real Fiverr reviews: a rating summary beside a featured quote and the rest as cards. */
+/** Real Fiverr reviews: a rating summary beside a carousel of quotes. */
 export function Testimonials() {
-  const [featured, ...rest] = testimonials;
   return (
     <section className="container-x py-24 sm:py-32">
       <SectionHeading
@@ -62,46 +62,10 @@ export function Testimonials() {
           </a>
         </Reveal>
 
-        <div className="flex flex-col gap-4">
-          <Reveal delay={0.1} className="relative overflow-hidden rounded-[28px] bg-primary p-8 text-primary-foreground sm:p-10">
-            <Quote aria-hidden className="absolute -top-3 right-6 size-28 opacity-15" strokeWidth={1.2} />
-            <Stars className="size-4 text-primary-foreground" />
-            {featured.highlight && (
-              <p className="relative mt-6 font-serif text-3xl leading-[1.15] italic sm:text-4xl">“{featured.highlight}”</p>
-            )}
-            <p className="relative mt-5 max-w-3xl leading-relaxed opacity-80">{featured.quote}</p>
-            <Author t={featured} dark />
-          </Reveal>
-          <Stagger className="grid gap-4 md:grid-cols-2">
-            {rest.map((t) => (
-              <StaggerItem key={t.author} className="flex flex-col rounded-[28px] border border-white/[0.07] bg-card p-7">
-                <Stars />
-                <p className="mt-5 flex-1 leading-relaxed text-foreground/85">“{t.quote}”</p>
-                <Author t={t} />
-              </StaggerItem>
-            ))}
-          </Stagger>
-        </div>
+        <Reveal delay={0.1} className="flex min-w-0">
+          <TestimonialCarousel items={testimonials} />
+        </Reveal>
       </div>
     </section>
-  );
-}
-
-function Author({ t, dark }: { t: (typeof testimonials)[number]; dark?: boolean }) {
-  return (
-    <div className={`relative mt-6 flex flex-wrap items-center gap-3 border-t pt-5 ${dark ? "border-black/15" : "border-white/[0.07]"}`}>
-      <span
-        className={`grid size-10 place-items-center rounded-full text-sm font-semibold uppercase ${dark ? "bg-primary-foreground text-primary" : "bg-white/10"}`}
-      >
-        {t.author[0]}
-      </span>
-      <div className="min-w-[8rem] flex-1">
-        <p className="truncate text-sm font-semibold">{t.author}</p>
-        <p className={`text-xs ${dark ? "opacity-70" : "text-muted-foreground"}`}>{t.country}</p>
-      </div>
-      <span className={`shrink-0 rounded-full border px-3 py-1 text-xs ${dark ? "border-black/20" : "border-white/10 text-muted-foreground"}`}>
-        {t.platform} · {t.duration}
-      </span>
-    </div>
   );
 }
