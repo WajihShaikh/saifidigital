@@ -12,6 +12,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { rankPages } from "./rank-sections.mjs";
 
 const [captureDir, curationFile] = process.argv.slice(2);
 const root = path.resolve(import.meta.dirname, "..");
@@ -179,6 +180,9 @@ for (const [slug, pages] of Object.entries(manifest)) {
 for (const d of fs.existsSync(outImages) ? fs.readdirSync(outImages) : []) {
   if (!result[d]) fs.rmSync(path.join(outImages, d), { recursive: true, force: true });
 }
+
+// Strongest screenshots first on every page, and the strongest pages after Home.
+await rankPages(result);
 
 fs.writeFileSync(path.join(root, "src/content/pages.json"), JSON.stringify(result, null, 2) + "\n");
 console.log(`Imported ${Object.keys(result).length} sites, ${files} images.`);
