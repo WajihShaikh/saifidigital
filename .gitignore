@@ -42,3 +42,6 @@ next-env.d.ts
 
 # local tooling
 /.claude
+
+# static hosting zip (npm run build:static)
+/saifi-digital-hostinger.zip
