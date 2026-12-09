@@ -54,7 +54,7 @@ export default function HomePage() {
         <SectionHeading
           eyebrow="Packages"
           title={["Clear prices,", { em: "agreed up front." }]}
-          description="Prices in US dollars and a written quote before work starts. Most projects cost between $200 and $3,000."
+          description="Prices in US dollars and a written quote before work starts. Enterprise projects are quoted individually."
           action={<CtaLink href="/packages" variant="outline">All packages</CtaLink>}
           className="mb-14"
         />
