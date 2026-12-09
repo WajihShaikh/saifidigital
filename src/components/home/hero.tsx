@@ -35,10 +35,7 @@ export function Hero() {
 
       <div className="container-x relative flex flex-col items-center text-center">
         <FloatingLogos />
-        <motion.a
-          href="https://www.fiverr.com/moiz54"
-          target="_blank"
-          rel="noopener noreferrer"
+        <motion.p
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: EASE }}
@@ -48,9 +45,9 @@ export function Hero() {
             <Star className="size-3 fill-current" /> 5.0
           </span>
           <span className="text-muted-foreground transition-colors group-hover:text-foreground">
-            2,350+ verified reviews · Booking new projects
+            2,350+ client reviews · Booking new projects
           </span>
-        </motion.a>
+        </motion.p>
 
         <SplitText
           as="h1"

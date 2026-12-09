@@ -83,7 +83,7 @@ export default async function PackagePage({ params }: PageProps<"/packages/[slug
                 </div>
                 <div className="flex flex-col gap-2 border-t border-white/10 p-5">
                   <CtaLink href="/contact" className="justify-center">Request this package</CtaLink>
-                  <CtaLink href={site.whatsapp} external variant="ghost" className="justify-center">Questions first? WhatsApp us</CtaLink>
+                  <CtaLink href={`mailto:${site.email}`} external variant="ghost" className="justify-center">Questions first? Email us</CtaLink>
                 </div>
               </dl>
             </Reveal>

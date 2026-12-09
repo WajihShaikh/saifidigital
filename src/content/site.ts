@@ -5,59 +5,55 @@ export const site = {
     "Saifi Digital is a 12 person team of senior designers and developers. Since 2019 we have delivered 5,000+ websites, online stores and web apps for clients across the US, Canada, Europe and Australia.",
   url: "https://saifidigital.com",
   email: "info@saifidigital.com",
-  whatsapp: "https://wa.me/923156206739",
   founder: "Abdul Moiz Ghazanfar",
   socials: {
-    fiverr: "https://www.fiverr.com/moiz54",
     linkedin: "https://www.linkedin.com/in/abdul-moiz-ghazanfar",
   },
 } as const;
 
 export const stats = [
   { value: 5000, suffix: "+", label: "Projects delivered since 2019" },
-  { value: 5.0, decimals: 1, label: "Fiverr rating from 2,350+ reviews" },
-  { value: 3278, label: "Fiverr orders completed" },
+  { value: 5.0, decimals: 1, label: "Average rating from 2,350+ client reviews" },
+  { value: 7, suffix: "+", label: "Years building websites" },
   { value: 12, label: "Senior designers and developers" },
 ] as const;
 
 export const credentials = [
   {
-    title: "5.0 on Fiverr",
-    body: "A perfect rating across 2,350+ reviews from verified buyers around the world.",
-    href: "https://www.fiverr.com/moiz54",
-    cta: "Verify on Fiverr",
+    title: "A perfect 5.0 rating",
+    body: "Rated 5.0 across 2,350+ reviews from clients around the world.",
   },
   {
     title: "Platinum Squarespace Partner",
     body: "Squarespace Circle Platinum Partner, active through 2027, and a Shopify Select Partner.",
   },
   {
-    title: "3,278 orders completed",
-    body: "Every Fiverr order delivered, and 5,000+ projects in total since 2019.",
+    title: "5,000+ projects delivered",
+    body: "Websites, online stores and web apps delivered since 2019, for clients across the US, Canada, Europe and Australia.",
   },
   {
-    title: "$56K+ in yearly contracts",
-    body: "Agencies in Germany and the US keep us on retainer, year after year.",
+    title: "2 long-term agency partners",
+    body: "Agencies in Germany and the US have trusted us with their own clients, year after year.",
   },
 ] as const;
 
 export const partnerships = [
   {
-    name: "Anterco",
-    region: "Germany, since 2022",
-    body: "Anterco wins the clients and we have been their Shopify team since 2022. We design and build every store in German, under the Anterco name.",
+    name: "German agency",
+    code: "DE",
+    region: "Shopify partner since 2022",
+    body: "Our partner wins the clients and we have been their Shopify team since 2022. We design and build every store in German, under the agency's own name.",
     figures: [
-      { value: "$20K", label: "Contract per year" },
       { value: "700+", label: "Shopify stores built" },
       { value: "4+", label: "Years running" },
     ],
   },
   {
-    name: "Skal Digital",
-    region: "United States, since 2023",
-    body: "We helped Skal Digital launch their business and have been their development team ever since. Their clients' Shopify, WordPress and Squarespace websites are built by us, under the Skal name.",
+    name: "US agency",
+    code: "US",
+    region: "Development partner since 2023",
+    body: "We helped our partner launch their business and have been their development team ever since. Their clients' Shopify, WordPress and Squarespace websites are built by us, under the agency's own name.",
     figures: [
-      { value: "$3–5K", label: "Business per month" },
       { value: "3", label: "Platforms covered" },
       { value: "2023", label: "Partner since" },
     ],

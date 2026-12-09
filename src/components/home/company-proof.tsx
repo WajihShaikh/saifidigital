@@ -16,7 +16,7 @@ export function CompanyProof() {
           <SectionHeading
             eyebrow="Trusted by agencies"
             title={["The team behind", { em: "two agencies." }]}
-            description="Anterco in Germany and Skal Digital in the US hand us their own clients and put their name on our work. That only lasts when the work holds up, year after year."
+            description="An agency in Germany and an agency in the US hand us their own clients and put their name on our work. That only lasts when the work holds up, year after year."
           />
           <Reveal delay={0.1} className="mt-10">
             <p className="text-[11px] tracking-[0.16em] text-muted-foreground uppercase">Who we build for</p>
@@ -52,17 +52,17 @@ export function CompanyProof() {
             >
               <div aria-hidden className="absolute -top-24 -right-24 size-64 rounded-full bg-primary/10 blur-3xl transition-opacity duration-700 group-hover:opacity-100 sm:opacity-60" />
               <div className="relative flex items-center gap-4">
-                <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-primary font-serif text-2xl text-primary-foreground italic">
-                  {p.name[0]}
+                <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-primary font-mono text-lg font-semibold text-primary-foreground">
+                  {p.code}
                 </span>
                 <div className="min-w-0 flex-1">
-                  <h3 className="truncate text-2xl font-semibold tracking-tight sm:text-3xl">{p.name}</h3>
+                  <h3 className="text-2xl leading-tight font-semibold tracking-tight sm:text-3xl">{p.name}</h3>
                   <p className="text-sm text-muted-foreground">{p.region}</p>
                 </div>
                 <span className="hidden shrink-0 rounded-full border border-white/10 px-3 py-1.5 text-xs text-foreground/75 sm:inline">White label partner</span>
               </div>
               <p className="relative mt-6 leading-relaxed text-muted-foreground">{p.body}</p>
-              <dl className="relative mt-8 grid grid-cols-3 gap-4 border-t border-white/[0.07] pt-6">
+              <dl className="relative mt-8 grid gap-4 border-t border-white/[0.07] pt-6" style={{ gridTemplateColumns: `repeat(${p.figures.length}, minmax(0, 1fr))` }}>
                 {p.figures.map((f) => (
                   <div key={f.label} className="flex min-w-0 flex-col-reverse justify-end">
                     <dt className="mt-1 text-xs leading-snug text-muted-foreground sm:text-sm">{f.label}</dt>

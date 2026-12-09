@@ -52,7 +52,7 @@ export default function AboutPage() {
               </p>
               <p>
                 Six years later we are the white label team behind agencies in Germany and the United States, a Platinum
-                Squarespace Partner and a Top Rated seller with a perfect 5.0 across more than 2,350 reviews.
+                Squarespace Partner, rated a perfect 5.0 across more than 2,350 client reviews.
               </p>
             </div>
           </Reveal>
@@ -86,7 +86,7 @@ export default function AboutPage() {
         <SectionHeading
           eyebrow="Partnerships"
           title={["The white label team", { em: "behind two agencies." }]}
-          description="Anterco in Germany and Skal Digital in the US trust us with their clients and with their name. We deliver under their brand, in their market, to their standard."
+          description="An agency in Germany and an agency in the US trust us with their clients and with their name. We deliver under their brand, in their market, to their standard."
           className="mb-14"
         />
         <Stagger className="grid gap-5 lg:grid-cols-2">
@@ -97,7 +97,7 @@ export default function AboutPage() {
                 <span className="text-sm text-muted-foreground">{p.region}</span>
               </div>
               <p className="mt-5 leading-relaxed text-muted-foreground">{p.body}</p>
-              <dl className="mt-10 grid grid-cols-3 gap-px overflow-hidden rounded-xl bg-white/[0.07]">
+              <dl className="mt-10 grid gap-px overflow-hidden rounded-xl bg-white/[0.07]" style={{ gridTemplateColumns: `repeat(${p.figures.length}, minmax(0, 1fr))` }}>
                 {p.figures.map((f) => (
                   <div key={f.label} className="bg-card p-4">
                     <dd className="text-2xl font-semibold text-primary">{f.value}</dd>

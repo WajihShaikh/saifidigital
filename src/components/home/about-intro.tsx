@@ -19,8 +19,8 @@ export function AboutIntro() {
               project is designed and built by senior people, on the platform that fits the business best.
             </p>
             <p className="mt-4 max-w-xl leading-relaxed text-muted-foreground">
-              Clients across the US, Canada, Europe and Australia hire us directly or through Fiverr, and agencies in Germany and the US
-              keep us on retainer to build for their own clients.
+              Clients across the US, Canada, Europe and Australia work with us, and agencies in Germany and the US trust us to
+              build for their own clients.
             </p>
           </Reveal>
 
@@ -28,7 +28,7 @@ export function AboutIntro() {
             <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-primary font-serif text-2xl text-primary-foreground italic">AM</span>
             <div className="min-w-0 flex-1">
               <p className="font-semibold">{site.founder}</p>
-              <p className="text-sm text-muted-foreground">Founder and lead designer · Top Rated on Fiverr</p>
+              <p className="text-sm text-muted-foreground">Founder and lead designer</p>
             </div>
             <div className="flex flex-wrap gap-2">
               <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs">
@@ -71,8 +71,8 @@ export function AboutIntro() {
             </div>
             <div className="rounded-3xl border border-white/[0.07] bg-card p-6">
               <BadgeCheck className="size-5 text-primary" />
-              <p className="mt-4 font-semibold">$56K+ in yearly contracts</p>
-              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">Agencies in Germany and the US keep us on retainer.</p>
+              <p className="mt-4 font-semibold">2 long-term agency partners</p>
+              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">Agencies in Germany and the US trust us with their own clients.</p>
             </div>
           </Reveal>
         </div>

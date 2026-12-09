@@ -12,7 +12,6 @@ import {
   siGoogleanalytics,
   siMailchimp,
   siCalendly,
-  siFiverr,
   type SimpleIcon,
 } from "simple-icons";
 import { cn } from "@/lib/utils";
@@ -31,7 +30,6 @@ const icons = {
   "Google Analytics": siGoogleanalytics,
   Mailchimp: siMailchimp,
   Calendly: siCalendly,
-  Fiverr: siFiverr,
 } satisfies Record<string, SimpleIcon>;
 
 export type Brand = keyof typeof icons;

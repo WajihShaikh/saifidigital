@@ -1,4 +1,4 @@
-import { ArrowUpRight, Star } from "lucide-react";
+import { Quote, Star } from "lucide-react";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 import { BrandTile } from "@/components/brand/brand-logo";
 import { credentials } from "@/content/site";
@@ -9,15 +9,17 @@ const glow = (
   <div aria-hidden className="absolute -top-24 -right-24 size-56 rounded-full bg-primary/10 blur-3xl transition-opacity duration-700 group-hover:opacity-100 sm:opacity-40" />
 );
 
-/** Bento of verifiable proof: rating, partnerships, volume and retainers. */
+/** Bento of proof: rating, platform partnerships, volume and agency partners. */
 export function CredentialsGrid() {
-  const [rating, partner, orders, retainers] = credentials;
+  const [rating, partner, projectsDone, agencies] = credentials;
   return (
     <Stagger className="grid gap-4 md:grid-cols-2 lg:grid-cols-4 lg:grid-rows-[auto_auto]">
       <StaggerItem className={cn(card, "lg:col-span-2 lg:row-span-2 lg:p-10")}>
         {glow}
         <div className="flex items-center justify-between">
-          <BrandTile name="Fiverr" className="size-16 rounded-2xl" logoClassName="size-10" />
+          <span className="grid size-16 place-items-center rounded-2xl bg-primary/15 text-primary">
+            <Quote className="size-8" />
+          </span>
           <span className="flex gap-1 text-primary">
             {Array.from({ length: 5 }).map((_, i) => (
               <Star key={i} className="size-5 fill-current" />
@@ -29,9 +31,6 @@ export function CredentialsGrid() {
         </p>
         <h3 className="mt-4 text-2xl font-semibold tracking-tight">{rating.title}</h3>
         <p className="mt-2 max-w-sm flex-1 leading-relaxed text-muted-foreground">{rating.body}</p>
-        <a href={rating.href} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex w-fit items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-[#ffc824]">
-          {rating.cta} <ArrowUpRight className="size-4" />
-        </a>
       </StaggerItem>
 
       <StaggerItem className={cn(card, "lg:col-span-2")}>
@@ -44,7 +43,7 @@ export function CredentialsGrid() {
         <p className="mt-2 text-muted-foreground">{partner.body}</p>
       </StaggerItem>
 
-      {[orders, retainers].map((c) => {
+      {[projectsDone, agencies].map((c) => {
         const [big, ...rest] = c.title.split(" ");
         return (
           <StaggerItem key={c.title} className={card}>

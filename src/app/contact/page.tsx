@@ -11,9 +11,7 @@ export const metadata: Metadata = {
 };
 
 const channels = [
-  { label: "WhatsApp", value: "Chat with us now", href: site.whatsapp },
   { label: "Email", value: site.email, href: `mailto:${site.email}` },
-  { label: "Fiverr", value: "fiverr.com/moiz54", href: site.socials.fiverr },
   { label: "LinkedIn", value: "in/abdul-moiz-ghazanfar", href: site.socials.linkedin },
 ];
 
@@ -23,7 +21,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title={["Let's build", { em: "yours next." }]}
-        description="Message us on WhatsApp or Fiverr, or send an email. Tell us about your business, your timeline and what success looks like."
+        description="Send us a message or an email. Tell us about your business, your timeline and what success looks like."
       />
       <section className="container-x grid gap-10 pb-28 lg:grid-cols-[1.6fr_1fr]">
         <Reveal>

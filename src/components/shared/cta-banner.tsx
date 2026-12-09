@@ -64,8 +64,8 @@ export function CtaBanner({
                   Start a project
                 </CtaLink>
               </Magnetic>
-              <CtaLink href={site.whatsapp} external variant="outline" size="lg">
-                WhatsApp us
+              <CtaLink href={`mailto:${site.email}`} external variant="outline" size="lg">
+                Email us
               </CtaLink>
             </Reveal>
           </div>

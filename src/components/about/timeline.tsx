@@ -6,9 +6,8 @@ import { EASE } from "@/components/motion/reveal";
 
 const milestones = [
   { year: "2019", title: "First websites shipped", body: "Started building websites for small businesses, one client at a time." },
-  { year: "2020", title: "Top Rated on Fiverr", body: "Earned Top Rated status, and have kept it every year since." },
-  { year: "2022", title: "Anterco, Germany", body: "Became the white label Shopify team for Anterco. 700+ German stores and counting." },
-  { year: "2023", title: "Skal Digital, USA", body: "Helped Skal Digital launch, and have been their development team ever since." },
+  { year: "2022", title: "Agency partner, Germany", body: "Became the white label Shopify team for an agency in Germany. 700+ German stores and counting." },
+  { year: "2023", title: "Agency partner, USA", body: "Helped a US agency launch, and have been their development team ever since." },
   { year: "Today", title: "5,000+ projects", body: "A 12 person senior team, Platinum Squarespace Partner, with clients in 56% of the world's countries." },
 ];
 

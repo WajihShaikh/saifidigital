@@ -203,7 +203,7 @@ export const packageGroups: PackageGroup[] = [
         excludes: ["Platform plans and apps", "Large new features (quoted)"],
         faq: [
           { q: "Do you look after sites you did not build?", a: "Yes. We look at the site first and tell you honestly what we find." },
-          { q: "How do I send requests?", a: "By email or WhatsApp. Each request is confirmed before work starts, so you always know how many hours are left." },
+          { q: "How do I send requests?", a: "By email. Each request is confirmed before work starts, so you always know how many hours are left." },
         ],
       },
     ],
@@ -246,7 +246,7 @@ export const packageGroups: PackageGroup[] = [
           "NDA on request",
         ],
         excludes: [],
-        faq: [{ q: "Who do you already partner with?", a: "We are the white-label team behind Anterco in Germany and Skal Digital in the United States." }],
+        faq: [{ q: "Who do you already partner with?", a: "We are the white-label team behind an agency in Germany and an agency in the United States." }],
       },
     ],
   },
@@ -267,7 +267,7 @@ export const orderingSteps = [
 
 export const priceFaq = [
   { q: "Are prices in US dollars?", a: "Yes. Every price on this site is in US dollars." },
-  { q: "How do payments work?", a: "For projects agreed directly with us, 70% is paid before work starts and 30% on completion. Fiverr orders are paid through Fiverr." },
+  { q: "How do payments work?", a: "70% is paid before work starts and 30% on completion." },
   { q: "What if my project does not fit a package?", a: "Send the brief and we will quote it. Most projects cost between $200 and $3,000." },
   { q: "How many revisions are included?", a: "As many as you need within the scope agreed at the start. Changes outside that scope are quoted before we make them." },
 ];

@@ -54,9 +54,6 @@ export function SiteFooter() {
       <div className="container-x flex flex-col gap-4 border-t border-border py-8 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
         <p>© 2019–2026 Saifi Digital. All rights reserved.</p>
         <div className="flex gap-6">
-          <a href={site.socials.fiverr} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
-            Fiverr
-          </a>
           <a href={site.socials.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
             LinkedIn
           </a>

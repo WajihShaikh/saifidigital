@@ -18,7 +18,7 @@ export function WhyUs() {
         <SectionHeading
           eyebrow="Why clients choose us"
           title={["Six promises,", { em: "on every project." }]}
-          description="The same terms whether you hire us here or through Fiverr, and whether the project is $200 or $3,000."
+          description="The same terms on every project, whether it is $200 or $3,000."
           className="mb-14"
         />
         <Stagger className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">

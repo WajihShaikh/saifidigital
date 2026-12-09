@@ -9,9 +9,12 @@ import { cn } from "@/lib/utils";
 
 const AUTOPLAY_MS = 8000;
 
+/** Short country names for the small review tabs. */
+const shortCountry = (c: string) => ({ "United States": "USA", "United Kingdom": "UK", "United Arab Emirates": "UAE" })[c] ?? c;
+
 /**
- * One review at a time on a brand-coloured card, with arrows, swipe and a row of reviewer
- * tabs. Every slide sits in the same grid cell, so the card keeps the height of the longest
+ * One review at a time on a brand-coloured card, with arrows, swipe and a row of tabs (country
+ * and platform; reviewers are not named). Every slide sits in the same grid cell, so the card keeps the height of the longest
  * review and never jumps. Autoplay pauses on hover, focus, or when motion is reduced.
  */
 export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
@@ -55,7 +58,7 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
             const on = i === index;
             return (
               <motion.figure
-                key={t.author}
+                key={i}
                 role="group"
                 aria-roledescription="slide"
                 aria-label={`${i + 1} of ${count}`}
@@ -76,11 +79,11 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
                 )}
                 <blockquote className="relative mt-5 mb-6 max-w-3xl leading-relaxed opacity-80">{t.quote}</blockquote>
                 <figcaption className="mt-auto flex flex-wrap items-center gap-3 border-t border-black/15 pt-5">
-                  <span className="grid size-10 place-items-center rounded-full bg-primary-foreground text-sm font-semibold text-primary uppercase">
-                    {t.author[0]}
+                  <span className="grid size-10 place-items-center rounded-full bg-primary-foreground text-primary">
+                    <Quote className="size-4" />
                   </span>
                   <span className="min-w-[8rem] flex-1">
-                    <span className="block truncate text-sm font-semibold">{t.author}</span>
+                    <span className="block truncate text-sm font-semibold">Verified client</span>
                     <span className="block text-xs opacity-70">{t.country}</span>
                   </span>
                   <span className="shrink-0 rounded-full border border-black/20 px-3 py-1 text-xs">
@@ -127,10 +130,10 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
           const on = i === index;
           return (
             <button
-              key={t.author}
+              key={i}
               type="button"
               aria-current={on}
-              aria-label={`Review from ${t.author}`}
+              aria-label={`Review ${i + 1}, ${t.platform} client in ${t.country}`}
               onClick={() => go(i)}
               className={cn(
                 "flex min-w-0 shrink-0 items-center gap-2.5 rounded-2xl border px-3 py-2.5 text-left transition-colors duration-300",
@@ -143,11 +146,11 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
                   on ? "bg-primary text-primary-foreground" : "bg-white/10",
                 )}
               >
-                {t.author[0]}
+                {String(i + 1).padStart(2, "0")}
               </span>
               <span className="min-w-0">
-                <span className="block truncate text-sm font-medium">{t.author}</span>
-                <span className="block truncate text-[11px] text-muted-foreground">{t.country}</span>
+                <span className="block truncate text-sm font-medium">{shortCountry(t.country)}</span>
+                <span className="block truncate text-[11px] text-muted-foreground">{t.platform}</span>
               </span>
             </button>
           );
